@@ -1,22 +1,23 @@
 {
- "at": "2026-11-29T01:53-05:00",
- "failed": [],
+ "at": "2026-11-29T16:58-05:00",
+ "failed": [
+  "heisman"
+ ],
  "log": [
-  "[schedule] 2026: 12 games, 11 played",
+  "[schedule] 2026: 13 games, 12 played",
   "[schedule] ESPN finals seen: 12, latest 2026-11-28 W 41-14",
-  "[schedule] 2026-11-28 Purdue: final from ESPN (W 41-14)",
-  "quick check: new final 2026-11-28 Purdue W 41-14",
   "[games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)",
-  "[games] added Hoover 2026-11-28 Purdue W 41-14",
-  "[team] Indiana 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Georgia 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Utah 2026: 12 games; matches cfbstats through 2026-11-27",
-  "[team] Notre Dame 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Miami 2026: 12 games; not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-  "[team] Texas 2026: 12 games; matches cfbstats through 2026-11-27",
-  "[natref] qb: 47 players stored (14 game logs fetched, 33 unchanged)",
-  "[natref] rb: 46 players stored (10 game logs fetched, 36 unchanged)",
-  "[natref] wr: 57 players stored (12 game logs fetched, 45 unchanged)",
-  "FAILED sections: none"
+  "[games] next game kickoff: {'kickoff': '2026-12-05T20:00-05:00', 'tv': 'Fox'}",
+  "[heisman] FAILED: only 7 odds rows read from BetMGM",
+  "[team] Indiana 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Georgia 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Utah 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Miami 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[team] Texas 2026: 12 games; matches cfbstats through 2026-11-28",
+  "[natref] qb: 44 players stored (30 game logs fetched, 14 unchanged)",
+  "[natref] rb: 44 players stored (32 game logs fetched, 12 unchanged)",
+  "[natref] wr: 56 players stored (44 game logs fetched, 12 unchanged)",
+  "FAILED sections: heisman"
  ]
 }

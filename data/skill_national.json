@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-11-27",
+   "data_through": "2026-11-28",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -12,48 +12,48 @@
        "rank": 1,
        "name": "Aiden Flora",
        "team": "Iowa State",
-       "g": 11,
-       "value": 1506.0
+       "g": 12,
+       "value": 1714.0
       },
       {
        "rank": 2,
-       "name": "Messiah Burch",
-       "team": "Buffalo",
-       "g": 12,
-       "value": 1440.0
+       "name": "Jackson Gutierrez",
+       "team": "Navy",
+       "g": 11,
+       "value": 1571.0
       },
       {
        "rank": 3,
        "name": "Nate Sheppard",
        "team": "Duke",
-       "g": 11,
-       "value": 1436.0
+       "g": 12,
+       "value": 1508.0
       },
       {
        "rank": 4,
-       "name": "Jackson Gutierrez",
-       "team": "Navy",
-       "g": 10,
-       "value": 1405.0
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 12,
+       "value": 1468.0
       },
       {
        "rank": 5,
-       "name": "Torrance Burgess Jr.",
-       "team": "Texas St",
-       "g": 11,
-       "value": 1371.0
+       "name": "Messiah Burch",
+       "team": "Buffalo",
+       "g": 12,
+       "value": 1440.0
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 30,
-       "value": 880.0,
-       "g": 11
+       "rank": 33,
+       "value": 924.0,
+       "g": 12
       },
       "Turbo Richard": {
-       "rank": 60,
-       "value": 745.0,
-       "g": 9
+       "rank": 56,
+       "value": 783.0,
+       "g": 10
       }
      }
     },
@@ -64,31 +64,38 @@
      "top": [
       {
        "rank": 1,
+       "name": "Jackson Gutierrez",
+       "team": "Navy",
+       "g": 11,
+       "value": 23.0
+      },
+      {
+       "rank": 2,
+       "name": "Nate Sheppard",
+       "team": "Duke",
+       "g": 12,
+       "value": 21.0
+      },
+      {
+       "rank": 2,
        "name": "Michael Hawkins Jr.",
        "team": "WVU",
        "g": 11,
        "value": 21.0
       },
       {
-       "rank": 2,
-       "name": "Jackson Gutierrez",
-       "team": "Navy",
-       "g": 10,
-       "value": 20.0
-      },
-      {
-       "rank": 2,
-       "name": "Nate Sheppard",
-       "team": "Duke",
+       "rank": 4,
+       "name": "Cale Hellums",
+       "team": "Army",
        "g": 11,
        "value": 20.0
       },
       {
-       "rank": 4,
-       "name": "Cale Hellums",
-       "team": "Army",
-       "g": 10,
-       "value": 18.0
+       "rank": 5,
+       "name": "Aiden Flora",
+       "team": "Iowa State",
+       "g": 12,
+       "value": 17.0
       },
       {
        "rank": 5,
@@ -105,7 +112,13 @@
        "value": 17.0
       }
      ],
-     "players": {}
+     "players": {
+      "Turbo Richard": {
+       "rank": 88,
+       "value": 7.0,
+       "g": 10
+      }
+     }
     },
     "ypc": {
      "label": "Yards per carry",
@@ -114,45 +127,45 @@
      "top": [
       {
        "rank": 1,
-       "name": "Cole Tabb",
-       "team": "Cincinnati",
-       "g": 11,
-       "value": 8.44
-      },
-      {
-       "rank": 2,
        "name": "A'Marion Peterson",
        "team": "UTSA",
        "g": 11,
        "value": 8.3
       },
       {
+       "rank": 2,
+       "name": "Jaylin Lucas",
+       "team": "Tulane",
+       "g": 12,
+       "value": 8.23
+      },
+      {
        "rank": 3,
-       "name": "Samari Howard",
-       "team": "Army",
-       "g": 10,
-       "value": 7.98
+       "name": "Cole Tabb",
+       "team": "Cincinnati",
+       "g": 12,
+       "value": 8.22
       },
       {
        "rank": 4,
        "name": "JJ Garner",
        "team": "La-Lafytte",
-       "g": 11,
-       "value": 7.84
+       "g": 12,
+       "value": 7.68
       },
       {
        "rank": 5,
-       "name": "Jamar Searcy",
-       "team": "Wake Forest",
-       "g": 9,
-       "value": 7.71
+       "name": "Braxton Woodson",
+       "team": "Navy",
+       "g": 10,
+       "value": 7.67
       }
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 25,
-       "value": 6.59,
-       "g": 9
+       "rank": 26,
+       "value": 6.47,
+       "g": 10
       }
      }
     },
@@ -163,50 +176,50 @@
      "top": [
       {
        "rank": 1,
-       "name": "Jackson Gutierrez",
-       "team": "Navy",
-       "g": 10,
-       "value": 140.5
+       "name": "Aiden Flora",
+       "team": "Iowa State",
+       "g": 12,
+       "value": 142.83
       },
       {
        "rank": 2,
-       "name": "Aiden Flora",
-       "team": "Iowa State",
+       "name": "Jackson Gutierrez",
+       "team": "Navy",
        "g": 11,
-       "value": 136.91
+       "value": 142.82
       },
       {
        "rank": 3,
        "name": "Nate Sheppard",
        "team": "Duke",
-       "g": 11,
-       "value": 130.55
+       "g": 12,
+       "value": 125.67
       },
       {
        "rank": 4,
-       "name": "Torrance Burgess Jr.",
-       "team": "Texas St",
-       "g": 11,
-       "value": 124.64
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 12,
+       "value": 122.33
       },
       {
        "rank": 5,
-       "name": "Jahiem White",
-       "team": "North Texas",
-       "g": 11,
-       "value": 124.18
+       "name": "Messiah Burch",
+       "team": "Buffalo",
+       "g": 12,
+       "value": 120.0
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 33,
-       "value": 80.0,
-       "g": 11
+       "rank": 41,
+       "value": 77.0,
+       "g": 12
       },
       "Turbo Richard": {
-       "rank": 24,
-       "value": 82.78,
-       "g": 9
+       "rank": 34,
+       "value": 78.3,
+       "g": 10
       }
      }
     }
@@ -215,7 +228,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-11-29T06:52+00:00"
+   "retrieved_at": "2026-11-29T21:56+00:00"
   },
   "rank_history": [
    {
@@ -338,19 +351,19 @@
     }
    },
    {
-    "through": "2026-11-27",
+    "through": "2026-11-28",
     "ranks": {
      "Lee Beebe Jr.": {
-      "yds": 30,
+      "yds": 33,
       "td": null,
       "ypc": null,
-      "ypg": 33
+      "ypg": 41
      },
      "Turbo Richard": {
-      "yds": 60,
-      "td": null,
-      "ypc": 25,
-      "ypg": 24
+      "yds": 56,
+      "td": 88,
+      "ypc": 26,
+      "ypg": 34
      }
     }
    }
@@ -358,7 +371,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-11-27",
+   "data_through": "2026-11-28",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -367,45 +380,45 @@
      "top": [
       {
        "rank": 1,
-       "name": "Easton Messer",
-       "team": "FAU",
-       "g": 11,
-       "value": 90.0
-      },
-      {
-       "rank": 2,
        "name": "Kelby Valsin",
        "team": "FAU",
-       "g": 11,
-       "value": 88.0
+       "g": 12,
+       "value": 96.0
       },
       {
        "rank": 2,
-       "name": "Carson Clark",
-       "team": "San Jose State",
-       "g": 13,
-       "value": 88.0
-      },
-      {
-       "rank": 4,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
-       "g": 11,
-       "value": 86.0
+       "g": 12,
+       "value": 94.0
       },
       {
-       "rank": 4,
+       "rank": 3,
+       "name": "Easton Messer",
+       "team": "FAU",
+       "g": 12,
+       "value": 92.0
+      },
+      {
+       "rank": 3,
        "name": "DeAree Rogers",
        "team": "N Illinois",
-       "g": 11,
-       "value": 86.0
+       "g": 12,
+       "value": 92.0
+      },
+      {
+       "rank": 5,
+       "name": "Gavin Freeman",
+       "team": "Baylor",
+       "g": 12,
+       "value": 90.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 40,
-       "value": 59.0,
-       "g": 11
+       "rank": 37,
+       "value": 64.0,
+       "g": 12
       }
      }
     },
@@ -418,48 +431,48 @@
        "rank": 1,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
-       "g": 11,
-       "value": 1482.0
+       "g": 12,
+       "value": 1572.0
       },
       {
        "rank": 2,
        "name": "Jesse Legree",
        "team": "Oregon State",
-       "g": 11,
-       "value": 1418.0
+       "g": 12,
+       "value": 1541.0
       },
       {
        "rank": 3,
-       "name": "Umari Hatcher",
-       "team": "Syracuse",
-       "g": 11,
-       "value": 1257.0
+       "name": "Reed Harris",
+       "team": "Arizona State",
+       "g": 12,
+       "value": 1332.0
       },
       {
        "rank": 4,
-       "name": "Carlos Hernandez",
-       "team": "Wake Forest",
-       "g": 11,
-       "value": 1184.0
+       "name": "Umari Hatcher",
+       "team": "Syracuse",
+       "g": 12,
+       "value": 1274.0
       },
       {
        "rank": 5,
-       "name": "Reed Harris",
-       "team": "Arizona State",
-       "g": 11,
-       "value": 1159.0
+       "name": "Isaiah Myers",
+       "team": "MO State",
+       "g": 12,
+       "value": 1273.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 6,
-       "value": 1117.0,
-       "g": 11
+       "rank": 7,
+       "value": 1246.0,
+       "g": 12
       },
       "Nick Marsh": {
-       "rank": 48,
-       "value": 791.0,
-       "g": 11
+       "rank": 46,
+       "value": 846.0,
+       "g": 12
       }
      }
     },
@@ -472,48 +485,62 @@
        "rank": 1,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
-       "g": 11,
-       "value": 17.0
+       "g": 12,
+       "value": 20.0
       },
       {
        "rank": 2,
        "name": "Jesse Legree",
        "team": "Oregon State",
-       "g": 11,
-       "value": 15.0
+       "g": 12,
+       "value": 16.0
       },
       {
-       "rank": 2,
+       "rank": 3,
        "name": "Easton Messer",
        "team": "FAU",
-       "g": 11,
+       "g": 12,
        "value": 15.0
       },
       {
        "rank": 4,
+       "name": "Collin Dixon",
+       "team": "Illinois",
+       "g": 12,
+       "value": 14.0
+      },
+      {
+       "rank": 5,
        "name": "Malachi Toney",
        "team": "Miami",
        "g": 8,
        "value": 13.0
       },
       {
-       "rank": 4,
-       "name": "Collin Dixon",
-       "team": "Illinois",
-       "g": 11,
+       "rank": 5,
+       "name": "Reed Harris",
+       "team": "Arizona State",
+       "g": 12,
+       "value": 13.0
+      },
+      {
+       "rank": 5,
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 12,
        "value": 13.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 6,
-       "value": 11.0,
-       "g": 11
+       "rank": 5,
+       "value": 13.0,
+       "g": 12
       },
       "Nick Marsh": {
-       "rank": 16,
-       "value": 9.0,
-       "g": 11
+       "rank": 10,
+       "value": 10.0,
+       "g": 12
       }
      }
     },
@@ -526,48 +553,48 @@
        "rank": 1,
        "name": "Aidan Mizell",
        "team": "UCLA",
-       "g": 9,
-       "value": 29.83
+       "g": 10,
+       "value": 27.75
       },
       {
        "rank": 2,
        "name": "Kayden McGee",
        "team": "UNLV",
-       "g": 10,
-       "value": 22.72
+       "g": 11,
+       "value": 23.23
       },
       {
        "rank": 3,
        "name": "Deondre Johnson",
        "team": "J'ville St",
-       "g": 11,
-       "value": 22.45
+       "g": 12,
+       "value": 21.09
       },
       {
        "rank": 4,
-       "name": "Shamar Porter",
-       "team": "UConn",
-       "g": 11,
-       "value": 22.13
+       "name": "Jack Foley",
+       "team": "Wake Forest",
+       "g": 12,
+       "value": 20.82
       },
       {
        "rank": 5,
-       "name": "Jack Foley",
-       "team": "Wake Forest",
-       "g": 11,
-       "value": 21.45
+       "name": "DJ Epps",
+       "team": "WVU",
+       "g": 12,
+       "value": 20.69
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 18,
-       "value": 18.93,
-       "g": 11
+       "rank": 10,
+       "value": 19.47,
+       "g": 12
       },
       "Nick Marsh": {
-       "rank": 26,
-       "value": 17.98,
-       "g": 11
+       "rank": 29,
+       "value": 17.63,
+       "g": 12
       }
      }
     },
@@ -580,48 +607,48 @@
        "rank": 1,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
-       "g": 11,
-       "value": 134.7
+       "g": 12,
+       "value": 131.0
       },
       {
        "rank": 2,
        "name": "Jesse Legree",
        "team": "Oregon State",
-       "g": 11,
-       "value": 128.9
+       "g": 12,
+       "value": 128.4
       },
       {
        "rank": 3,
-       "name": "Umari Hatcher",
-       "team": "Syracuse",
-       "g": 11,
-       "value": 114.3
+       "name": "Reed Harris",
+       "team": "Arizona State",
+       "g": 12,
+       "value": 111.0
       },
       {
        "rank": 4,
-       "name": "Carlos Hernandez",
-       "team": "Wake Forest",
-       "g": 11,
-       "value": 107.6
+       "name": "Umari Hatcher",
+       "team": "Syracuse",
+       "g": 12,
+       "value": 106.2
       },
       {
        "rank": 5,
-       "name": "Reed Harris",
-       "team": "Arizona State",
-       "g": 11,
-       "value": 105.4
+       "name": "Isaiah Myers",
+       "team": "MO State",
+       "g": 12,
+       "value": 106.1
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 6,
-       "value": 101.5,
-       "g": 11
+       "rank": 7,
+       "value": 103.8,
+       "g": 12
       },
       "Nick Marsh": {
-       "rank": 44,
-       "value": 71.9,
-       "g": 11
+       "rank": 49,
+       "value": 70.5,
+       "g": 12
       }
      }
     }
@@ -630,7 +657,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-11-29T06:52+00:00"
+   "retrieved_at": "2026-11-29T21:56+00:00"
   },
   "rank_history": [
    {
@@ -767,21 +794,21 @@
     }
    },
    {
-    "through": "2026-11-27",
+    "through": "2026-11-28",
     "ranks": {
      "Charlie Becker": {
-      "rec": 40,
-      "yds": 6,
-      "td": 6,
-      "ypr": 18,
-      "ypg": 6
+      "rec": 37,
+      "yds": 7,
+      "td": 5,
+      "ypr": 10,
+      "ypg": 7
      },
      "Nick Marsh": {
       "rec": null,
-      "yds": 48,
-      "td": 16,
-      "ypr": 26,
-      "ypg": 44
+      "yds": 46,
+      "td": 10,
+      "ypr": 29,
+      "ypg": 49
      }
     }
    }

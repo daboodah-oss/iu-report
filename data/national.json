@@ -3,93 +3,104 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-11-27",
+  "data_through": "2026-11-28",
   "boards": {
    "yds": {
     "rows": [
      {
       "name": "Drew Mestemaker",
       "team": "Oklahoma State",
-      "g": 11,
-      "cmp": 263,
-      "att": 391,
-      "yds": 3533,
-      "td": 30,
+      "g": 12,
+      "cmp": 286,
+      "att": 435,
+      "yds": 3926,
+      "td": 34,
       "int": 11,
-      "src_rating": 162.85
-     },
-     {
-      "name": "Noah Fifita",
-      "team": "Arizona",
-      "g": 11,
-      "cmp": 280,
-      "att": 392,
-      "yds": 3473,
-      "td": 26,
-      "int": 6,
-      "src_rating": 164.68
-     },
-     {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 11,
-      "cmp": 306,
-      "att": 437,
-      "yds": 3472,
-      "td": 33,
-      "int": 6,
-      "src_rating": 158.93
+      "src_rating": 162.29
      },
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 11,
-      "cmp": 267,
-      "att": 354,
-      "yds": 3317,
-      "td": 29,
+      "g": 12,
+      "cmp": 296,
+      "att": 394,
+      "yds": 3748,
+      "td": 34,
       "int": 4,
-      "src_rating": 178.9
+      "src_rating": 181.49
      },
      {
-      "name": "Marcus Stokes",
-      "team": "Memphis",
+      "name": "Caden Veltkamp",
+      "team": "FAU",
       "g": 12,
-      "cmp": 225,
-      "att": 342,
-      "yds": 3307,
-      "td": 30,
-      "int": 9,
-      "src_rating": 170.71
+      "cmp": 326,
+      "att": 467,
+      "yds": 3725,
+      "td": 34,
+      "int": 7,
+      "src_rating": 157.84
+     },
+     {
+      "name": "Noah Fifita",
+      "team": "Arizona",
+      "g": 12,
+      "cmp": 293,
+      "att": 410,
+      "yds": 3705,
+      "td": 29,
+      "int": 6,
+      "src_rating": 167.78
+     },
+     {
+      "name": "Kevin Jennings",
+      "team": "SMU",
+      "g": 12,
+      "cmp": 281,
+      "att": 402,
+      "yds": 3514,
+      "td": 28,
+      "int": 8,
+      "src_rating": 162.32
      }
     ],
-    "hoover_rank": 75,
+    "hoover_rank": 61,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
    "td": {
     "rows": [
      {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 11,
-      "cmp": 306,
-      "att": 437,
-      "yds": 3472,
-      "td": 33,
-      "int": 6,
-      "src_rating": 158.93
-     },
-     {
       "name": "Drew Mestemaker",
       "team": "Oklahoma State",
-      "g": 11,
-      "cmp": 263,
-      "att": 391,
-      "yds": 3533,
-      "td": 30,
+      "g": 12,
+      "cmp": 286,
+      "att": 435,
+      "yds": 3926,
+      "td": 34,
       "int": 11,
-      "src_rating": 162.85
+      "src_rating": 162.29
+     },
+     {
+      "name": "Darian Mensah",
+      "team": "Miami",
+      "g": 12,
+      "cmp": 296,
+      "att": 394,
+      "yds": 3748,
+      "td": 34,
+      "int": 4,
+      "src_rating": 181.49
+     },
+     {
+      "name": "Caden Veltkamp",
+      "team": "FAU",
+      "g": 12,
+      "cmp": 326,
+      "att": 467,
+      "yds": 3725,
+      "td": 34,
+      "int": 7,
+      "src_rating": 157.84
      },
      {
       "name": "Marcus Stokes",
@@ -103,15 +114,15 @@
       "src_rating": 170.71
      },
      {
-      "name": "Darian Mensah",
-      "team": "Miami",
-      "g": 11,
-      "cmp": 267,
-      "att": 354,
-      "yds": 3317,
+      "name": "Noah Fifita",
+      "team": "Arizona",
+      "g": 12,
+      "cmp": 293,
+      "att": 410,
+      "yds": 3705,
       "td": 29,
-      "int": 4,
-      "src_rating": 178.9
+      "int": 6,
+      "src_rating": 167.78
      },
      {
       "name": "Devon Dampier",
@@ -125,7 +136,7 @@
       "src_rating": 166.87
      }
     ],
-    "hoover_rank": 27,
+    "hoover_rank": 17,
     "label": "Passing TD",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort10.html"
    },
@@ -134,46 +145,46 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 11,
-      "cmp": 267,
-      "att": 354,
-      "yds": 3317,
-      "td": 29,
+      "g": 12,
+      "cmp": 296,
+      "att": 394,
+      "yds": 3748,
+      "td": 34,
       "int": 4,
-      "src_rating": 178.9
-     },
-     {
-      "name": "Blake Baker",
-      "team": "La Tech",
-      "g": 10,
-      "cmp": 159,
-      "att": 219,
-      "yds": 2031,
-      "td": 21,
-      "int": 1,
-      "src_rating": 181.23
+      "src_rating": 181.49
      },
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 11,
-      "cmp": 176,
-      "att": 243,
-      "yds": 2390,
-      "td": 22,
+      "g": 12,
+      "cmp": 196,
+      "att": 269,
+      "yds": 2623,
+      "td": 26,
       "int": 4,
-      "src_rating": 181.62
+      "src_rating": 183.69
+     },
+     {
+      "name": "Blake Baker",
+      "team": "La Tech",
+      "g": 11,
+      "cmp": 169,
+      "att": 232,
+      "yds": 2154,
+      "td": 21,
+      "int": 2,
+      "src_rating": 178.99
      },
      {
       "name": "Noah Fifita",
       "team": "Arizona",
-      "g": 11,
-      "cmp": 280,
-      "att": 392,
-      "yds": 3473,
-      "td": 26,
+      "g": 12,
+      "cmp": 293,
+      "att": 410,
+      "yds": 3705,
+      "td": 29,
       "int": 6,
-      "src_rating": 164.68
+      "src_rating": 167.78
      },
      {
       "name": "Aaron Philo",
@@ -187,7 +198,7 @@
       "src_rating": 151.57
      }
     ],
-    "hoover_rank": 81,
+    "hoover_rank": 79,
     "label": "Completion %",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort03.html",
     "qualified": true
@@ -197,46 +208,46 @@
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 11,
-      "cmp": 176,
-      "att": 243,
-      "yds": 2390,
-      "td": 22,
+      "g": 12,
+      "cmp": 196,
+      "att": 269,
+      "yds": 2623,
+      "td": 26,
       "int": 4,
-      "src_rating": 181.62
-     },
-     {
-      "name": "Blake Baker",
-      "team": "La Tech",
-      "g": 10,
-      "cmp": 159,
-      "att": 219,
-      "yds": 2031,
-      "td": 21,
-      "int": 1,
-      "src_rating": 181.23
+      "src_rating": 183.69
      },
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 11,
-      "cmp": 267,
-      "att": 354,
-      "yds": 3317,
-      "td": 29,
+      "g": 12,
+      "cmp": 296,
+      "att": 394,
+      "yds": 3748,
+      "td": 34,
       "int": 4,
-      "src_rating": 178.9
+      "src_rating": 181.49
+     },
+     {
+      "name": "Blake Baker",
+      "team": "La Tech",
+      "g": 11,
+      "cmp": 169,
+      "att": 232,
+      "yds": 2154,
+      "td": 21,
+      "int": 2,
+      "src_rating": 178.99
      },
      {
       "name": "Gio Lopez",
       "team": "Wake Forest",
-      "g": 10,
-      "cmp": 184,
-      "att": 275,
-      "yds": 2701,
-      "td": 21,
+      "g": 11,
+      "cmp": 197,
+      "att": 297,
+      "yds": 2917,
+      "td": 23,
       "int": 1,
-      "src_rating": 173.88
+      "src_rating": 173.72
      },
      {
       "name": "Marcus Stokes",
@@ -250,7 +261,7 @@
       "src_rating": 170.71
      }
     ],
-    "hoover_rank": 9,
+    "hoover_rank": 7,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -258,26 +269,37 @@
    "ypa": {
     "rows": [
      {
+      "name": "Deshawn Purdie",
+      "team": "Liberty",
+      "g": 12,
+      "cmp": 163,
+      "att": 247,
+      "yds": 2474,
+      "td": 16,
+      "int": 1,
+      "src_rating": 170.69
+     },
+     {
       "name": "Gio Lopez",
       "team": "Wake Forest",
-      "g": 10,
-      "cmp": 184,
-      "att": 275,
-      "yds": 2701,
-      "td": 21,
+      "g": 11,
+      "cmp": 197,
+      "att": 297,
+      "yds": 2917,
+      "td": 23,
       "int": 1,
-      "src_rating": 173.88
+      "src_rating": 173.72
      },
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 11,
-      "cmp": 176,
-      "att": 243,
-      "yds": 2390,
-      "td": 22,
+      "g": 12,
+      "cmp": 196,
+      "att": 269,
+      "yds": 2623,
+      "td": 26,
       "int": 4,
-      "src_rating": 181.62
+      "src_rating": 183.69
      },
      {
       "name": "Marcus Stokes",
@@ -300,20 +322,9 @@
       "td": 14,
       "int": 3,
       "src_rating": 155.73
-     },
-     {
-      "name": "Deshawn Purdie",
-      "team": "Liberty",
-      "g": 11,
-      "cmp": 142,
-      "att": 222,
-      "yds": 2113,
-      "td": 14,
-      "int": 1,
-      "src_rating": 163.82
      }
     ],
-    "hoover_rank": 9,
+    "hoover_rank": 7,
     "label": "Yards per attempt",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort04.html",
     "qualified": true
@@ -322,15 +333,15 @@
   "hoover_row": {
    "name": "Josh Hoover",
    "team": "Indiana",
-   "g": 10,
-   "cmp": 131,
-   "att": 219,
-   "yds": 1981,
-   "td": 20,
+   "g": 11,
+   "cmp": 148,
+   "att": 241,
+   "yds": 2265,
+   "td": 23,
    "int": 2,
-   "src_rating": 164.12
+   "src_rating": 170.19
   },
-  "retrieved_at": "2026-11-29T06:52+00:00"
+  "retrieved_at": "2026-11-29T21:56+00:00"
  },
  "rank_history": [
   {
@@ -441,14 +452,14 @@
    }
   },
   {
-   "through": "2026-11-27",
-   "games": 10,
+   "through": "2026-11-28",
+   "games": 11,
    "ranks": {
-    "yds": 75,
-    "td": 27,
-    "pct": 81,
-    "rating": 9,
-    "ypa": 9
+    "yds": 61,
+    "td": 17,
+    "pct": 79,
+    "rating": 7,
+    "ypa": 7
    }
   }
  ]

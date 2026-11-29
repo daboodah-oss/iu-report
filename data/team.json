@@ -4321,9 +4321,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-     "cfbstats_url": null
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28",
+     "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     }
    }
   },
@@ -4538,9 +4538,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-     "cfbstats_url": null
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28",
+     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
    }
   },
@@ -4755,9 +4755,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-     "cfbstats_url": null
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28",
+     "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
    }
   },
@@ -4972,9 +4972,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
-     "cfbstats_url": null
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28, except passing yards 3,989 in ESPN box scores vs 3,982 on cfbstats; total yards 6,117 in ESPN box scores vs 6,110 on cfbstats",
+     "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
     }
    }
   },
@@ -5189,8 +5189,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27",
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5406,8 +5406,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T06:52+00:00",
-     "check": "cfbstats season totals matched through 2026-11-27",
+     "retrieved_at": "2026-11-29T21:56+00:00",
+     "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5415,9 +5415,9 @@
  },
  "ap": {
   "poll": "AP Top 25",
-  "week": "Week 13",
-  "headline": "2026 NCAA Football Rankings - AP Poll Week 13",
-  "date": "2026-11-22",
+  "week": "Week 14",
+  "headline": "2026 NCAA Football Rankings - AP Poll Week 14",
+  "date": "2026-11-29",
   "season": 2026,
   "top": [
    {
@@ -5426,8 +5426,8 @@
     "name": "Georgia",
     "nickname": "Bulldogs",
     "abbr": "UGA",
-    "record": "10-1",
-    "first_place": 56
+    "record": "11-1",
+    "first_place": 58
    },
    {
     "rank": 2,
@@ -5435,7 +5435,7 @@
     "name": "Utah",
     "nickname": "Utes",
     "abbr": "UTAH",
-    "record": "11-0",
+    "record": "12-0",
     "first_place": 12
    },
    {
@@ -5444,8 +5444,8 @@
     "name": "Notre Dame",
     "nickname": "Fighting Irish",
     "abbr": "ND",
-    "record": "10-1",
-    "first_place": 1
+    "record": "11-1",
+    "first_place": 0
    },
    {
     "rank": 4,
@@ -5453,7 +5453,7 @@
     "name": "Miami",
     "nickname": "Hurricanes",
     "abbr": "MIA",
-    "record": "10-1",
+    "record": "11-1",
     "first_place": 0
    },
    {
@@ -5462,11 +5462,11 @@
     "name": "Texas",
     "nickname": "Longhorns",
     "abbr": "TEX",
-    "record": "9-2",
+    "record": "10-2",
     "first_place": 0
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-11-29T06:52+00:00"
+  "retrieved_at": "2026-11-29T21:56+00:00"
  }
 }
