@@ -928,7 +928,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-11-29T21:56+00:00",
+  "retrieved_at": "2026-11-29T22:55+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 RB by rushing yards (cfbstats.com)."
  },
  "wr": {
@@ -1863,7 +1863,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-11-29T21:56+00:00",
+  "retrieved_at": "2026-11-29T22:55+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 WR/TE by receiving yards (cfbstats.com)."
  }
 }
