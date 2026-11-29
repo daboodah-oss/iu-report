@@ -4213,12 +4213,117 @@
          "td": 0
         }
        ]
+      },
+      {
+       "event": "401858538",
+       "date": "2026-11-28",
+       "opp": "Purdue",
+       "opp_id": "2509",
+       "site": "H",
+       "pf": 41,
+       "pa": 14,
+       "result": "W 41-14",
+       "total_yds": 418,
+       "rush_yds": 134,
+       "pass_yds": 284,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 3,
+       "third_att": 8,
+       "rush": [
+        {
+         "id": "5091725",
+         "name": "Lee Beebe Jr.",
+         "n": 11,
+         "yds": 44,
+         "td": 0
+        },
+        {
+         "id": "5146724",
+         "name": "Turbo Richard",
+         "n": 8,
+         "yds": 38,
+         "td": 1
+        },
+        {
+         "id": "5209424",
+         "name": "Lebron Bond",
+         "n": 2,
+         "yds": 23,
+         "td": 0
+        },
+        {
+         "id": "5146735",
+         "name": "Charlie Becker",
+         "n": 1,
+         "yds": 22,
+         "td": 1
+        },
+        {
+         "id": "4685401",
+         "name": "Josh Hoover",
+         "n": 7,
+         "yds": 9,
+         "td": 0
+        }
+       ],
+       "rec": [
+        {
+         "id": "5146735",
+         "name": "Charlie Becker",
+         "n": 5,
+         "yds": 129,
+         "td": 2
+        },
+        {
+         "id": "5079600",
+         "name": "Nick Marsh",
+         "n": 4,
+         "yds": 55,
+         "td": 1
+        },
+        {
+         "id": "4685464",
+         "name": "Tyler Morris",
+         "n": 2,
+         "yds": 46,
+         "td": 0
+        },
+        {
+         "id": "4685516",
+         "name": "Shazz Preston",
+         "n": 2,
+         "yds": 18,
+         "td": 0
+        },
+        {
+         "id": "5142604",
+         "name": "Brock Schott",
+         "n": 2,
+         "yds": 16,
+         "td": 0
+        },
+        {
+         "id": "5209424",
+         "name": "Lebron Bond",
+         "n": 1,
+         "yds": 13,
+         "td": 0
+        },
+        {
+         "id": "5091725",
+         "name": "Lee Beebe Jr.",
+         "n": 1,
+         "yds": 7,
+         "td": 0
+        }
+       ]
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
-     "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -4413,12 +4518,29 @@
        "to_gained": 1,
        "third_conv": 4,
        "third_att": 9
+      },
+      {
+       "event": "401856760",
+       "date": "2026-11-28",
+       "opp": "Georgia Tech",
+       "opp_id": "59",
+       "site": "H",
+       "pf": 63,
+       "pa": 0,
+       "result": "W 63-0",
+       "total_yds": 600,
+       "rush_yds": 273,
+       "pass_yds": 327,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 10,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
-     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -4613,12 +4735,29 @@
        "to_gained": 1,
        "third_conv": 5,
        "third_att": 9
+      },
+      {
+       "event": "401858314",
+       "date": "2026-11-28",
+       "opp": "Syracuse",
+       "opp_id": "183",
+       "site": "A",
+       "pf": 52,
+       "pa": 17,
+       "result": "W 52-17",
+       "total_yds": 520,
+       "rush_yds": 227,
+       "pass_yds": 293,
+       "to_lost": 1,
+       "to_gained": 4,
+       "third_conv": 6,
+       "third_att": 9
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
-     "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -4813,12 +4952,29 @@
        "to_gained": 0,
        "third_conv": 9,
        "third_att": 14
+      },
+      {
+       "event": "401858311",
+       "date": "2026-11-28",
+       "opp": "Boston College",
+       "opp_id": "103",
+       "site": "H",
+       "pf": 45,
+       "pa": 11,
+       "result": "W 45-11",
+       "total_yds": 533,
+       "rush_yds": 102,
+       "pass_yds": 431,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 7,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24, except passing yards 3,558 in ESPN box scores vs 3,551 on cfbstats; total yards 5,584 in ESPN box scores vs 5,577 on cfbstats",
-     "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "not cross-checked yet: cfbstats has 11 games through 2026-11-27, ESPN 12",
+     "cfbstats_url": null
     }
    }
   },
@@ -5013,11 +5169,28 @@
        "to_gained": 2,
        "third_conv": 7,
        "third_att": 14
+      },
+      {
+       "event": "401856880",
+       "date": "2026-11-27",
+       "opp": "West Virginia",
+       "opp_id": "277",
+       "site": "H",
+       "pf": 52,
+       "pa": 28,
+       "result": "W 52-28",
+       "total_yds": 531,
+       "rush_yds": 111,
+       "pass_yds": 420,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 7,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "cfbstats season totals matched through 2026-11-27",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5213,11 +5386,28 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 11
+      },
+      {
+       "event": "401856756",
+       "date": "2026-11-27",
+       "opp": "Texas A&M",
+       "opp_id": "245",
+       "site": "A",
+       "pf": 16,
+       "pa": 6,
+       "result": "W 16-6",
+       "total_yds": 242,
+       "rush_yds": 99,
+       "pass_yds": 143,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 17
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-26T03:11+00:00",
-     "check": "cfbstats season totals matched through 2026-11-24",
+     "retrieved_at": "2026-11-29T06:52+00:00",
+     "check": "cfbstats season totals matched through 2026-11-27",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5277,6 +5467,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-11-26T03:11+00:00"
+  "retrieved_at": "2026-11-29T06:52+00:00"
  }
 }

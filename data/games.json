@@ -5,7 +5,7 @@
   "season": 2026,
   "espn_id": "4685401",
   "source_url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/athletes/4685401/gamelog?season=2026",
-  "retrieved_at": "2026-11-22T06:10+00:00",
+  "retrieved_at": "2026-11-29T06:52+00:00",
   "games": [
    {
     "date": "2026-09-05",
@@ -176,6 +176,23 @@
     "rush_yds": 17,
     "rush_td": 0,
     "sacks": 1
+   },
+   {
+    "date": "2026-11-28",
+    "espn_event": "401858538",
+    "opp": "Purdue",
+    "site": "H",
+    "level": "FBS",
+    "result": "W 41-14",
+    "cmp": 17,
+    "att": 22,
+    "yds": 284,
+    "td": 3,
+    "int": 0,
+    "rush_att": 7,
+    "rush_yds": 9,
+    "rush_td": 0,
+    "sacks": 2
    }
   ]
  },
@@ -433,14 +450,7 @@
    }
   ]
  },
- "next_game": {
-  "date": "2026-11-28",
-  "opp": "Purdue",
-  "site": "H",
-  "source_url": "https://cfbstats.com/2026/team/306/index.html",
-  "kickoff": "2026-11-28T19:00-05:00",
-  "tv": "FS1"
- },
+ "next_game": null,
  "opp_pass_defense": {
   "method": "Opponent's national rank in passing yards allowed per game (cfbstats.com, FBS). 2025 opponents use final 2025 ranks. 2026 opponents use the current 2026 rank, which moves every week.",
   "2025": {
@@ -464,18 +474,18 @@
    }
   },
   "2026": {
-   "through": "2026-11-24",
+   "through": "2026-11-27",
    "ranks": {
     "North Texas": 82,
     "Western Kentucky": 105,
     "Northwestern": 74,
-    "Rutgers": 89,
-    "Nebraska": 26,
-    "Ohio State": 35,
+    "Rutgers": 90,
+    "Nebraska": 25,
+    "Ohio State": 34,
     "Michigan": 17,
-    "Minnesota": 25,
+    "Minnesota": 27,
     "Washington": 81,
-    "Purdue": 97
+    "Purdue": 98
    },
    "source_url": "https://cfbstats.com/2026/leader/national/team/defense/split01/category02/sort01.html"
   },

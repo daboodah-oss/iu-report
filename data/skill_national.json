@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-11-24",
+   "data_through": "2026-11-27",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -17,41 +17,41 @@
       },
       {
        "rank": 2,
+       "name": "Messiah Burch",
+       "team": "Buffalo",
+       "g": 12,
+       "value": 1440.0
+      },
+      {
+       "rank": 3,
        "name": "Nate Sheppard",
        "team": "Duke",
        "g": 11,
        "value": 1436.0
       },
       {
-       "rank": 3,
+       "rank": 4,
        "name": "Jackson Gutierrez",
        "team": "Navy",
        "g": 10,
        "value": 1405.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "Torrance Burgess Jr.",
        "team": "Texas St",
        "g": 11,
        "value": 1371.0
-      },
-      {
-       "rank": 5,
-       "name": "Jahiem White",
-       "team": "North Texas",
-       "g": 11,
-       "value": 1366.0
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 28,
+       "rank": 30,
        "value": 880.0,
        "g": 11
       },
       "Turbo Richard": {
-       "rank": 55,
+       "rank": 60,
        "value": 745.0,
        "g": 9
       }
@@ -92,33 +92,20 @@
       },
       {
        "rank": 5,
-       "name": "Jahiem White",
-       "team": "North Texas",
-       "g": 11,
-       "value": 16.0
+       "name": "Jaylin Carter",
+       "team": "Memphis",
+       "g": 12,
+       "value": 17.0
       },
       {
        "rank": 5,
        "name": "Jadan Baugh",
        "team": "Florida",
-       "g": 11,
-       "value": 16.0
-      },
-      {
-       "rank": 5,
-       "name": "A'Marion Peterson",
-       "team": "UTSA",
-       "g": 11,
-       "value": 16.0
+       "g": 12,
+       "value": 17.0
       }
      ],
-     "players": {
-      "Turbo Richard": {
-       "rank": 100,
-       "value": 6.0,
-       "g": 9
-      }
-     }
+     "players": {}
     },
     "ypc": {
      "label": "Yards per carry",
@@ -163,7 +150,7 @@
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 26,
+       "rank": 25,
        "value": 6.59,
        "g": 9
       }
@@ -228,7 +215,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-11-26T03:11+00:00"
+   "retrieved_at": "2026-11-29T06:52+00:00"
   },
   "rank_history": [
    {
@@ -351,18 +338,18 @@
     }
    },
    {
-    "through": "2026-11-24",
+    "through": "2026-11-27",
     "ranks": {
      "Lee Beebe Jr.": {
-      "yds": 28,
+      "yds": 30,
       "td": null,
       "ypc": null,
       "ypg": 33
      },
      "Turbo Richard": {
-      "yds": 55,
-      "td": 100,
-      "ypc": 26,
+      "yds": 60,
+      "td": null,
+      "ypc": 25,
       "ypg": 24
      }
     }
@@ -371,7 +358,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-11-24",
+   "data_through": "2026-11-27",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -393,30 +380,30 @@
        "value": 88.0
       },
       {
-       "rank": 3,
+       "rank": 2,
+       "name": "Carson Clark",
+       "team": "San Jose State",
+       "g": 13,
+       "value": 88.0
+      },
+      {
+       "rank": 4,
        "name": "Jeremiah Smith",
        "team": "Ohio State",
        "g": 11,
        "value": 86.0
       },
       {
-       "rank": 3,
+       "rank": 4,
        "name": "DeAree Rogers",
        "team": "N Illinois",
        "g": 11,
        "value": 86.0
-      },
-      {
-       "rank": 5,
-       "name": "Gavin Freeman",
-       "team": "Baylor",
-       "g": 11,
-       "value": 81.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 38,
+       "rank": 40,
        "value": 59.0,
        "g": 11
       }
@@ -470,7 +457,7 @@
        "g": 11
       },
       "Nick Marsh": {
-       "rank": 44,
+       "rank": 48,
        "value": 791.0,
        "g": 11
       }
@@ -524,7 +511,7 @@
        "g": 11
       },
       "Nick Marsh": {
-       "rank": 15,
+       "rank": 16,
        "value": 9.0,
        "g": 11
       }
@@ -573,7 +560,7 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 21,
+       "rank": 18,
        "value": 18.93,
        "g": 11
       },
@@ -632,7 +619,7 @@
        "g": 11
       },
       "Nick Marsh": {
-       "rank": 43,
+       "rank": 44,
        "value": 71.9,
        "g": 11
       }
@@ -643,7 +630,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-11-26T03:11+00:00"
+   "retrieved_at": "2026-11-29T06:52+00:00"
   },
   "rank_history": [
    {
@@ -780,21 +767,21 @@
     }
    },
    {
-    "through": "2026-11-24",
+    "through": "2026-11-27",
     "ranks": {
      "Charlie Becker": {
-      "rec": 38,
+      "rec": 40,
       "yds": 6,
       "td": 6,
-      "ypr": 21,
+      "ypr": 18,
       "ypg": 6
      },
      "Nick Marsh": {
       "rec": null,
-      "yds": 44,
-      "td": 15,
+      "yds": 48,
+      "td": 16,
       "ypr": 26,
-      "ypg": 43
+      "ypg": 44
      }
     }
    }

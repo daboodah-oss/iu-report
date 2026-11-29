@@ -3,7 +3,7 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-11-24",
+  "data_through": "2026-11-27",
   "boards": {
    "yds": {
     "rows": [
@@ -52,15 +52,15 @@
       "src_rating": 178.9
      },
      {
-      "name": "Kevin Jennings",
-      "team": "SMU",
-      "g": 11,
-      "cmp": 255,
-      "att": 363,
-      "yds": 3189,
-      "td": 26,
-      "int": 8,
-      "src_rating": 163.27
+      "name": "Marcus Stokes",
+      "team": "Memphis",
+      "g": 12,
+      "cmp": 225,
+      "att": 342,
+      "yds": 3307,
+      "td": 30,
+      "int": 9,
+      "src_rating": 170.71
      }
     ],
     "hoover_rank": 75,
@@ -92,6 +92,17 @@
       "src_rating": 162.85
      },
      {
+      "name": "Marcus Stokes",
+      "team": "Memphis",
+      "g": 12,
+      "cmp": 225,
+      "att": 342,
+      "yds": 3307,
+      "td": 30,
+      "int": 9,
+      "src_rating": 170.71
+     },
+     {
       "name": "Darian Mensah",
       "team": "Miami",
       "g": 11,
@@ -103,40 +114,18 @@
       "src_rating": 178.9
      },
      {
-      "name": "Marcus Stokes",
-      "team": "Memphis",
-      "g": 11,
-      "cmp": 212,
-      "att": 323,
-      "yds": 3047,
-      "td": 28,
-      "int": 7,
-      "src_rating": 169.16
-     },
-     {
-      "name": "Noah Fifita",
-      "team": "Arizona",
-      "g": 11,
-      "cmp": 280,
-      "att": 392,
-      "yds": 3473,
-      "td": 26,
-      "int": 6,
-      "src_rating": 164.68
-     },
-     {
-      "name": "Kevin Jennings",
-      "team": "SMU",
-      "g": 11,
-      "cmp": 255,
-      "att": 363,
-      "yds": 3189,
-      "td": 26,
+      "name": "Devon Dampier",
+      "team": "Utah",
+      "g": 12,
+      "cmp": 220,
+      "att": 327,
+      "yds": 2928,
+      "td": 29,
       "int": 8,
-      "src_rating": 163.27
+      "src_rating": 166.87
      }
     ],
-    "hoover_rank": 25,
+    "hoover_rank": 27,
     "label": "Passing TD",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort10.html"
    },
@@ -187,18 +176,18 @@
       "src_rating": 164.68
      },
      {
-      "name": "Sam Leavitt",
-      "team": "LSU",
+      "name": "Aaron Philo",
+      "team": "Florida",
       "g": 11,
-      "cmp": 269,
-      "att": 379,
-      "yds": 3019,
-      "td": 20,
-      "int": 12,
-      "src_rating": 148.97
+      "cmp": 155,
+      "att": 218,
+      "yds": 1854,
+      "td": 9,
+      "int": 5,
+      "src_rating": 151.57
      }
     ],
-    "hoover_rank": 82,
+    "hoover_rank": 81,
     "label": "Completion %",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort03.html",
     "qualified": true
@@ -252,16 +241,16 @@
      {
       "name": "Marcus Stokes",
       "team": "Memphis",
-      "g": 11,
-      "cmp": 212,
-      "att": 323,
-      "yds": 3047,
-      "td": 28,
-      "int": 7,
-      "src_rating": 169.16
+      "g": 12,
+      "cmp": 225,
+      "att": 342,
+      "yds": 3307,
+      "td": 30,
+      "int": 9,
+      "src_rating": 170.71
      }
     ],
-    "hoover_rank": 8,
+    "hoover_rank": 9,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -291,6 +280,17 @@
       "src_rating": 181.62
      },
      {
+      "name": "Marcus Stokes",
+      "team": "Memphis",
+      "g": 12,
+      "cmp": 225,
+      "att": 342,
+      "yds": 3307,
+      "td": 30,
+      "int": 9,
+      "src_rating": 170.71
+     },
+     {
       "name": "Michael Hawkins Jr.",
       "team": "WVU",
       "g": 11,
@@ -311,39 +311,6 @@
       "td": 14,
       "int": 1,
       "src_rating": 163.82
-     },
-     {
-      "name": "Darian Mensah",
-      "team": "Miami",
-      "g": 11,
-      "cmp": 267,
-      "att": 354,
-      "yds": 3317,
-      "td": 29,
-      "int": 4,
-      "src_rating": 178.9
-     },
-     {
-      "name": "Tayven Jackson",
-      "team": "North Texas",
-      "g": 10,
-      "cmp": 221,
-      "att": 318,
-      "yds": 3005,
-      "td": 23,
-      "int": 6,
-      "src_rating": 168.98
-     },
-     {
-      "name": "Marcus Stokes",
-      "team": "Memphis",
-      "g": 11,
-      "cmp": 212,
-      "att": 323,
-      "yds": 3047,
-      "td": 28,
-      "int": 7,
-      "src_rating": 169.16
      }
     ],
     "hoover_rank": 9,
@@ -363,7 +330,7 @@
    "int": 2,
    "src_rating": 164.12
   },
-  "retrieved_at": "2026-11-26T03:11+00:00"
+  "retrieved_at": "2026-11-29T06:52+00:00"
  },
  "rank_history": [
   {
@@ -474,13 +441,13 @@
    }
   },
   {
-   "through": "2026-11-24",
+   "through": "2026-11-27",
    "games": 10,
    "ranks": {
     "yds": 75,
-    "td": 25,
-    "pct": 82,
-    "rating": 8,
+    "td": 27,
+    "pct": 81,
+    "rating": 9,
     "ypa": 9
    }
   }
