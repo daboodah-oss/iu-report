@@ -4321,7 +4321,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     }
@@ -4538,7 +4538,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
@@ -4755,7 +4755,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
@@ -4972,7 +4972,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28, except passing yards 3,989 in ESPN box scores vs 3,982 on cfbstats; total yards 6,117 in ESPN box scores vs 6,110 on cfbstats",
      "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
     }
@@ -5189,7 +5189,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
@@ -5406,7 +5406,7 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-11-29T22:55+00:00",
+     "retrieved_at": "2026-11-30T02:14+00:00",
      "check": "cfbstats season totals matched through 2026-11-28",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
@@ -5467,6 +5467,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-11-29T22:55+00:00"
+  "retrieved_at": "2026-11-30T02:14+00:00"
  }
 }
