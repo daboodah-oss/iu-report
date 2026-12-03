@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T11:56-05:00",
+ "at": "2026-12-03T13:30-05:00",
  "failed": [
   "heisman"
  ],
@@ -15,9 +15,9 @@
   "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-11-28",
   "[team] Miami 2026: 12 games; matches cfbstats through 2026-11-28",
   "[team] Texas 2026: 12 games; matches cfbstats through 2026-11-28",
-  "[natref] qb: 44 players stored (1 game logs fetched, 43 unchanged)",
-  "[natref] rb: 44 players stored (1 game logs fetched, 43 unchanged)",
-  "[natref] wr: 56 players stored (2 game logs fetched, 54 unchanged)",
+  "[natref] qb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] rb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] wr: 56 players stored (0 game logs fetched, 56 unchanged)",
   "FAILED sections: heisman"
  ]
 }
