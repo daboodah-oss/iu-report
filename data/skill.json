@@ -126,21 +126,22 @@
       "att": 11,
       "yds": 44,
       "td": 0
+     },
+     {
+      "date": "2026-12-05",
+      "event": "401869534",
+      "opp": "UCLA",
+      "site": "N",
+      "result": "W 31-21",
+      "att": 18,
+      "yds": 88,
+      "td": 1
      }
     ],
-    "cfbstats_row": {
-     "name": "Lee Beebe Jr.",
-     "pos": "RB",
-     "g": 12,
-     "att": 176,
-     "yds": 924,
-     "td": 4,
-     "cfb_id": "1179517"
-    },
-    "cfbstats_through": "2026-11-28",
+    "cfbstats_row": null,
+    "cfbstats_through": "2026-12-04",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
-    "chosen": "named in roster.json",
-    "check_diff": []
+    "chosen": "named in roster.json"
    },
    {
     "name": "Turbo Richard",
@@ -247,21 +248,22 @@
       "att": 8,
       "yds": 38,
       "td": 1
+     },
+     {
+      "date": "2026-12-05",
+      "event": "401869534",
+      "opp": "UCLA",
+      "site": "N",
+      "result": "W 31-21",
+      "att": 17,
+      "yds": 94,
+      "td": 0
      }
     ],
-    "cfbstats_row": {
-     "name": "Turbo Richard",
-     "pos": "RB",
-     "g": 10,
-     "att": 121,
-     "yds": 783,
-     "td": 7,
-     "cfb_id": "50216801"
-    },
-    "cfbstats_through": "2026-11-28",
+    "cfbstats_row": null,
+    "cfbstats_through": "2026-12-04",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
-    "chosen": "named in roster.json",
-    "check_diff": []
+    "chosen": "named in roster.json"
    },
    {
     "name": "Roman Hemby",
@@ -928,7 +930,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-03T20:45+00:00",
+  "retrieved_at": "2026-12-06T06:57+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 RB by rushing yards (cfbstats.com)."
  },
  "wr": {
@@ -1058,21 +1060,22 @@
       "rec": 5,
       "yds": 129,
       "td": 2
+     },
+     {
+      "date": "2026-12-05",
+      "event": "401869534",
+      "opp": "UCLA",
+      "site": "N",
+      "result": "W 31-21",
+      "rec": 3,
+      "yds": 47,
+      "td": 1
      }
     ],
-    "cfbstats_row": {
-     "name": "Charlie Becker",
-     "pos": "WR",
-     "g": 12,
-     "rec": 64,
-     "yds": 1246,
-     "td": 13,
-     "cfb_id": "50304327"
-    },
-    "cfbstats_through": "2026-11-28",
+    "cfbstats_row": null,
+    "cfbstats_through": "2026-12-04",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
-    "chosen": "named in roster.json",
-    "check_diff": []
+    "chosen": "named in roster.json"
    },
    {
     "name": "Nick Marsh",
@@ -1199,21 +1202,22 @@
       "rec": 4,
       "yds": 55,
       "td": 1
+     },
+     {
+      "date": "2026-12-05",
+      "event": "401869534",
+      "opp": "UCLA",
+      "site": "N",
+      "result": "W 31-21",
+      "rec": 1,
+      "yds": 12,
+      "td": 0
      }
     ],
-    "cfbstats_row": {
-     "name": "Nick Marsh",
-     "pos": "WR",
-     "g": 12,
-     "rec": 48,
-     "yds": 846,
-     "td": 10,
-     "cfb_id": "50312177"
-    },
-    "cfbstats_through": "2026-11-28",
+    "cfbstats_row": null,
+    "cfbstats_through": "2026-12-04",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
-    "chosen": "named in roster.json",
-    "check_diff": []
+    "chosen": "named in roster.json"
    },
    {
     "name": "Omar Cooper Jr.",
@@ -1863,7 +1867,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-03T20:45+00:00",
+  "retrieved_at": "2026-12-06T06:57+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 WR/TE by receiving yards (cfbstats.com)."
  }
 }

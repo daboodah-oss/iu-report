@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-11-28",
+   "data_through": "2026-12-04",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -24,17 +24,17 @@
       },
       {
        "rank": 3,
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 13,
+       "value": 1511.0
+      },
+      {
+       "rank": 4,
        "name": "Nate Sheppard",
        "team": "Duke",
        "g": 12,
        "value": 1508.0
-      },
-      {
-       "rank": 4,
-       "name": "Dylan Riley",
-       "team": "Boise St",
-       "g": 12,
-       "value": 1468.0
       },
       {
        "rank": 5,
@@ -46,12 +46,12 @@
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 33,
+       "rank": 35,
        "value": 924.0,
        "g": 12
       },
       "Turbo Richard": {
-       "rank": 56,
+       "rank": 57,
        "value": 783.0,
        "g": 10
       }
@@ -114,7 +114,7 @@
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 88,
+       "rank": 90,
        "value": 7.0,
        "g": 10
       }
@@ -163,7 +163,7 @@
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 26,
+       "rank": 25,
        "value": 6.47,
        "g": 10
       }
@@ -197,27 +197,27 @@
       },
       {
        "rank": 4,
-       "name": "Dylan Riley",
-       "team": "Boise St",
-       "g": 12,
-       "value": 122.33
-      },
-      {
-       "rank": 5,
        "name": "Messiah Burch",
        "team": "Buffalo",
        "g": 12,
        "value": 120.0
+      },
+      {
+       "rank": 5,
+       "name": "Torrance Burgess Jr.",
+       "team": "Texas St",
+       "g": 12,
+       "value": 119.0
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 41,
+       "rank": 42,
        "value": 77.0,
        "g": 12
       },
       "Turbo Richard": {
-       "rank": 34,
+       "rank": 33,
        "value": 78.3,
        "g": 10
       }
@@ -228,7 +228,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-03T20:45+00:00"
+   "retrieved_at": "2026-12-06T06:57+00:00"
   },
   "rank_history": [
    {
@@ -366,12 +366,29 @@
       "ypg": 34
      }
     }
+   },
+   {
+    "through": "2026-12-04",
+    "ranks": {
+     "Lee Beebe Jr.": {
+      "yds": 35,
+      "td": null,
+      "ypc": null,
+      "ypg": 42
+     },
+     "Turbo Richard": {
+      "yds": 57,
+      "td": 90,
+      "ypc": 25,
+      "ypg": 33
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-11-28",
+   "data_through": "2026-12-04",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -416,7 +433,7 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 37,
+       "rank": 40,
        "value": 64.0,
        "g": 12
       }
@@ -470,7 +487,7 @@
        "g": 12
       },
       "Nick Marsh": {
-       "rank": 46,
+       "rank": 49,
        "value": 846.0,
        "g": 12
       }
@@ -529,6 +546,13 @@
        "team": "Indiana",
        "g": 12,
        "value": 13.0
+      },
+      {
+       "rank": 5,
+       "name": "Braden Pegan",
+       "team": "Utah",
+       "g": 13,
+       "value": 13.0
       }
      ],
      "players": {
@@ -565,24 +589,24 @@
       },
       {
        "rank": 3,
-       "name": "Deondre Johnson",
-       "team": "J'ville St",
-       "g": 12,
-       "value": 21.09
-      },
-      {
-       "rank": 4,
        "name": "Jack Foley",
        "team": "Wake Forest",
        "g": 12,
        "value": 20.82
       },
       {
-       "rank": 5,
+       "rank": 4,
        "name": "DJ Epps",
        "team": "WVU",
        "g": 12,
        "value": 20.69
+      },
+      {
+       "rank": 5,
+       "name": "Deondre Johnson",
+       "team": "J'ville St",
+       "g": 13,
+       "value": 20.11
       }
      ],
      "players": {
@@ -657,7 +681,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-03T20:45+00:00"
+   "retrieved_at": "2026-12-06T06:57+00:00"
   },
   "rank_history": [
    {
@@ -806,6 +830,25 @@
      "Nick Marsh": {
       "rec": null,
       "yds": 46,
+      "td": 10,
+      "ypr": 29,
+      "ypg": 49
+     }
+    }
+   },
+   {
+    "through": "2026-12-04",
+    "ranks": {
+     "Charlie Becker": {
+      "rec": 40,
+      "yds": 7,
+      "td": 5,
+      "ypr": 10,
+      "ypg": 7
+     },
+     "Nick Marsh": {
+      "rec": null,
+      "yds": 49,
       "td": 10,
       "ypr": 29,
       "ypg": 49

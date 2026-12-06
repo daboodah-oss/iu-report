@@ -3,7 +3,7 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-11-28",
+  "data_through": "2026-12-04",
   "boards": {
    "yds": {
     "rows": [
@@ -63,7 +63,7 @@
       "src_rating": 162.32
      }
     ],
-    "hoover_rank": 61,
+    "hoover_rank": 63,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
@@ -103,6 +103,17 @@
       "src_rating": 157.84
      },
      {
+      "name": "Devon Dampier",
+      "team": "Utah",
+      "g": 13,
+      "cmp": 243,
+      "att": 367,
+      "yds": 3329,
+      "td": 33,
+      "int": 9,
+      "src_rating": 167.18
+     },
+     {
       "name": "Marcus Stokes",
       "team": "Memphis",
       "g": 12,
@@ -112,28 +123,6 @@
       "td": 30,
       "int": 9,
       "src_rating": 170.71
-     },
-     {
-      "name": "Noah Fifita",
-      "team": "Arizona",
-      "g": 12,
-      "cmp": 293,
-      "att": 410,
-      "yds": 3705,
-      "td": 29,
-      "int": 6,
-      "src_rating": 167.78
-     },
-     {
-      "name": "Devon Dampier",
-      "team": "Utah",
-      "g": 12,
-      "cmp": 220,
-      "att": 327,
-      "yds": 2928,
-      "td": 29,
-      "int": 8,
-      "src_rating": 166.87
      }
     ],
     "hoover_rank": 17,
@@ -167,13 +156,13 @@
      {
       "name": "Blake Baker",
       "team": "La Tech",
-      "g": 11,
-      "cmp": 169,
-      "att": 232,
-      "yds": 2154,
-      "td": 21,
-      "int": 2,
-      "src_rating": 178.99
+      "g": 12,
+      "cmp": 190,
+      "att": 264,
+      "yds": 2418,
+      "td": 22,
+      "int": 4,
+      "src_rating": 173.38
      },
      {
       "name": "Noah Fifita",
@@ -198,7 +187,7 @@
       "src_rating": 151.57
      }
     ],
-    "hoover_rank": 79,
+    "hoover_rank": 78,
     "label": "Completion %",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort03.html",
     "qualified": true
@@ -228,17 +217,6 @@
       "src_rating": 181.49
      },
      {
-      "name": "Blake Baker",
-      "team": "La Tech",
-      "g": 11,
-      "cmp": 169,
-      "att": 232,
-      "yds": 2154,
-      "td": 21,
-      "int": 2,
-      "src_rating": 178.99
-     },
-     {
       "name": "Gio Lopez",
       "team": "Wake Forest",
       "g": 11,
@@ -248,6 +226,17 @@
       "td": 23,
       "int": 1,
       "src_rating": 173.72
+     },
+     {
+      "name": "Blake Baker",
+      "team": "La Tech",
+      "g": 12,
+      "cmp": 190,
+      "att": 264,
+      "yds": 2418,
+      "td": 22,
+      "int": 4,
+      "src_rating": 173.38
      },
      {
       "name": "Marcus Stokes",
@@ -261,24 +250,13 @@
       "src_rating": 170.71
      }
     ],
-    "hoover_rank": 7,
+    "hoover_rank": 6,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
    },
    "ypa": {
     "rows": [
-     {
-      "name": "Deshawn Purdie",
-      "team": "Liberty",
-      "g": 12,
-      "cmp": 163,
-      "att": 247,
-      "yds": 2474,
-      "td": 16,
-      "int": 1,
-      "src_rating": 170.69
-     },
      {
       "name": "Gio Lopez",
       "team": "Wake Forest",
@@ -300,6 +278,17 @@
       "td": 26,
       "int": 4,
       "src_rating": 183.69
+     },
+     {
+      "name": "Deshawn Purdie",
+      "team": "Liberty",
+      "g": 13,
+      "cmp": 172,
+      "att": 265,
+      "yds": 2586,
+      "td": 16,
+      "int": 1,
+      "src_rating": 166.06
      },
      {
       "name": "Marcus Stokes",
@@ -341,7 +330,7 @@
    "int": 2,
    "src_rating": 170.19
   },
-  "retrieved_at": "2026-12-03T20:45+00:00"
+  "retrieved_at": "2026-12-06T06:57+00:00"
  },
  "rank_history": [
   {
@@ -459,6 +448,17 @@
     "td": 17,
     "pct": 79,
     "rating": 7,
+    "ypa": 7
+   }
+  },
+  {
+   "through": "2026-12-04",
+   "games": 11,
+   "ranks": {
+    "yds": 63,
+    "td": 17,
+    "pct": 78,
+    "rating": 6,
     "ypa": 7
    }
   }

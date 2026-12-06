@@ -4318,12 +4318,103 @@
          "td": 0
         }
        ]
+      },
+      {
+       "event": "401869534",
+       "date": "2026-12-05",
+       "opp": "UCLA",
+       "opp_id": "26",
+       "site": "N",
+       "pf": 31,
+       "pa": 21,
+       "result": "W 31-21",
+       "total_yds": 303,
+       "rush_yds": 188,
+       "pass_yds": 115,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 2,
+       "third_att": 11,
+       "rush": [
+        {
+         "id": "5146724",
+         "name": "Turbo Richard",
+         "n": 17,
+         "yds": 94,
+         "td": 0
+        },
+        {
+         "id": "5091725",
+         "name": "Lee Beebe Jr.",
+         "n": 18,
+         "yds": 88,
+         "td": 1
+        },
+        {
+         "id": "5142140",
+         "name": "Khobie Martin",
+         "n": 8,
+         "yds": 29,
+         "td": 0
+        },
+        {
+         "id": "5146735",
+         "name": "Charlie Becker",
+         "n": 1,
+         "yds": 5,
+         "td": 0
+        },
+        {
+         "id": "4685401",
+         "name": "Josh Hoover",
+         "n": 5,
+         "yds": -28,
+         "td": 0
+        }
+       ],
+       "rec": [
+        {
+         "id": "5146735",
+         "name": "Charlie Becker",
+         "n": 3,
+         "yds": 47,
+         "td": 1
+        },
+        {
+         "id": "4685464",
+         "name": "Tyler Morris",
+         "n": 1,
+         "yds": 43,
+         "td": 1
+        },
+        {
+         "id": "5079600",
+         "name": "Nick Marsh",
+         "n": 1,
+         "yds": 12,
+         "td": 0
+        },
+        {
+         "id": "4685516",
+         "name": "Shazz Preston",
+         "n": 2,
+         "yds": 7,
+         "td": 0
+        },
+        {
+         "id": "5276970",
+         "name": "Trevor Gibbs",
+         "n": 1,
+         "yds": 6,
+         "td": 0
+        }
+       ]
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
-     "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
+     "cfbstats_url": null
     }
    }
   },
@@ -4535,12 +4626,29 @@
        "to_gained": 1,
        "third_conv": 10,
        "third_att": 12
+      },
+      {
+       "event": "401869545",
+       "date": "2026-12-05",
+       "opp": "Texas",
+       "opp_id": "251",
+       "site": "N",
+       "pf": 34,
+       "pa": 17,
+       "result": "W 34-17",
+       "total_yds": 397,
+       "rush_yds": 142,
+       "pass_yds": 255,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 14
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
-     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
+     "cfbstats_url": null
     }
    }
   },
@@ -4755,8 +4863,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
    }
@@ -4969,12 +5077,29 @@
        "to_gained": 2,
        "third_conv": 7,
        "third_att": 13
+      },
+      {
+       "event": "401858318",
+       "date": "2026-12-05",
+       "opp": "Wake Forest",
+       "opp_id": "154",
+       "site": "N",
+       "pf": 31,
+       "pa": 34,
+       "result": "L 31-34",
+       "total_yds": 350,
+       "rush_yds": 128,
+       "pass_yds": 222,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 13
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28, except passing yards 3,989 in ESPN box scores vs 3,982 on cfbstats; total yards 6,117 in ESPN box scores vs 6,110 on cfbstats",
-     "cfbstats_url": "https://cfbstats.com/2026/team/415/index.html"
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
+     "cfbstats_url": null
     }
    }
   },
@@ -5186,11 +5311,28 @@
        "to_gained": 0,
        "third_conv": 7,
        "third_att": 13
+      },
+      {
+       "event": "401869533",
+       "date": "2026-12-04",
+       "opp": "Texas Tech",
+       "opp_id": "2641",
+       "site": "N",
+       "pf": 34,
+       "pa": 33,
+       "result": "W 34-33",
+       "total_yds": 523,
+       "rush_yds": 122,
+       "pass_yds": 401,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 6,
+       "third_att": 15
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "cfbstats season totals matched through 2026-12-04",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5403,12 +5545,29 @@
        "to_gained": 2,
        "third_conv": 6,
        "third_att": 17
+      },
+      {
+       "event": "401869545",
+       "date": "2026-12-05",
+       "opp": "Georgia",
+       "opp_id": "61",
+       "site": "N",
+       "pf": 17,
+       "pa": 34,
+       "result": "L 17-34",
+       "total_yds": 289,
+       "rush_yds": 95,
+       "pass_yds": 194,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 5,
+       "third_att": 14
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-03T20:45+00:00",
-     "check": "cfbstats season totals matched through 2026-11-28",
-     "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
+     "retrieved_at": "2026-12-06T06:57+00:00",
+     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
+     "cfbstats_url": null
     }
    }
   }
@@ -5467,6 +5626,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-03T20:45+00:00"
+  "retrieved_at": "2026-12-06T06:57+00:00"
  }
 }
