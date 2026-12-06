@@ -31,10 +31,10 @@ STORED rb: Lee Beebe Jr. 2026 (13 g), Turbo Richard 2026 (11 g), Roman Hemby 202
 STORED wr: Charlie Becker 2026 (13 g), Nick Marsh 2026 (13 g), Omar Cooper Jr. 2025 (16 g), Elijah Sarratt 2025 (14 g), Elijah Sarratt 2024 (13 g), Omar Cooper Jr. 2024 (13 g)
 STORED rb national boards through 2026-12-05
 STORED wr national boards through 2026-12-05
-[natref] qb: 43 players stored (6 game logs fetched, 37 unchanged)
+[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref qb: 43 players through 2026-12-05
-[natref] rb: 46 players stored (9 game logs fetched, 37 unchanged)
+[natref] rb: 46 players stored (0 game logs fetched, 46 unchanged)
 STORED natref rb: 46 players through 2026-12-05
-[natref] wr: 53 players stored (6 game logs fetched, 47 unchanged)
+[natref] wr: 53 players stored (0 game logs fetched, 53 unchanged)
 STORED natref wr: 53 players through 2026-12-05
 FAILED sections: heisman
