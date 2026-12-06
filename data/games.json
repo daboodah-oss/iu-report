@@ -491,9 +491,9 @@
    }
   },
   "2026": {
-   "through": "2026-12-04",
+   "through": "2026-12-05",
    "ranks": {
-    "North Texas": 65,
+    "North Texas": 67,
     "Western Kentucky": 115,
     "Northwestern": 64,
     "Rutgers": 93,
@@ -503,7 +503,7 @@
     "Minnesota": 26,
     "Washington": 83,
     "Purdue": 110,
-    "UCLA": 15
+    "UCLA": 9
    },
    "source_url": "https://cfbstats.com/2026/leader/national/team/defense/split01/category02/sort01.html"
   },

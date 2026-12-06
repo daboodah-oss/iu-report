@@ -3,10 +3,21 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-04",
+  "data_through": "2026-12-05",
   "boards": {
    "yds": {
     "rows": [
+     {
+      "name": "Darian Mensah",
+      "team": "Miami",
+      "g": 13,
+      "cmp": 324,
+      "att": 426,
+      "yds": 3970,
+      "td": 36,
+      "int": 4,
+      "src_rating": 180.35
+     },
      {
       "name": "Drew Mestemaker",
       "team": "Oklahoma State",
@@ -17,17 +28,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Darian Mensah",
-      "team": "Miami",
-      "g": 12,
-      "cmp": 296,
-      "att": 394,
-      "yds": 3748,
-      "td": 34,
-      "int": 4,
-      "src_rating": 181.49
      },
      {
       "name": "Caden Veltkamp",
@@ -63,12 +63,23 @@
       "src_rating": 162.32
      }
     ],
-    "hoover_rank": 63,
+    "hoover_rank": 58,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
    "td": {
     "rows": [
+     {
+      "name": "Darian Mensah",
+      "team": "Miami",
+      "g": 13,
+      "cmp": 324,
+      "att": 426,
+      "yds": 3970,
+      "td": 36,
+      "int": 4,
+      "src_rating": 180.35
+     },
      {
       "name": "Drew Mestemaker",
       "team": "Oklahoma State",
@@ -79,17 +90,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Darian Mensah",
-      "team": "Miami",
-      "g": 12,
-      "cmp": 296,
-      "att": 394,
-      "yds": 3748,
-      "td": 34,
-      "int": 4,
-      "src_rating": 181.49
      },
      {
       "name": "Caden Veltkamp",
@@ -125,7 +125,7 @@
       "src_rating": 170.71
      }
     ],
-    "hoover_rank": 17,
+    "hoover_rank": 13,
     "label": "Passing TD",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort10.html"
    },
@@ -134,24 +134,24 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 12,
-      "cmp": 296,
-      "att": 394,
-      "yds": 3748,
-      "td": 34,
+      "g": 13,
+      "cmp": 324,
+      "att": 426,
+      "yds": 3970,
+      "td": 36,
       "int": 4,
-      "src_rating": 181.49
+      "src_rating": 180.35
      },
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 12,
-      "cmp": 196,
-      "att": 269,
-      "yds": 2623,
-      "td": 26,
+      "g": 13,
+      "cmp": 216,
+      "att": 294,
+      "yds": 2878,
+      "td": 27,
       "int": 4,
-      "src_rating": 183.69
+      "src_rating": 183.29
      },
      {
       "name": "Blake Baker",
@@ -197,35 +197,35 @@
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 12,
-      "cmp": 196,
-      "att": 269,
-      "yds": 2623,
-      "td": 26,
+      "g": 13,
+      "cmp": 216,
+      "att": 294,
+      "yds": 2878,
+      "td": 27,
       "int": 4,
-      "src_rating": 183.69
+      "src_rating": 183.29
      },
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 12,
-      "cmp": 296,
-      "att": 394,
-      "yds": 3748,
-      "td": 34,
+      "g": 13,
+      "cmp": 324,
+      "att": 426,
+      "yds": 3970,
+      "td": 36,
       "int": 4,
-      "src_rating": 181.49
+      "src_rating": 180.35
      },
      {
       "name": "Gio Lopez",
       "team": "Wake Forest",
-      "g": 11,
-      "cmp": 197,
-      "att": 297,
-      "yds": 2917,
-      "td": 23,
-      "int": 1,
-      "src_rating": 173.72
+      "g": 12,
+      "cmp": 210,
+      "att": 316,
+      "yds": 3123,
+      "td": 25,
+      "int": 2,
+      "src_rating": 174.32
      },
      {
       "name": "Blake Baker",
@@ -239,18 +239,18 @@
       "src_rating": 173.38
      },
      {
-      "name": "Marcus Stokes",
-      "team": "Memphis",
+      "name": "Josh Hoover",
+      "team": "Indiana",
       "g": 12,
-      "cmp": 225,
-      "att": 342,
-      "yds": 3307,
-      "td": 30,
-      "int": 9,
-      "src_rating": 170.71
+      "cmp": 156,
+      "att": 254,
+      "yds": 2380,
+      "td": 25,
+      "int": 2,
+      "src_rating": 171.04
      }
     ],
-    "hoover_rank": 6,
+    "hoover_rank": 5,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -260,24 +260,24 @@
      {
       "name": "Gio Lopez",
       "team": "Wake Forest",
-      "g": 11,
-      "cmp": 197,
-      "att": 297,
-      "yds": 2917,
-      "td": 23,
-      "int": 1,
-      "src_rating": 173.72
+      "g": 12,
+      "cmp": 210,
+      "att": 316,
+      "yds": 3123,
+      "td": 25,
+      "int": 2,
+      "src_rating": 174.32
      },
      {
       "name": "Gunner Stockton",
       "team": "Georgia",
-      "g": 12,
-      "cmp": 196,
-      "att": 269,
-      "yds": 2623,
-      "td": 26,
+      "g": 13,
+      "cmp": 216,
+      "att": 294,
+      "yds": 2878,
+      "td": 27,
       "int": 4,
-      "src_rating": 183.69
+      "src_rating": 183.29
      },
      {
       "name": "Deshawn Purdie",
@@ -313,7 +313,7 @@
       "src_rating": 155.73
      }
     ],
-    "hoover_rank": 7,
+    "hoover_rank": 6,
     "label": "Yards per attempt",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort04.html",
     "qualified": true
@@ -322,15 +322,15 @@
   "hoover_row": {
    "name": "Josh Hoover",
    "team": "Indiana",
-   "g": 11,
-   "cmp": 148,
-   "att": 241,
-   "yds": 2265,
-   "td": 23,
+   "g": 12,
+   "cmp": 156,
+   "att": 254,
+   "yds": 2380,
+   "td": 25,
    "int": 2,
-   "src_rating": 170.19
+   "src_rating": 171.04
   },
-  "retrieved_at": "2026-12-06T06:57+00:00"
+  "retrieved_at": "2026-12-06T22:05+00:00"
  },
  "rank_history": [
   {
@@ -452,14 +452,14 @@
    }
   },
   {
-   "through": "2026-12-04",
-   "games": 11,
+   "through": "2026-12-05",
+   "games": 12,
    "ranks": {
-    "yds": 63,
-    "td": 17,
+    "yds": 58,
+    "td": 13,
     "pct": 78,
-    "rating": 6,
-    "ypa": 7
+    "rating": 5,
+    "ypa": 6
    }
   }
  ]

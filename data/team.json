@@ -4412,9 +4412,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
-     "cfbstats_url": null
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
+     "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     }
    }
   },
@@ -4646,9 +4646,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
-     "cfbstats_url": null
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
+     "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
    }
   },
@@ -4863,243 +4863,9 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
-    }
-   }
-  },
-  "2390": {
-   "name": "Miami",
-   "seasons": {
-    "2026": {
-     "games": [
-      {
-       "event": "401858206",
-       "date": "2026-09-04",
-       "opp": "Stanford",
-       "opp_id": "24",
-       "site": "A",
-       "pf": 45,
-       "pa": 6,
-       "result": "W 45-6",
-       "total_yds": 549,
-       "rush_yds": 121,
-       "pass_yds": 428,
-       "to_lost": 1,
-       "to_gained": 0,
-       "third_conv": 8,
-       "third_att": 11
-      },
-      {
-       "event": "401858213",
-       "date": "2026-09-10",
-       "opp": "Florida A&M",
-       "opp_id": "50",
-       "site": "H",
-       "pf": 77,
-       "pa": 7,
-       "result": "W 77-7",
-       "total_yds": 856,
-       "rush_yds": 430,
-       "pass_yds": 426,
-       "to_lost": 1,
-       "to_gained": 0,
-       "third_conv": 1,
-       "third_att": 3
-      },
-      {
-       "event": "401858226",
-       "date": "2026-09-18",
-       "opp": "Wake Forest",
-       "opp_id": "154",
-       "site": "A",
-       "pf": 33,
-       "pa": 20,
-       "result": "W 33-20",
-       "total_yds": 378,
-       "rush_yds": 158,
-       "pass_yds": 220,
-       "to_lost": 0,
-       "to_gained": 1,
-       "third_conv": 5,
-       "third_att": 13
-      },
-      {
-       "event": "401858238",
-       "date": "2026-09-26",
-       "opp": "Central Michigan",
-       "opp_id": "2117",
-       "site": "H",
-       "pf": 52,
-       "pa": 3,
-       "result": "W 52-3",
-       "total_yds": 572,
-       "rush_yds": 201,
-       "pass_yds": 371,
-       "to_lost": 0,
-       "to_gained": 3,
-       "third_conv": 6,
-       "third_att": 9
-      },
-      {
-       "event": "401858249",
-       "date": "2026-10-03",
-       "opp": "Clemson",
-       "opp_id": "228",
-       "site": "A",
-       "pf": 41,
-       "pa": 13,
-       "result": "W 41-13",
-       "total_yds": 419,
-       "rush_yds": 192,
-       "pass_yds": 227,
-       "to_lost": 0,
-       "to_gained": 2,
-       "third_conv": 4,
-       "third_att": 11
-      },
-      {
-       "event": "401858263",
-       "date": "2026-10-17",
-       "opp": "Florida State",
-       "opp_id": "52",
-       "site": "H",
-       "pf": 43,
-       "pa": 35,
-       "result": "W 43-35",
-       "total_yds": 583,
-       "rush_yds": 257,
-       "pass_yds": 326,
-       "to_lost": 1,
-       "to_gained": 2,
-       "third_conv": 8,
-       "third_att": 15
-      },
-      {
-       "event": "401858274",
-       "date": "2026-10-24",
-       "opp": "Pittsburgh",
-       "opp_id": "221",
-       "site": "H",
-       "pf": 52,
-       "pa": 23,
-       "result": "W 52-23",
-       "total_yds": 506,
-       "rush_yds": 119,
-       "pass_yds": 387,
-       "to_lost": 0,
-       "to_gained": 1,
-       "third_conv": 10,
-       "third_att": 15
-      },
-      {
-       "event": "401858282",
-       "date": "2026-10-31",
-       "opp": "North Carolina",
-       "opp_id": "153",
-       "site": "A",
-       "pf": 38,
-       "pa": 35,
-       "result": "W 38-35",
-       "total_yds": 416,
-       "rush_yds": 142,
-       "pass_yds": 274,
-       "to_lost": 0,
-       "to_gained": 1,
-       "third_conv": 6,
-       "third_att": 11
-      },
-      {
-       "event": "401858291",
-       "date": "2026-11-07",
-       "opp": "Notre Dame",
-       "opp_id": "87",
-       "site": "A",
-       "pf": 24,
-       "pa": 31,
-       "result": "L 24-31",
-       "total_yds": 377,
-       "rush_yds": 101,
-       "pass_yds": 276,
-       "to_lost": 2,
-       "to_gained": 0,
-       "third_conv": 6,
-       "third_att": 14
-      },
-      {
-       "event": "401858296",
-       "date": "2026-11-14",
-       "opp": "Duke",
-       "opp_id": "150",
-       "site": "H",
-       "pf": 36,
-       "pa": 25,
-       "result": "W 36-25",
-       "total_yds": 532,
-       "rush_yds": 150,
-       "pass_yds": 382,
-       "to_lost": 0,
-       "to_gained": 1,
-       "third_conv": 6,
-       "third_att": 12
-      },
-      {
-       "event": "401858302",
-       "date": "2026-11-21",
-       "opp": "Virginia Tech",
-       "opp_id": "259",
-       "site": "H",
-       "pf": 28,
-       "pa": 20,
-       "result": "W 28-20",
-       "total_yds": 396,
-       "rush_yds": 155,
-       "pass_yds": 241,
-       "to_lost": 2,
-       "to_gained": 0,
-       "third_conv": 9,
-       "third_att": 14
-      },
-      {
-       "event": "401858311",
-       "date": "2026-11-28",
-       "opp": "Boston College",
-       "opp_id": "103",
-       "site": "H",
-       "pf": 45,
-       "pa": 11,
-       "result": "W 45-11",
-       "total_yds": 533,
-       "rush_yds": 102,
-       "pass_yds": 431,
-       "to_lost": 1,
-       "to_gained": 2,
-       "third_conv": 7,
-       "third_att": 13
-      },
-      {
-       "event": "401858318",
-       "date": "2026-12-05",
-       "opp": "Wake Forest",
-       "opp_id": "154",
-       "site": "N",
-       "pf": 31,
-       "pa": 34,
-       "result": "L 31-34",
-       "total_yds": 350,
-       "rush_yds": 128,
-       "pass_yds": 222,
-       "to_lost": 0,
-       "to_gained": 1,
-       "third_conv": 6,
-       "third_att": 13
-      }
-     ],
-     "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
-     "cfbstats_url": null
     }
    }
   },
@@ -5331,8 +5097,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "cfbstats season totals matched through 2026-12-04",
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5565,18 +5331,252 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-06T06:57+00:00",
-     "check": "not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13",
-     "cfbstats_url": null
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
+     "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
+    }
+   }
+  },
+  "154": {
+   "name": "Wake Forest",
+   "seasons": {
+    "2026": {
+     "games": [
+      {
+       "event": "401858204",
+       "date": "2026-09-03",
+       "opp": "Akron",
+       "opp_id": "2006",
+       "site": "H",
+       "pf": 38,
+       "pa": 16,
+       "result": "W 38-16",
+       "total_yds": 559,
+       "rush_yds": 203,
+       "pass_yds": 356,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 7,
+       "third_att": 15
+      },
+      {
+       "event": "401858224",
+       "date": "2026-09-12",
+       "opp": "Purdue",
+       "opp_id": "2509",
+       "site": "A",
+       "pf": 38,
+       "pa": 36,
+       "result": "W 38-36",
+       "total_yds": 411,
+       "rush_yds": 186,
+       "pass_yds": 225,
+       "to_lost": 0,
+       "to_gained": 0,
+       "third_conv": 5,
+       "third_att": 11
+      },
+      {
+       "event": "401858226",
+       "date": "2026-09-18",
+       "opp": "Miami",
+       "opp_id": "2390",
+       "site": "H",
+       "pf": 20,
+       "pa": 33,
+       "result": "L 20-33",
+       "total_yds": 334,
+       "rush_yds": 22,
+       "pass_yds": 312,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 4,
+       "third_att": 12
+      },
+      {
+       "event": "401858243",
+       "date": "2026-09-26",
+       "opp": "Louisville",
+       "opp_id": "97",
+       "site": "A",
+       "pf": 30,
+       "pa": 27,
+       "result": "W 30-27",
+       "total_yds": 402,
+       "rush_yds": 177,
+       "pass_yds": 225,
+       "to_lost": 1,
+       "to_gained": 1,
+       "third_conv": 2,
+       "third_att": 10
+      },
+      {
+       "event": "401858251",
+       "date": "2026-10-03",
+       "opp": "Stanford",
+       "opp_id": "24",
+       "site": "H",
+       "pf": 57,
+       "pa": 3,
+       "result": "W 57-3",
+       "total_yds": 519,
+       "rush_yds": 197,
+       "pass_yds": 322,
+       "to_lost": 1,
+       "to_gained": 1,
+       "third_conv": 10,
+       "third_att": 13
+      },
+      {
+       "event": "401858260",
+       "date": "2026-10-10",
+       "opp": "NC State",
+       "opp_id": "152",
+       "site": "A",
+       "pf": 38,
+       "pa": 14,
+       "result": "W 38-14",
+       "total_yds": 387,
+       "rush_yds": 84,
+       "pass_yds": 303,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 7,
+       "third_att": 13
+      },
+      {
+       "event": "401858269",
+       "date": "2026-10-17",
+       "opp": "California",
+       "opp_id": "25",
+       "site": "A",
+       "pf": 41,
+       "pa": 7,
+       "result": "W 41-7",
+       "total_yds": 509,
+       "rush_yds": 220,
+       "pass_yds": 289,
+       "to_lost": 0,
+       "to_gained": 0,
+       "third_conv": 8,
+       "third_att": 14
+      },
+      {
+       "event": "401858284",
+       "date": "2026-10-31",
+       "opp": "Virginia",
+       "opp_id": "258",
+       "site": "H",
+       "pf": 51,
+       "pa": 7,
+       "result": "W 51-7",
+       "total_yds": 538,
+       "rush_yds": 309,
+       "pass_yds": 229,
+       "to_lost": 0,
+       "to_gained": 1,
+       "third_conv": 9,
+       "third_att": 14
+      },
+      {
+       "event": "401858290",
+       "date": "2026-11-07",
+       "opp": "Merrimack",
+       "opp_id": "2771",
+       "site": "H",
+       "pf": 77,
+       "pa": 0,
+       "result": "W 77-0",
+       "total_yds": 730,
+       "rush_yds": 184,
+       "pass_yds": 546,
+       "to_lost": 0,
+       "to_gained": 2,
+       "third_conv": 4,
+       "third_att": 7
+      },
+      {
+       "event": "401858301",
+       "date": "2026-11-14",
+       "opp": "SMU",
+       "opp_id": "2567",
+       "site": "A",
+       "pf": 49,
+       "pa": 7,
+       "result": "W 49-7",
+       "total_yds": 535,
+       "rush_yds": 286,
+       "pass_yds": 249,
+       "to_lost": 1,
+       "to_gained": 3,
+       "third_conv": 10,
+       "third_att": 15
+      },
+      {
+       "event": "401858310",
+       "date": "2026-11-21",
+       "opp": "Georgia Tech",
+       "opp_id": "59",
+       "site": "A",
+       "pf": 50,
+       "pa": 29,
+       "result": "W 50-29",
+       "total_yds": 607,
+       "rush_yds": 258,
+       "pass_yds": 349,
+       "to_lost": 1,
+       "to_gained": 3,
+       "third_conv": 4,
+       "third_att": 8
+      },
+      {
+       "event": "401858312",
+       "date": "2026-11-28",
+       "opp": "Duke",
+       "opp_id": "150",
+       "site": "H",
+       "pf": 31,
+       "pa": 7,
+       "result": "W 31-7",
+       "total_yds": 364,
+       "rush_yds": 148,
+       "pass_yds": 216,
+       "to_lost": 1,
+       "to_gained": 2,
+       "third_conv": 6,
+       "third_att": 13
+      },
+      {
+       "event": "401858318",
+       "date": "2026-12-05",
+       "opp": "Miami",
+       "opp_id": "2390",
+       "site": "N",
+       "pf": 34,
+       "pa": 31,
+       "result": "W 34-31",
+       "total_yds": 342,
+       "rush_yds": 136,
+       "pass_yds": 206,
+       "to_lost": 1,
+       "to_gained": 0,
+       "third_conv": 7,
+       "third_att": 11
+      }
+     ],
+     "complete": false,
+     "retrieved_at": "2026-12-06T22:05+00:00",
+     "check": "cfbstats season totals matched through 2026-12-05",
+     "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
    }
   }
  },
  "ap": {
   "poll": "AP Top 25",
-  "week": "Week 14",
-  "headline": "2026 NCAA Football Rankings - AP Poll Week 14",
-  "date": "2026-11-29",
+  "week": "Week 15",
+  "headline": "2026 NCAA Football Rankings - AP Poll Week 15",
+  "date": "2026-12-06",
   "season": 2026,
   "top": [
    {
@@ -5585,8 +5585,8 @@
     "name": "Georgia",
     "nickname": "Bulldogs",
     "abbr": "UGA",
-    "record": "11-1",
-    "first_place": 58
+    "record": "12-1",
+    "first_place": 57
    },
    {
     "rank": 2,
@@ -5594,8 +5594,8 @@
     "name": "Utah",
     "nickname": "Utes",
     "abbr": "UTAH",
-    "record": "12-0",
-    "first_place": 12
+    "record": "13-0",
+    "first_place": 9
    },
    {
     "rank": 3,
@@ -5608,11 +5608,11 @@
    },
    {
     "rank": 4,
-    "team_id": "2390",
-    "name": "Miami",
-    "nickname": "Hurricanes",
-    "abbr": "MIA",
-    "record": "11-1",
+    "team_id": "154",
+    "name": "Wake Forest",
+    "nickname": "Demon Deacons",
+    "abbr": "WAKE",
+    "record": "12-1",
     "first_place": 0
    },
    {
@@ -5621,11 +5621,11 @@
     "name": "Texas",
     "nickname": "Longhorns",
     "abbr": "TEX",
-    "record": "10-2",
+    "record": "10-3",
     "first_place": 0
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-06T06:57+00:00"
+  "retrieved_at": "2026-12-06T22:05+00:00"
  }
 }

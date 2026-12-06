@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-04",
+   "data_through": "2026-12-05",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -40,20 +40,20 @@
        "rank": 5,
        "name": "Messiah Burch",
        "team": "Buffalo",
-       "g": 12,
-       "value": 1440.0
+       "g": 13,
+       "value": 1460.0
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 35,
-       "value": 924.0,
-       "g": 12
+       "rank": 27,
+       "value": 1012.0,
+       "g": 13
       },
       "Turbo Richard": {
-       "rank": 57,
-       "value": 783.0,
-       "g": 10
+       "rank": 41,
+       "value": 877.0,
+       "g": 11
       }
      }
     },
@@ -110,13 +110,20 @@
        "team": "Florida",
        "g": 12,
        "value": 17.0
+      },
+      {
+       "rank": 5,
+       "name": "A'Marion Peterson",
+       "team": "UTSA",
+       "g": 12,
+       "value": 17.0
       }
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 90,
+       "rank": 91,
        "value": 7.0,
-       "g": 10
+       "g": 11
       }
      }
     },
@@ -127,24 +134,24 @@
      "top": [
       {
        "rank": 1,
-       "name": "A'Marion Peterson",
-       "team": "UTSA",
-       "g": 11,
-       "value": 8.3
-      },
-      {
-       "rank": 2,
        "name": "Jaylin Lucas",
        "team": "Tulane",
        "g": 12,
        "value": 8.23
       },
       {
-       "rank": 3,
+       "rank": 2,
        "name": "Cole Tabb",
        "team": "Cincinnati",
        "g": 12,
        "value": 8.22
+      },
+      {
+       "rank": 3,
+       "name": "A'Marion Peterson",
+       "team": "UTSA",
+       "g": 12,
+       "value": 7.87
       },
       {
        "rank": 4,
@@ -163,9 +170,9 @@
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 25,
-       "value": 6.47,
-       "g": 10
+       "rank": 29,
+       "value": 6.36,
+       "g": 11
       }
      }
     },
@@ -197,29 +204,29 @@
       },
       {
        "rank": 4,
-       "name": "Messiah Burch",
-       "team": "Buffalo",
-       "g": 12,
-       "value": 120.0
-      },
-      {
-       "rank": 5,
        "name": "Torrance Burgess Jr.",
        "team": "Texas St",
        "g": 12,
        "value": 119.0
+      },
+      {
+       "rank": 5,
+       "name": "Dylan Riley",
+       "team": "Boise St",
+       "g": 13,
+       "value": 116.23
       }
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 42,
-       "value": 77.0,
-       "g": 12
+       "rank": 35,
+       "value": 77.85,
+       "g": 13
       },
       "Turbo Richard": {
-       "rank": 33,
-       "value": 78.3,
-       "g": 10
+       "rank": 29,
+       "value": 79.73,
+       "g": 11
       }
      }
     }
@@ -228,7 +235,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-06T06:57+00:00"
+   "retrieved_at": "2026-12-06T22:05+00:00"
   },
   "rank_history": [
    {
@@ -368,19 +375,19 @@
     }
    },
    {
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "ranks": {
      "Lee Beebe Jr.": {
-      "yds": 35,
+      "yds": 27,
       "td": null,
       "ypc": null,
-      "ypg": 42
+      "ypg": 35
      },
      "Turbo Richard": {
-      "yds": 57,
-      "td": 90,
-      "ypc": 25,
-      "ypg": 33
+      "yds": 41,
+      "td": 91,
+      "ypc": 29,
+      "ypg": 29
      }
     }
    }
@@ -388,7 +395,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-04",
+   "data_through": "2026-12-05",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -433,9 +440,9 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 40,
-       "value": 64.0,
-       "g": 12
+       "rank": 34,
+       "value": 67.0,
+       "g": 13
       }
      }
     },
@@ -460,36 +467,36 @@
       },
       {
        "rank": 3,
+       "name": "Carlos Hernandez",
+       "team": "Wake Forest",
+       "g": 13,
+       "value": 1347.0
+      },
+      {
+       "rank": 4,
        "name": "Reed Harris",
        "team": "Arizona State",
        "g": 12,
        "value": 1332.0
       },
       {
-       "rank": 4,
-       "name": "Umari Hatcher",
-       "team": "Syracuse",
-       "g": 12,
-       "value": 1274.0
-      },
-      {
        "rank": 5,
-       "name": "Isaiah Myers",
-       "team": "MO State",
-       "g": 12,
-       "value": 1273.0
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 13,
+       "value": 1293.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 7,
-       "value": 1246.0,
-       "g": 12
+       "rank": 5,
+       "value": 1293.0,
+       "g": 13
       },
       "Nick Marsh": {
-       "rank": 49,
-       "value": 846.0,
-       "g": 12
+       "rank": 46,
+       "value": 858.0,
+       "g": 13
       }
      }
     },
@@ -521,50 +528,29 @@
       },
       {
        "rank": 4,
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 13,
+       "value": 14.0
+      },
+      {
+       "rank": 4,
        "name": "Collin Dixon",
        "team": "Illinois",
        "g": 12,
        "value": 14.0
-      },
-      {
-       "rank": 5,
-       "name": "Malachi Toney",
-       "team": "Miami",
-       "g": 8,
-       "value": 13.0
-      },
-      {
-       "rank": 5,
-       "name": "Reed Harris",
-       "team": "Arizona State",
-       "g": 12,
-       "value": 13.0
-      },
-      {
-       "rank": 5,
-       "name": "Charlie Becker",
-       "team": "Indiana",
-       "g": 12,
-       "value": 13.0
-      },
-      {
-       "rank": 5,
-       "name": "Braden Pegan",
-       "team": "Utah",
-       "g": 13,
-       "value": 13.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 5,
-       "value": 13.0,
-       "g": 12
+       "rank": 4,
+       "value": 14.0,
+       "g": 13
       },
       "Nick Marsh": {
        "rank": 10,
        "value": 10.0,
-       "g": 12
+       "g": 13
       }
      }
     },
@@ -577,8 +563,8 @@
        "rank": 1,
        "name": "Aidan Mizell",
        "team": "UCLA",
-       "g": 10,
-       "value": 27.75
+       "g": 11,
+       "value": 24.38
       },
       {
        "rank": 2,
@@ -591,8 +577,8 @@
        "rank": 3,
        "name": "Jack Foley",
        "team": "Wake Forest",
-       "g": 12,
-       "value": 20.82
+       "g": 13,
+       "value": 21.2
       },
       {
        "rank": 4,
@@ -611,14 +597,14 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 10,
-       "value": 19.47,
-       "g": 12
+       "rank": 11,
+       "value": 19.3,
+       "g": 13
       },
       "Nick Marsh": {
-       "rank": 29,
-       "value": 17.63,
-       "g": 12
+       "rank": 28,
+       "value": 17.51,
+       "g": 13
       }
      }
     },
@@ -666,13 +652,13 @@
      "players": {
       "Charlie Becker": {
        "rank": 7,
-       "value": 103.8,
-       "g": 12
+       "value": 99.5,
+       "g": 13
       },
       "Nick Marsh": {
-       "rank": 49,
-       "value": 70.5,
-       "g": 12
+       "rank": 59,
+       "value": 66.0,
+       "g": 13
       }
      }
     }
@@ -681,7 +667,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-06T06:57+00:00"
+   "retrieved_at": "2026-12-06T22:05+00:00"
   },
   "rank_history": [
    {
@@ -837,21 +823,21 @@
     }
    },
    {
-    "through": "2026-12-04",
+    "through": "2026-12-05",
     "ranks": {
      "Charlie Becker": {
-      "rec": 40,
-      "yds": 7,
-      "td": 5,
-      "ypr": 10,
+      "rec": 34,
+      "yds": 5,
+      "td": 4,
+      "ypr": 11,
       "ypg": 7
      },
      "Nick Marsh": {
       "rec": null,
-      "yds": 49,
+      "yds": 46,
       "td": 10,
-      "ypr": 29,
-      "ypg": 49
+      "ypr": 28,
+      "ypg": 59
      }
     }
    }

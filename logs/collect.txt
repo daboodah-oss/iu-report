@@ -6,39 +6,35 @@ Traceback (most recent call last):
     if len(odds) < 8: raise ValueError(f"only {len(odds)} odds rows read from BetMGM")
                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ValueError: only 6 odds rows read from BetMGM
-[schedule] 2026: 13 games, 12 played
+[schedule] 2026: 13 games, 13 played
 [schedule] ESPN finals seen: 13, latest 2026-12-05 W 31-21
-[schedule] 2026-12-05 UCLA: final from ESPN (W 31-21)
-quick check: new final 2026-12-05 UCLA W 31-21
 [games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)
-ADDED Hoover game 12: UCLA W 31-21
-[games] added Hoover 2026-12-05 UCLA W 31-21
 UPDATED next game: None
-UPDATED national through 2026-12-04 {'yds': 63, 'td': 17, 'pct': 78, 'rating': 6, 'ypa': 7}
+UPDATED national through 2026-12-05 {'yds': 58, 'td': 13, 'pct': 78, 'rating': 5, 'ypa': 6}
 [heisman] FAILED: only 6 odds rows read from BetMGM
 UPDATED cohort: Jeremiah Smith, Devon Dampier, Darian Mensah, Gio Lopez
 UPDATED opponent pass-D ranks
-STORED AP Top 25 2026-11-29 1 Georgia, 2 Utah, 3 Notre Dame, 4 Miami, 5 Texas
+STORED AP Top 25 2026-12-06 1 Georgia, 2 Utah, 3 Notre Dame, 4 Wake Forest, 5 Texas
 STORED team Indiana 2026: 13 games
-[team] Indiana 2026: 13 games; not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13
+[team] Indiana 2026: 13 games; matches cfbstats through 2026-12-05
 STORED team Georgia 2026: 13 games
-[team] Georgia 2026: 13 games; not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13
+[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-05
 STORED team Utah 2026: 13 games
-[team] Utah 2026: 13 games; matches cfbstats through 2026-12-04
+[team] Utah 2026: 13 games; matches cfbstats through 2026-12-05
 STORED team Notre Dame 2026: 12 games
-[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-04
-STORED team Miami 2026: 13 games
-[team] Miami 2026: 13 games; not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13
+[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-05
+STORED team Wake Forest 2026: 13 games
+[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-05
 STORED team Texas 2026: 13 games
-[team] Texas 2026: 13 games; not cross-checked yet: cfbstats has 12 games through 2026-12-04, ESPN 13
+[team] Texas 2026: 13 games; matches cfbstats through 2026-12-05
 STORED rb: Lee Beebe Jr. 2026 (13 g), Turbo Richard 2026 (11 g), Roman Hemby 2025 (16 g), Kaelon Black 2025 (16 g), Justice Ellison 2024 (13 g), Ty Son Lawton 2024 (13 g)
 STORED wr: Charlie Becker 2026 (13 g), Nick Marsh 2026 (13 g), Omar Cooper Jr. 2025 (16 g), Elijah Sarratt 2025 (14 g), Elijah Sarratt 2024 (13 g), Omar Cooper Jr. 2024 (13 g)
-STORED rb national boards through 2026-12-04
-STORED wr national boards through 2026-12-04
-[natref] qb: 42 players stored (5 game logs fetched, 37 unchanged)
-STORED natref qb: 42 players through 2026-12-04
-[natref] rb: 44 players stored (5 game logs fetched, 39 unchanged)
-STORED natref rb: 44 players through 2026-12-04
-[natref] wr: 55 players stored (4 game logs fetched, 51 unchanged)
-STORED natref wr: 55 players through 2026-12-04
+STORED rb national boards through 2026-12-05
+STORED wr national boards through 2026-12-05
+[natref] qb: 43 players stored (6 game logs fetched, 37 unchanged)
+STORED natref qb: 43 players through 2026-12-05
+[natref] rb: 46 players stored (9 game logs fetched, 37 unchanged)
+STORED natref rb: 46 players through 2026-12-05
+[natref] wr: 53 players stored (6 game logs fetched, 47 unchanged)
+STORED natref wr: 53 players through 2026-12-05
 FAILED sections: heisman

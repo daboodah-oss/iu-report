@@ -138,10 +138,19 @@
       "td": 1
      }
     ],
-    "cfbstats_row": null,
-    "cfbstats_through": "2026-12-04",
+    "cfbstats_row": {
+     "name": "Lee Beebe Jr.",
+     "pos": "RB",
+     "g": 13,
+     "att": 194,
+     "yds": 1012,
+     "td": 5,
+     "cfb_id": "1179517"
+    },
+    "cfbstats_through": "2026-12-05",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
-    "chosen": "named in roster.json"
+    "chosen": "named in roster.json",
+    "check_diff": []
    },
    {
     "name": "Turbo Richard",
@@ -260,10 +269,19 @@
       "td": 0
      }
     ],
-    "cfbstats_row": null,
-    "cfbstats_through": "2026-12-04",
+    "cfbstats_row": {
+     "name": "Turbo Richard",
+     "pos": "RB",
+     "g": 11,
+     "att": 138,
+     "yds": 877,
+     "td": 7,
+     "cfb_id": "50216801"
+    },
+    "cfbstats_through": "2026-12-05",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
-    "chosen": "named in roster.json"
+    "chosen": "named in roster.json",
+    "check_diff": []
    },
    {
     "name": "Roman Hemby",
@@ -930,7 +948,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-06T06:57+00:00",
+  "retrieved_at": "2026-12-06T22:05+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 RB by rushing yards (cfbstats.com)."
  },
  "wr": {
@@ -1072,10 +1090,19 @@
       "td": 1
      }
     ],
-    "cfbstats_row": null,
-    "cfbstats_through": "2026-12-04",
+    "cfbstats_row": {
+     "name": "Charlie Becker",
+     "pos": "WR",
+     "g": 13,
+     "rec": 67,
+     "yds": 1293,
+     "td": 14,
+     "cfb_id": "50304327"
+    },
+    "cfbstats_through": "2026-12-05",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
-    "chosen": "named in roster.json"
+    "chosen": "named in roster.json",
+    "check_diff": []
    },
    {
     "name": "Nick Marsh",
@@ -1214,10 +1241,19 @@
       "td": 0
      }
     ],
-    "cfbstats_row": null,
-    "cfbstats_through": "2026-12-04",
+    "cfbstats_row": {
+     "name": "Nick Marsh",
+     "pos": "WR",
+     "g": 13,
+     "rec": 49,
+     "yds": 858,
+     "td": 10,
+     "cfb_id": "50312177"
+    },
+    "cfbstats_through": "2026-12-05",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
-    "chosen": "named in roster.json"
+    "chosen": "named in roster.json",
+    "check_diff": []
    },
    {
     "name": "Omar Cooper Jr.",
@@ -1867,7 +1903,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-06T06:57+00:00",
+  "retrieved_at": "2026-12-06T22:05+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 WR/TE by receiving yards (cfbstats.com)."
  }
 }
