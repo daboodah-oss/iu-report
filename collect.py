@@ -365,6 +365,10 @@ def espn_player(name):
     return None, None
 
 
+# A BetMGM odds cell that means "no current price": blank, "[off the board]", OFF, N/A or a dash.
+OFF_BOARD = re.compile(r"(?i)(nan|\[?\s*off(\s+the\s+board)?\s*\]?|n/?a|[-\u2013\u2014])?")
+
+
 @section("heisman")
 def heisman():
     html = get(BETMGM).text
@@ -374,10 +378,19 @@ def heisman():
     t = next(x for x in pd.read_html(io.StringIO(html)) if any("odds" in str(c).lower() for c in x.columns))
     pcol = next(c for c in t.columns if "player" in str(c).lower())
     ocol = next(c for c in t.columns if "odds" in str(c).lower() and "open" not in str(c).lower())
-    h = U.load("heisman.json"); odds, new = {}, {}
+    h = U.load("heisman.json"); odds, new, off = {}, {}, []
+    rows = 0  # this week's list: every row of BetMGM's table that names a player
     for _, r in t.iterrows():
-        o = re.sub(r"[^\d+-]", "", str(r[ocol]))
-        if not re.fullmatch(r"[+-]?\d+", o): continue
+        player, cell = str(r[pcol]).strip(), str(r[ocol]).strip()
+        o = re.sub(r"[^\d+-]", "", cell)
+        priced = re.fullmatch(r"[+-]?\d+", o)
+        if not player or player.lower() == "nan":
+            if priced: raise ValueError(f"BetMGM odds {cell!r} with no player name")
+            continue
+        rows += 1
+        if not priced:
+            if OFF_BOARD.fullmatch(cell): off.append(player); continue
+            raise ValueError(f"unreadable BetMGM odds for {player}: {cell!r}")
         mm = re.match(r"\s*(.+?)\s*\(([^)]*)\)\s*$", str(r[pcol]))
         name, school = (mm.group(1), mm.group(2)) if mm else (str(r[pcol]).strip(), "")
         odds[name] = int(o)
@@ -385,7 +398,11 @@ def heisman():
             try: _, pos = espn_player(name)
             except Exception: pos = None
             new[name] = {"school": school, "pos": pos or "?"}
-    if len(odds) < 8: raise ValueError(f"only {len(odds)} odds rows read from BetMGM")
+    # Every row of the week's list must be read: priced, or marked off the board / left blank by BetMGM.  The list
+    # shrinks late in the season, so the count is checked against the page's own rows, not a fixed number.
+    if len(odds) + len(off) != rows: raise ValueError(f"read {len(odds)} priced + {len(off)} off-board of {rows} BetMGM rows")
+    if len(odds) < 2: raise ValueError(f"only {len(odds)} priced players in BetMGM's list of {rows}")
+    log(f"[heisman] BetMGM list: {rows} players, {len(odds)} priced" + (f"; off the board or blank: {', '.join(off)}" if off else ""))
     U.heisman({"book": "BetMGM", "as_of": as_of, "outlet": "BetMGM", "url": BETMGM, "odds": odds, "players": new})
 
 
