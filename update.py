@@ -245,19 +245,36 @@ def check_team_game(g, tag):
 
 
 YARD_KEYS = {"rush_yds", "pass_yds", "total_yds", "yds"}
-LABEL = {"rush_yds": "rushing yards", "pass_yds": "passing yards", "total_yds": "total yards", "yds": "yards"}
+THIRD_KEYS = {"third_att", "third_conv"}
+TO_KEYS = {"to_lost", "to_gained"}
+LABEL = {"rush_yds": "rushing yards", "pass_yds": "passing yards", "total_yds": "total yards", "yds": "yards",
+         "third_att": "third-down attempts", "third_conv": "third-down conversions",
+         "to_lost": "turnovers lost", "to_gained": "turnovers gained"}
+TEAM_YARD_PCT = 0.005  # Jeff, 2026-11-11 (college-football docs/claude-spec-warnings-model-v2.md Part 1): was 0.002
+THIRD_TOL = 5          # same spec, Part 1: third-down attempts / conversions may differ by 5 per season (was exact)
+TO_TOL = 1             # same spec, Part 1: turnovers lost / gained may differ by 1 per season (was exact)
+
+
+def tolerance(k, v):
+    """How far ESPN's summed value may sit from cfbstats' season value `v` for key k (0 = must match exactly).
+    Games, points, carries, catches and TD stay exact."""
+    if k in ("rush_yds", "pass_yds", "total_yds"): return max(5, round(TEAM_YARD_PCT * abs(v)))
+    if k == "yds": return max(3, round(0.005 * abs(v)))
+    if k in THIRD_KEYS: return THIRD_TOL
+    if k in TO_KEYS: return TO_TOL
+    return 0
 
 
 def compare(got, want, tag):
-    """Counts (games, points, turnovers, third downs, carries, catches, TD) must match exactly.  Season yardage may
-    differ by a hair (a late stat correction on one side): up to max(5, 0.2%) for teams or max(3, 0.5%) for players.
+    """Counts (games, points, carries, catches, TD) must match exactly.  Season yardage may differ by a hair (a late
+    stat correction on one side): up to max(5, 0.5%) for teams or max(3, 0.5%) for players.  Team third-down
+    attempts and conversions may differ by up to 5 per season (THIRD_TOL), turnovers lost / gained by 1 (TO_TOL).
     Any such difference is returned as a note that is shown on the page; anything larger is refused."""
     notes, bad = [], {}
     for k, v in want.items():
         g = got.get(k)
         if g == v: continue
-        tol = max(5, round(0.002 * abs(v))) if k in ("rush_yds", "pass_yds", "total_yds") else max(3, round(0.005 * abs(v))) if k == "yds" else 0
-        if k in YARD_KEYS and abs(g - v) <= tol: notes.append(f"{LABEL[k]} {g:,} in ESPN box scores vs {v:,} on cfbstats")
+        if g is not None and abs(g - v) <= tolerance(k, v): notes.append(f"{LABEL[k]} {g:,} in ESPN box scores vs {v:,} on cfbstats")
         else: bad[k] = (g, v)
     if bad: die(f"{tag}: ESPN box scores disagree with cfbstats season totals {bad} (ESPN, cfbstats)")
     return notes
