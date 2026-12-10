@@ -1,2 +1,2 @@
 OK  games=12  verdict: Through 12 games, Hoover leads Mendoza's 2025 line in 0 of 5 (1 tied) and Rourke's 2024 line in 0 of 5 headline passing measures. At the same point he is 378 yards and 7 passing TD behind Mendoza and 662 yards and 4 passing TD behind Rourke.
-    sha256=6fb281632da63470  bytes=365137
+    sha256=9b2e2fde95aa017c  bytes=365137
