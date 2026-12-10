@@ -1,18 +1,11 @@
-Traceback (most recent call last):
-  File "/home/runner/work/iu-report/iu-report/collect.py", line 85, in run
-    out = fn(*a, **k)
-          ^^^^^^^^^^^
-  File "/home/runner/work/iu-report/iu-report/collect.py", line 388, in heisman
-    if len(odds) < 8: raise ValueError(f"only {len(odds)} odds rows read from BetMGM")
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ValueError: only 6 odds rows read from BetMGM
-[schedule] 2026: 13 games, 13 played
+[schedule] 2026: 14 games, 13 played
 [schedule] ESPN finals seen: 13, latest 2026-12-05 W 31-21
 [games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)
-UPDATED next game: None
+UPDATED next game: {'date': '2026-12-18', 'opp': 'BYU', 'site': 'A', 'source_url': 'https://cfbstats.com/2026/team/306/index.html'}
 UPDATED national through 2026-12-05 {'yds': 58, 'td': 13, 'pct': 78, 'rating': 5, 'ypa': 6}
-[heisman] FAILED: only 6 odds rows read from BetMGM
-UPDATED cohort: Jeremiah Smith, Devon Dampier, Darian Mensah, Gio Lopez
+[heisman] BetMGM list: 4 players, 4 priced
+ADDED BetMGM 2026-12-08 Hoover: None
+UPDATED cohort: Jeremiah Smith, Devon Dampier, Gio Lopez, Darian Mensah
 UPDATED opponent pass-D ranks
 STORED AP Top 25 2026-12-06 1 Georgia, 2 Utah, 3 Notre Dame, 4 Wake Forest, 5 Texas
 STORED team Indiana 2026: 13 games
@@ -37,4 +30,4 @@ STORED natref qb: 43 players through 2026-12-05
 STORED natref rb: 46 players through 2026-12-05
 [natref] wr: 53 players stored (0 game logs fetched, 53 unchanged)
 STORED natref wr: 53 players through 2026-12-05
-FAILED sections: heisman
+FAILED sections: none

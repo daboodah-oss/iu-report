@@ -1,13 +1,11 @@
 {
- "at": "2026-12-06T21:05-05:00",
- "failed": [
-  "heisman"
- ],
+ "at": "2026-12-10T00:18-05:00",
+ "failed": [],
  "log": [
-  "[schedule] 2026: 13 games, 13 played",
+  "[schedule] 2026: 14 games, 13 played",
   "[schedule] ESPN finals seen: 13, latest 2026-12-05 W 31-21",
   "[games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)",
-  "[heisman] FAILED: only 6 odds rows read from BetMGM",
+  "[heisman] BetMGM list: 4 players, 4 priced",
   "[team] Indiana 2026: 13 games; matches cfbstats through 2026-12-05",
   "[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-05",
   "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-05",
@@ -17,6 +15,6 @@
   "[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)",
   "[natref] rb: 46 players stored (0 game logs fetched, 46 unchanged)",
   "[natref] wr: 53 players stored (0 game logs fetched, 53 unchanged)",
-  "FAILED sections: heisman"
+  "FAILED sections: none"
  ]
 }
