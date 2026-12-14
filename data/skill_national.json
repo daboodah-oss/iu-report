@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-05",
+   "data_through": "2026-12-12",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -19,8 +19,8 @@
        "rank": 2,
        "name": "Jackson Gutierrez",
        "team": "Navy",
-       "g": 11,
-       "value": 1571.0
+       "g": 12,
+       "value": 1689.0
       },
       {
        "rank": 3,
@@ -66,7 +66,7 @@
        "rank": 1,
        "name": "Jackson Gutierrez",
        "team": "Navy",
-       "g": 11,
+       "g": 12,
        "value": 23.0
       },
       {
@@ -87,7 +87,7 @@
        "rank": 4,
        "name": "Cale Hellums",
        "team": "Army",
-       "g": 11,
+       "g": 12,
        "value": 20.0
       },
       {
@@ -134,43 +134,43 @@
      "top": [
       {
        "rank": 1,
+       "name": "Bryson Luter",
+       "team": "Army",
+       "g": 9,
+       "value": 10.34
+      },
+      {
+       "rank": 2,
        "name": "Jaylin Lucas",
        "team": "Tulane",
        "g": 12,
        "value": 8.23
       },
       {
-       "rank": 2,
+       "rank": 3,
        "name": "Cole Tabb",
        "team": "Cincinnati",
        "g": 12,
        "value": 8.22
       },
       {
-       "rank": 3,
+       "rank": 4,
        "name": "A'Marion Peterson",
        "team": "UTSA",
        "g": 12,
        "value": 7.87
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "JJ Garner",
        "team": "La-Lafytte",
        "g": 12,
        "value": 7.68
-      },
-      {
-       "rank": 5,
-       "name": "Braxton Woodson",
-       "team": "Navy",
-       "g": 10,
-       "value": 7.67
       }
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 29,
+       "rank": 30,
        "value": 6.36,
        "g": 11
       }
@@ -192,8 +192,8 @@
        "rank": 2,
        "name": "Jackson Gutierrez",
        "team": "Navy",
-       "g": 11,
-       "value": 142.82
+       "g": 12,
+       "value": 140.75
       },
       {
        "rank": 3,
@@ -235,7 +235,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-10T09:04+00:00"
+   "retrieved_at": "2026-12-14T05:20+00:00"
   },
   "rank_history": [
    {
@@ -390,12 +390,29 @@
       "ypg": 29
      }
     }
+   },
+   {
+    "through": "2026-12-12",
+    "ranks": {
+     "Lee Beebe Jr.": {
+      "yds": 27,
+      "td": null,
+      "ypc": null,
+      "ypg": 35
+     },
+     "Turbo Richard": {
+      "yds": 41,
+      "td": 91,
+      "ypc": 30,
+      "ypg": 29
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-05",
+   "data_through": "2026-12-12",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -667,7 +684,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-10T09:04+00:00"
+   "retrieved_at": "2026-12-14T05:20+00:00"
   },
   "rank_history": [
    {
@@ -824,6 +841,25 @@
    },
    {
     "through": "2026-12-05",
+    "ranks": {
+     "Charlie Becker": {
+      "rec": 34,
+      "yds": 5,
+      "td": 4,
+      "ypr": 11,
+      "ypg": 7
+     },
+     "Nick Marsh": {
+      "rec": null,
+      "yds": 46,
+      "td": 10,
+      "ypr": 28,
+      "ypg": 59
+     }
+    }
+   },
+   {
+    "through": "2026-12-12",
     "ranks": {
      "Charlie Becker": {
       "rec": 34,

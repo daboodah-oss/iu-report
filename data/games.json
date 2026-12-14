@@ -471,7 +471,9 @@
   "date": "2026-12-18",
   "opp": "BYU",
   "site": "A",
-  "source_url": "https://cfbstats.com/2026/team/306/index.html"
+  "source_url": "https://cfbstats.com/2026/team/306/index.html",
+  "kickoff": "2026-12-18T20:00-05:00",
+  "tv": "ESPN"
  },
  "opp_pass_defense": {
   "method": "Opponent's national rank in passing yards allowed per game (cfbstats.com, FBS). 2025 opponents use final 2025 ranks. 2026 opponents use the current 2026 rank, which moves every week.",
@@ -496,10 +498,10 @@
    }
   },
   "2026": {
-   "through": "2026-12-05",
+   "through": "2026-12-12",
    "ranks": {
     "North Texas": 67,
-    "Western Kentucky": 115,
+    "Western Kentucky": 116,
     "Northwestern": 64,
     "Rutgers": 93,
     "Nebraska": 22,
@@ -507,7 +509,7 @@
     "Michigan": 20,
     "Minnesota": 26,
     "Washington": 83,
-    "Purdue": 110,
+    "Purdue": 111,
     "UCLA": 9,
     "BYU": 28
    },

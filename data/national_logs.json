@@ -1,7 +1,7 @@
 {
  "qb": {
   "season": 2026,
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-12",
   "positions": [
    "QB"
   ],
@@ -4417,7 +4417,7 @@
     "pos": "QB",
     "line": {
      "g": 11,
-     "att": 309,
+     "att": 308,
      "cmp": 206,
      "yds": 2696,
      "td": 22,
@@ -4430,12 +4430,12 @@
       "opp": "East Carolina",
       "site": "H",
       "result": "W 48-10",
-      "att": 30,
+      "att": 29,
       "cmp": 18,
       "yds": 256,
       "td": 0,
       "int": 0,
-      "src_rating": 131.68
+      "src_rating": 136.23
      },
      {
       "date": "2026-09-12",
@@ -5567,7 +5567,7 @@
      "g": 11,
      "att": 444,
      "cmp": 271,
-     "yds": 2815,
+     "yds": 2816,
      "td": 10,
      "int": 9
     },
@@ -5628,10 +5628,10 @@
       "result": "L 16-20",
       "att": 35,
       "cmp": 23,
-      "yds": 341,
+      "yds": 342,
       "td": 1,
       "int": 2,
-      "src_rating": 145.55
+      "src_rating": 145.79
      },
      {
       "date": "2026-10-10",
@@ -6829,11 +6829,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-10T09:04+00:00"
+  "retrieved_at": "2026-12-14T05:20+00:00"
  },
  "rb": {
   "season": 2026,
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-12",
   "positions": [
    "RB"
   ],
@@ -12202,7 +12202,7 @@
     "pos": "RB",
     "line": {
      "g": 12,
-     "att": 201,
+     "att": 200,
      "yds": 1020,
      "td": 11
     },
@@ -12285,7 +12285,7 @@
       "opp": "James Madison",
       "site": "H",
       "result": "L 23-54",
-      "att": 15,
+      "att": 14,
       "yds": 54,
       "td": 1
      },
@@ -12564,11 +12564,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-10T09:04+00:00"
+  "retrieved_at": "2026-12-14T05:20+00:00"
  },
  "wr": {
   "season": 2026,
-  "data_through": "2026-12-05",
+  "data_through": "2026-12-12",
   "positions": [
    "WR",
    "TE"
@@ -19118,6 +19118,6 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-10T09:04+00:00"
+  "retrieved_at": "2026-12-14T05:20+00:00"
  }
 }
