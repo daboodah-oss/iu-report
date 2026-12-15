@@ -1429,7 +1429,7 @@
   {
    "key": "rourke",
    "season": 2024,
-   "reason": "0 CFBD passers named Kurtis Rourke on Indiana 2024; need exactly one (CFBD lists: none)"
+   "reason": "CollegeFootballData lists no Indiana passers for 2024 (0 FBS passers in all that season)"
   }
  ],
  "context": {
@@ -1557,5 +1557,5 @@
    "5141571": 5.3497267759562845
   }
  },
- "retrieved_at": "2026-12-15T23:50+00:00"
+ "retrieved_at": "2026-12-15T23:52+00:00"
 }
