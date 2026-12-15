@@ -1,0 +1,1561 @@
+{
+ "season": 2026,
+ "n": 12,
+ "qbs": {
+  "hoover": {
+   "key": "hoover",
+   "name": "Josh Hoover",
+   "season": 2026,
+   "player_id": "4685401",
+   "cfbd_name": "Josh Hoover",
+   "line_sig": [
+    [
+     401858425,
+     16,
+     13,
+     16,
+     116
+    ],
+    [
+     401858439,
+     11,
+     6,
+     11,
+     174
+    ],
+    [
+     401858449,
+     24,
+     18,
+     23,
+     230
+    ],
+    [
+     401858461,
+     29,
+     19,
+     29,
+     314
+    ],
+    [
+     401858477,
+     27,
+     20,
+     27,
+     260
+    ],
+    [
+     401858481,
+     22,
+     12,
+     22,
+     255
+    ],
+    [
+     401858488,
+     40,
+     20,
+     40,
+     575
+    ],
+    [
+     401858496,
+     18,
+     8,
+     18,
+     171
+    ],
+    [
+     401858501,
+     19,
+     8,
+     19,
+     180
+    ],
+    [
+     401858535,
+     13,
+     7,
+     13,
+     213
+    ],
+    [
+     401858538,
+     22,
+     17,
+     22,
+     248
+    ],
+    [
+     401869534,
+     13,
+     8,
+     13,
+     214
+    ]
+   ],
+   "games": [
+    {
+     "gameId": 401858425,
+     "date": "2026-09-05",
+     "week": 1,
+     "seasonType": "regular",
+     "opponent": "North Texas",
+     "attempts": 16,
+     "completions": 13,
+     "airYardsAttemptsAvailable": 16,
+     "totalAirYards": 116,
+     "locationEligibleAttempts": 16,
+     "buckets": {
+      "behind": {
+       "att": 3,
+       "cmp": 1,
+       "yds": 2,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 5,
+       "cmp": 5,
+       "yds": 68,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 5,
+       "cmp": 5,
+       "yds": 84,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 2,
+       "yds": 77,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 16,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858439,
+     "date": "2026-09-12",
+     "week": 2,
+     "seasonType": "regular",
+     "opponent": "Howard",
+     "attempts": 11,
+     "completions": 6,
+     "airYardsAttemptsAvailable": 11,
+     "totalAirYards": 174,
+     "locationEligibleAttempts": 11,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 1,
+       "yds": 5,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 4,
+       "cmp": 3,
+       "yds": 67,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 2,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 2,
+       "yds": 73,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 11,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858449,
+     "date": "2026-09-19",
+     "week": 3,
+     "seasonType": "regular",
+     "opponent": "Western Kentucky",
+     "attempts": 24,
+     "completions": 18,
+     "airYardsAttemptsAvailable": 23,
+     "totalAirYards": 230,
+     "locationEligibleAttempts": 24,
+     "buckets": {
+      "behind": {
+       "att": 2,
+       "cmp": 2,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 11,
+       "cmp": 9,
+       "yds": 87,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 7,
+       "cmp": 5,
+       "yds": 81,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 1,
+       "yds": 79,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 24,
+     "eligible_no_air": 1,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858461,
+     "date": "2026-09-25",
+     "week": 4,
+     "seasonType": "regular",
+     "opponent": "Northwestern",
+     "attempts": 29,
+     "completions": 19,
+     "airYardsAttemptsAvailable": 29,
+     "totalAirYards": 314,
+     "locationEligibleAttempts": 29,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 1,
+       "yds": 2,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 17,
+       "cmp": 13,
+       "yds": 100,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 8,
+       "cmp": 4,
+       "yds": 76,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 1,
+       "yds": 23,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 29,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858477,
+     "date": "2026-10-03",
+     "week": 5,
+     "seasonType": "regular",
+     "opponent": "Rutgers",
+     "attempts": 27,
+     "completions": 20,
+     "airYardsAttemptsAvailable": 27,
+     "totalAirYards": 260,
+     "locationEligibleAttempts": 27,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 17,
+       "cmp": 14,
+       "yds": 124,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 6,
+       "cmp": 4,
+       "yds": 52,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 2,
+       "yds": 75,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 27,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858481,
+     "date": "2026-10-10",
+     "week": 6,
+     "seasonType": "regular",
+     "opponent": "Nebraska",
+     "attempts": 22,
+     "completions": 12,
+     "airYardsAttemptsAvailable": 22,
+     "totalAirYards": 255,
+     "locationEligibleAttempts": 22,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 1,
+       "yds": 3,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 9,
+       "cmp": 5,
+       "yds": 33,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 9,
+       "cmp": 5,
+       "yds": 190,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 1,
+       "yds": 37,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 22,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858488,
+     "date": "2026-10-17",
+     "week": 7,
+     "seasonType": "regular",
+     "opponent": "Ohio State",
+     "attempts": 40,
+     "completions": 20,
+     "airYardsAttemptsAvailable": 40,
+     "totalAirYards": 575,
+     "locationEligibleAttempts": 40,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 1,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 11,
+       "cmp": 8,
+       "yds": 76,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 18,
+       "cmp": 8,
+       "yds": 138,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 10,
+       "cmp": 3,
+       "yds": 82,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 40,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858496,
+     "date": "2026-10-24",
+     "week": 8,
+     "seasonType": "regular",
+     "opponent": "Michigan",
+     "attempts": 18,
+     "completions": 8,
+     "airYardsAttemptsAvailable": 18,
+     "totalAirYards": 171,
+     "locationEligibleAttempts": 18,
+     "buckets": {
+      "behind": {
+       "att": 4,
+       "cmp": 2,
+       "yds": 4,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 6,
+       "cmp": 3,
+       "yds": 28,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 5,
+       "cmp": 3,
+       "yds": 49,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 18,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858501,
+     "date": "2026-10-31",
+     "week": 9,
+     "seasonType": "regular",
+     "opponent": "Minnesota",
+     "attempts": 19,
+     "completions": 8,
+     "airYardsAttemptsAvailable": 19,
+     "totalAirYards": 180,
+     "locationEligibleAttempts": 19,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 10,
+       "cmp": 4,
+       "yds": 51,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 7,
+       "cmp": 4,
+       "yds": 68,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 1,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 19,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858535,
+     "date": "2026-11-21",
+     "week": 12,
+     "seasonType": "regular",
+     "opponent": "Washington",
+     "attempts": 13,
+     "completions": 7,
+     "airYardsAttemptsAvailable": 13,
+     "totalAirYards": 213,
+     "locationEligibleAttempts": 13,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 1,
+       "yds": 5,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 4,
+       "cmp": 3,
+       "yds": 20,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 3,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 5,
+       "cmp": 3,
+       "yds": 96,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 13,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401858538,
+     "date": "2026-11-28",
+     "week": 13,
+     "seasonType": "regular",
+     "opponent": "Purdue",
+     "attempts": 22,
+     "completions": 17,
+     "airYardsAttemptsAvailable": 22,
+     "totalAirYards": 248,
+     "locationEligibleAttempts": 22,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 14,
+       "cmp": 13,
+       "yds": 131,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 5,
+       "cmp": 2,
+       "yds": 49,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 2,
+       "yds": 104,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 22,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401869534,
+     "date": "2026-12-05",
+     "week": 14,
+     "seasonType": "regular",
+     "opponent": "UCLA",
+     "attempts": 13,
+     "completions": 8,
+     "airYardsAttemptsAvailable": 13,
+     "totalAirYards": 214,
+     "locationEligibleAttempts": 13,
+     "buckets": {
+      "behind": {
+       "att": 3,
+       "cmp": 3,
+       "yds": 19,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 3,
+       "cmp": 3,
+       "yds": 13,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 2,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 5,
+       "cmp": 2,
+       "yds": 83,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 13,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    }
+   ],
+   "season_line": {
+    "attempts": 254,
+    "airYardsAttemptsAvailable": 253,
+    "totalAirYards": 2950,
+    "averageDepthOfTarget": 11.7
+   },
+   "reconcile": {
+    "games": 12,
+    "cfbd_att": 254,
+    "espn_att": 254,
+    "diff_pct": 0.0,
+    "cfbd_missing_games": [],
+    "cfbd_extra_games": []
+   }
+  },
+  "mendoza": {
+   "key": "mendoza",
+   "name": "Fernando Mendoza",
+   "season": 2025,
+   "player_id": "4837248",
+   "cfbd_name": "Fernando Mendoza",
+   "line_sig": [
+    [
+     401752806,
+     32,
+     18,
+     0,
+     null
+    ],
+    [
+     401752812,
+     25,
+     18,
+     0,
+     null
+    ],
+    [
+     401752836,
+     20,
+     19,
+     0,
+     null
+    ],
+    [
+     401752843,
+     23,
+     21,
+     0,
+     null
+    ],
+    [
+     401752853,
+     22,
+     12,
+     0,
+     null
+    ],
+    [
+     401752870,
+     31,
+     20,
+     0,
+     null
+    ],
+    [
+     401752878,
+     28,
+     24,
+     0,
+     null
+    ],
+    [
+     401752885,
+     22,
+     15,
+     22,
+     143
+    ],
+    [
+     401752887,
+     21,
+     14,
+     21,
+     163
+    ],
+    [
+     401752893,
+     31,
+     19,
+     30,
+     293
+    ],
+    [
+     401752901,
+     24,
+     22,
+     24,
+     201
+    ],
+    [
+     401752924,
+     15,
+     8,
+     15,
+     186
+    ],
+    [
+     401777353,
+     23,
+     15,
+     23,
+     279
+    ],
+    [
+     401769072,
+     16,
+     14,
+     16,
+     147
+    ],
+    [
+     401769074,
+     17,
+     14,
+     16,
+     167
+    ],
+    [
+     401769076,
+     27,
+     16,
+     27,
+     273
+    ]
+   ],
+   "games": [
+    {
+     "gameId": 401752806,
+     "date": "2025-08-30",
+     "week": 1,
+     "seasonType": "regular",
+     "opponent": "Old Dominion",
+     "attempts": 32,
+     "completions": 18,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 32,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 32,
+     "eligible_no_air": 32,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752812,
+     "date": "2025-09-06",
+     "week": 2,
+     "seasonType": "regular",
+     "opponent": "Kennesaw State",
+     "attempts": 25,
+     "completions": 18,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 25,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 25,
+     "eligible_no_air": 25,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752836,
+     "date": "2025-09-12",
+     "week": 3,
+     "seasonType": "regular",
+     "opponent": "Indiana State",
+     "attempts": 20,
+     "completions": 19,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 20,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 20,
+     "eligible_no_air": 20,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752843,
+     "date": "2025-09-20",
+     "week": 4,
+     "seasonType": "regular",
+     "opponent": "Illinois",
+     "attempts": 23,
+     "completions": 21,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 23,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 23,
+     "eligible_no_air": 23,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752853,
+     "date": "2025-09-27",
+     "week": 5,
+     "seasonType": "regular",
+     "opponent": "Iowa",
+     "attempts": 22,
+     "completions": 12,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 22,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 22,
+     "eligible_no_air": 22,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752870,
+     "date": "2025-10-11",
+     "week": 7,
+     "seasonType": "regular",
+     "opponent": "Oregon",
+     "attempts": 31,
+     "completions": 20,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 31,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 31,
+     "eligible_no_air": 31,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752878,
+     "date": "2025-10-18",
+     "week": 8,
+     "seasonType": "regular",
+     "opponent": "Michigan State",
+     "attempts": 28,
+     "completions": 24,
+     "airYardsAttemptsAvailable": 0,
+     "totalAirYards": null,
+     "locationEligibleAttempts": 28,
+     "buckets": {
+      "behind": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 0,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 28,
+     "eligible_no_air": 28,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752885,
+     "date": "2025-10-25",
+     "week": 9,
+     "seasonType": "regular",
+     "opponent": "UCLA",
+     "attempts": 22,
+     "completions": 15,
+     "airYardsAttemptsAvailable": 22,
+     "totalAirYards": 143,
+     "locationEligibleAttempts": 22,
+     "buckets": {
+      "behind": {
+       "att": 3,
+       "cmp": 1,
+       "yds": -1,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 15,
+       "cmp": 12,
+       "yds": 77,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 1,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 2,
+       "yds": 92,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 22,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752887,
+     "date": "2025-11-01",
+     "week": 10,
+     "seasonType": "regular",
+     "opponent": "Maryland",
+     "attempts": 21,
+     "completions": 14,
+     "airYardsAttemptsAvailable": 21,
+     "totalAirYards": 163,
+     "locationEligibleAttempts": 21,
+     "buckets": {
+      "behind": {
+       "att": 4,
+       "cmp": 4,
+       "yds": 34,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 9,
+       "cmp": 4,
+       "yds": 63,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 6,
+       "cmp": 5,
+       "yds": 82,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 2,
+       "cmp": 1,
+       "yds": 22,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 21,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752893,
+     "date": "2025-11-08",
+     "week": 11,
+     "seasonType": "regular",
+     "opponent": "Penn State",
+     "attempts": 31,
+     "completions": 19,
+     "airYardsAttemptsAvailable": 30,
+     "totalAirYards": 293,
+     "locationEligibleAttempts": 30,
+     "buckets": {
+      "behind": {
+       "att": 4,
+       "cmp": 3,
+       "yds": -4,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 14,
+       "cmp": 8,
+       "yds": 56,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 8,
+       "cmp": 6,
+       "yds": 84,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 2,
+       "yds": 82,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 30,
+     "eligible_no_air": 0,
+     "spikes": 1,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752901,
+     "date": "2025-11-15",
+     "week": 12,
+     "seasonType": "regular",
+     "opponent": "Wisconsin",
+     "attempts": 24,
+     "completions": 22,
+     "airYardsAttemptsAvailable": 24,
+     "totalAirYards": 201,
+     "locationEligibleAttempts": 24,
+     "buckets": {
+      "behind": {
+       "att": 5,
+       "cmp": 5,
+       "yds": 70,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 11,
+       "cmp": 11,
+       "yds": 84,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 5,
+       "cmp": 4,
+       "yds": 66,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 2,
+       "yds": 79,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 24,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401752924,
+     "date": "2025-11-28",
+     "week": 14,
+     "seasonType": "regular",
+     "opponent": "Purdue",
+     "attempts": 15,
+     "completions": 8,
+     "airYardsAttemptsAvailable": 15,
+     "totalAirYards": 186,
+     "locationEligibleAttempts": 15,
+     "buckets": {
+      "behind": {
+       "att": 2,
+       "cmp": 2,
+       "yds": 32,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 5,
+       "cmp": 4,
+       "yds": 24,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 4,
+       "cmp": 1,
+       "yds": 18,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 1,
+       "yds": 43,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 15,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401777353,
+     "date": "2025-12-06",
+     "week": 15,
+     "seasonType": "regular",
+     "opponent": "Ohio State",
+     "attempts": 23,
+     "completions": 15,
+     "airYardsAttemptsAvailable": 23,
+     "totalAirYards": 279,
+     "locationEligibleAttempts": 23,
+     "buckets": {
+      "behind": {
+       "att": 1,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 10,
+       "cmp": 7,
+       "yds": 59,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 9,
+       "cmp": 6,
+       "yds": 79,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 2,
+       "yds": 84,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 23,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401769072,
+     "date": "2026-01-01",
+     "week": 1,
+     "seasonType": "postseason",
+     "opponent": "Alabama",
+     "attempts": 16,
+     "completions": 14,
+     "airYardsAttemptsAvailable": 16,
+     "totalAirYards": 147,
+     "locationEligibleAttempts": 16,
+     "buckets": {
+      "behind": {
+       "att": 2,
+       "cmp": 2,
+       "yds": 6,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 8,
+       "cmp": 8,
+       "yds": 73,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 2,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 4,
+       "yds": 113,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 16,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401769074,
+     "date": "2026-01-09",
+     "week": 1,
+     "seasonType": "postseason",
+     "opponent": "Oregon",
+     "attempts": 17,
+     "completions": 14,
+     "airYardsAttemptsAvailable": 16,
+     "totalAirYards": 167,
+     "locationEligibleAttempts": 17,
+     "buckets": {
+      "behind": {
+       "att": 3,
+       "cmp": 3,
+       "yds": 8,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 7,
+       "cmp": 6,
+       "yds": 46,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 3,
+       "cmp": 3,
+       "yds": 46,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 3,
+       "cmp": 1,
+       "yds": 23,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 17,
+     "eligible_no_air": 1,
+     "spikes": 0,
+     "throwaways": 0
+    },
+    {
+     "gameId": 401769076,
+     "date": "2026-01-19",
+     "week": 1,
+     "seasonType": "postseason",
+     "opponent": "Miami",
+     "attempts": 27,
+     "completions": 16,
+     "airYardsAttemptsAvailable": 27,
+     "totalAirYards": 273,
+     "locationEligibleAttempts": 27,
+     "buckets": {
+      "behind": {
+       "att": 4,
+       "cmp": 4,
+       "yds": 26,
+       "yds_missing": 0
+      },
+      "short": {
+       "att": 11,
+       "cmp": 8,
+       "yds": 85,
+       "yds_missing": 0
+      },
+      "mid": {
+       "att": 8,
+       "cmp": 4,
+       "yds": 75,
+       "yds_missing": 0
+      },
+      "deep": {
+       "att": 4,
+       "cmp": 0,
+       "yds": 0,
+       "yds_missing": 0
+      }
+     },
+     "eligible": 27,
+     "eligible_no_air": 0,
+     "spikes": 0,
+     "throwaways": 0
+    }
+   ],
+   "season_line": {
+    "attempts": 377,
+    "airYardsAttemptsAvailable": 194,
+    "totalAirYards": 1852,
+    "averageDepthOfTarget": 9.5
+   },
+   "reconcile": {
+    "games": 12,
+    "cfbd_att": 294,
+    "espn_att": 293,
+    "diff_pct": 0.34,
+    "cfbd_missing_games": [],
+    "cfbd_extra_games": []
+   }
+  }
+ },
+ "dropped": [
+  {
+   "key": "rourke",
+   "season": 2024,
+   "reason": "0 CFBD passers named Kurtis Rourke on Indiana 2024; need exactly one"
+  }
+ ],
+ "context": {
+  "season": 2026,
+  "through": "2026-12-05",
+  "qualified": 116,
+  "median_adot": 8.472791597081832,
+  "rule": "FBS passers with at least 15 attempts per team game and at least 90% of attempts charted with air yards",
+  "adots": {
+   "5079465": 12.961206896551724,
+   "4685401": 11.660079051383399,
+   "5138131": 11.473484848484848,
+   "5224084": 11.411764705882353,
+   "4870607": 11.108196721311476,
+   "5079619": 11.093247588424438,
+   "5222591": 11.083892617449665,
+   "5079604": 11.074074074074074,
+   "5165807": 10.988165680473372,
+   "5079712": 10.895604395604396,
+   "5105849": 10.722527472527473,
+   "4838679": 10.674193548387096,
+   "5079717": 10.651933701657459,
+   "5087156": 10.439739413680782,
+   "5214646": 10.33157894736842,
+   "5296439": 10.321766561514195,
+   "5079555": 10.263291139240506,
+   "5295238": 10.12394366197183,
+   "4801299": 10.070336391437309,
+   "4795295": 10.059006211180124,
+   "5141684": 10.019830028328611,
+   "5119841": 9.869281045751634,
+   "5079369": 9.805309734513274,
+   "5146903": 9.8,
+   "5148803": 9.729106628242075,
+   "5081197": 9.58659217877095,
+   "4801307": 9.526984126984127,
+   "5158948": 9.468944099378882,
+   "5091836": 9.29896907216495,
+   "5079443": 9.28125,
+   "5079301": 9.270491803278688,
+   "4920227": 9.256410256410257,
+   "5079771": 9.159183673469387,
+   "5057381": 9.146341463414634,
+   "5212654": 9.06027397260274,
+   "4911529": 9.048780487804878,
+   "5291713": 9.036363636363637,
+   "5083569": 9.01453488372093,
+   "5123665": 9.00597014925373,
+   "4685252": 8.99618320610687,
+   "5080403": 8.929577464788732,
+   "4871091": 8.807086614173228,
+   "4878681": 8.795061728395062,
+   "5092275": 8.781893004115226,
+   "5141367": 8.766871165644172,
+   "5153978": 8.760162601626016,
+   "5075805": 8.745,
+   "4833635": 8.745,
+   "4875127": 8.735202492211839,
+   "4801717": 8.680693069306932,
+   "5074245": 8.638211382113822,
+   "4838536": 8.608938547486034,
+   "4870999": 8.538461538461538,
+   "4685578": 8.517241379310345,
+   "5078278": 8.516320474777448,
+   "4881032": 8.510526315789473,
+   "5126468": 8.495145631067961,
+   "5224011": 8.474193548387097,
+   "5079516": 8.471389645776567,
+   "5082330": 8.466145833333334,
+   "5219834": 8.458333333333334,
+   "5010409": 8.450920245398773,
+   "5158748": 8.424710424710424,
+   "5079653": 8.421212121212122,
+   "5104738": 8.379781420765028,
+   "4869991": 8.370689655172415,
+   "5044387": 8.34025974025974,
+   "4685694": 8.339483394833948,
+   "4870971": 8.318181818181818,
+   "4685454": 8.312020460358056,
+   "5122054": 8.309090909090909,
+   "4685696": 8.298561151079136,
+   "4870513": 8.175438596491228,
+   "4685574": 8.154882154882156,
+   "5194626": 8.139107611548557,
+   "4870857": 8.126373626373626,
+   "5101124": 8.06997742663657,
+   "4880272": 8.068965517241379,
+   "5153846": 7.988095238095238,
+   "4690158": 7.838596491228071,
+   "5146670": 7.823008849557522,
+   "4870906": 7.792650918635171,
+   "5075392": 7.769461077844311,
+   "4801306": 7.764705882352941,
+   "4431633": 7.677536231884058,
+   "4920158": 7.648550724637682,
+   "4915980": 7.645251396648045,
+   "5125715": 7.625,
+   "5209295": 7.6,
+   "5089314": 7.599236641221374,
+   "4694149": 7.5905044510385755,
+   "5307005": 7.567474048442906,
+   "4870883": 7.484375,
+   "5144078": 7.313725490196078,
+   "5159078": 7.2343096234309625,
+   "5079572": 7.154676258992806,
+   "5191162": 7.1453900709219855,
+   "5085337": 7.109289617486339,
+   "4685345": 7.0756578947368425,
+   "4918099": 6.991354466858789,
+   "4592532": 6.986111111111111,
+   "5132812": 6.922018348623853,
+   "5122157": 6.92,
+   "5141695": 6.876010781671159,
+   "5078810": 6.875912408759124,
+   "5164313": 6.867605633802817,
+   "4775136": 6.831578947368421,
+   "5075800": 6.8086124401913874,
+   "5144959": 6.745501285347044,
+   "5148427": 6.73992673992674,
+   "5150998": 6.676923076923077,
+   "5121169": 6.5875299760191846,
+   "4685740": 6.582051282051282,
+   "4870645": 6.452991452991453,
+   "5385753": 6.391111111111111,
+   "5141571": 5.3497267759562845
+  }
+ },
+ "retrieved_at": "2026-12-15T23:47+00:00"
+}
