@@ -119,9 +119,12 @@ def qb_season(C, q, stored):
         return stored, "stored (completed season, not refetched)"
     allrows = cfbd(C, "/passing/players/season", year=season, team=TEAM, seasonType="both")
     rows = [r for r in allrows if norm(r["player"]) == norm(q["name"])]
+    if not allrows:
+        fbs = len(cfbd(C, "/passing/players/season", year=season, seasonType="both"))
+        raise Mismatch(f"CollegeFootballData lists no {TEAM} passers for {season} ({fbs} FBS passers in all that season)")
     if len(rows) != 1:
-        seen = ", ".join(f"{r['player']} ({r['attempts']} att)" for r in allrows) or "none"
-        raise Mismatch(f"{len(rows)} CFBD passers named {q['name']} on {TEAM} {season}; need exactly one (CFBD lists: {seen})")
+        seen = ", ".join(f"{r['player']} ({r['attempts']} att)" for r in allrows)
+        raise Mismatch(f"{len(rows)} CollegeFootballData passers named {q['name']} on {TEAM} {season}; need exactly one (it lists: {seen})")
     pid, srow = str(rows[0]["playerId"]), rows[0]
     dates = game_dates(C, season)
     games = []

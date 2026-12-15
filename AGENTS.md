@@ -61,14 +61,15 @@ No AI or paid service is involved in the scheduled run. Keep it that way.
 - `roster.json` — Cignetti-era starters, one per season; drives every name on the page
 - `collect.py` — data fetching (network), including the one-time season backfill
 - `collect_tabs.py` — RB, WR and Team tab data (ESPN AP poll and box scores, cfbstats cross-checks and national boards); run by `collect.py`
+- `collect_depth.py` — passing depth for the QB tab (CollegeFootballData passing API, `CFBD_API_KEY` secret); run by `collect.py`
 - `collect_natref.py` — national reference players for the QB, RB and WR compare charts (cfbstats national boards plus each listed player's linked game log); run by `collect.py`
-- `build_tabs.py` — RB, WR and Team tab models, the national reference model (`natref`) and the site title; run by `build_report.py`
+- `build_tabs.py` — RB, WR and Team tab models, the national reference model (`natref`), the passing-depth model (`depth`) and the site title; run by `build_report.py`
 - `update.py` — row validation before storage
 - `build_report.py` — validation + model + render (no network)
 - `template.html` — page; the model is injected at `/*__MODEL__*/null`
 - `data/` — stored rows: `games.json`, `national.json`, `heisman.json`,
   `cohort.json`, `freshness.json`, `last_run.json`, `team.json`, `skill.json`,
-  `skill_national.json`, `national_logs.json`
+  `skill_national.json`, `national_logs.json`, `depth.json`
 - `icons/`, `assets/` — PWA icons, trident logo, link-preview card
 - `manifest.webmanifest` — web app manifest (installed-app name, colours, icons); checked by `build_report.py --standalone`
 - `tools/make_icons.py` — draws `icons/icon-512.png` and `icons/icon-maskable-512.png` from the trident SVG (one-time, needs Pillow)
@@ -82,6 +83,7 @@ No AI or paid service is involved in the scheduled run. Keep it that way.
 - National reference data (`data/national_logs.json`, written only by `collect_natref.py` through `update.py natref`): a player is stored only if the game log his leaderboard row links to has exactly his leaderboard G games and sums exactly to his leaderboard line (QBs: every game's listed rating must also match the NCAA formula).  Failures are dropped and named in the run log and in the file's `dropped` list, never estimated; a dropped Top 3 player is named on the page, not replaced by #4.  A stored log is reused until that player's leaderboard line changes.  Each tab is its own section (`natref_qb`, `natref_rb`, `natref_wr`).
 - ESPN game-log passer ratings (collect.py `espn_gamelog`) may differ from the formula by up to 0.15 (ESPN's one-decimal rounding; 2026-10-10 Hoover was 152.7 vs 152.6).  Every other rating check stays at 0.06.
 - RB/WR player lines are decoupled from the team-season cross-check (`collect_tabs.BOX`): an Indiana team season refused for a team-total disagreement with cfbstats (for example third-down attempts) still supplies that run's box scores to `players()`.  Player checks are unchanged and no tolerance was widened.  The team season stays refused, so the `team` section fails and the run is marked failed on every full refresh until the sources agree.  Ported from nd-report (commit f03044b, where ND 2024 was refused for 185 vs 184 third-down attempts); unlike ND, the player lines use this run's box scores whenever this run collected them, so a refused current season does not fall back to the rows stored before the refusal.
+- Passing depth (QB tab, `#depth`, between Compare and Game logs): CollegeFootballData passing data through the report's N games (first N in `data/games.json` order, matched by date via CFBD `/games`; `seasonType=both`, so postseason counts).  aDOT = Σ air yards ÷ Σ charted attempts from CFBD's per-game rows; buckets (<0, 0–9, 10–19, 20+) from `/passing/plays`, location-eligible attempts with charted air yards only.  Match or drop: exactly one CFBD passer by name + team + season; plays must agree with per-game rows game by game; CFBD attempts within 2% of the report's ESPN attempts (Hoover 2026 exact; Mendoza 2025 +1 net from three opposite single-attempt differences, play-by-play attribution, not spikes or throwaways).  Coverage gate: ≥ 90% charted, measured per QB season through N; below it the QB is omitted from the section with a data note (2026-12-15: Hoover 99.6% shown; Mendoza 38.1% omitted; Rourke 2024 not in CFBD at all, omitted).  The build re-applies the gate and the 2% check with the current N and fails only on internal inconsistencies.  The secret `CFBD_API_KEY` is passed only to the collect step; a missing or refused key fails only the `depth` section.
 - New data files: `data/team.json` (box-score rows by ESPN team id and season, plus the AP poll), `data/skill.json` (RB and WR players' game lines), `data/skill_national.json` (RB and WR national boards and weekly rank history).  All written only by `collect_tabs.py` through `update.py`.
 
 - Comparisons always line seasons up by game number through the current QB's
