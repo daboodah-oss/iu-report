@@ -269,3 +269,64 @@ def natref(root, check, cur_season):
                     "positions": t.get("positions", []), "stats": stats, "players": players,
                     "pool": sorted(players, key=lambda p: players[p]["name"]), "dropped": t.get("dropped", [])}
     return out
+
+
+# ------------------------------------------------------------------ passing depth (QB tab, CFBD air yards)
+DEPTH_BUCKETS = [("behind", "Behind the line"), ("short", "0–9"), ("mid", "10–19"), ("deep", "20+")]
+
+
+def depth(root, check, games, qbs, n, fresh):
+    """Passing depth for the comparison QBs through the report's first N games (data/games.json order).
+    A QB season publishes only if its air-yard coverage clears 90% and its CFBD attempts reconcile to the report's
+    ESPN attempts within 2%; otherwise it is omitted and named in a data note.  Internal inconsistencies fail the build."""
+    d = load(root, "depth.json", {})
+    if not d.get("qbs"): return {"status": "pending", "notices": []}
+    out, notices = [], []
+    for q in qbs:  # current QB first, then earlier starters newest first
+        blk, espn = d["qbs"].get(q["key"]), games.get(q["key"], {}).get("games", [])
+        tag = f"depth {q['short']} {q['season']}"
+        if not blk:
+            why = next((x["reason"] for x in d.get("dropped", []) if x["key"] == q["key"]), "not collected yet")
+            notices.append(f"Passing depth: {q['name']} ({q['season']}) is not shown: {why}."); continue
+        first = espn[:n]
+        by_date = {g["date"]: g for g in blk["games"]}
+        rows = [(i + 1, by_date.get(g["date"]), g) for i, g in enumerate(first)]
+        cg = [r for _, r, _ in rows if r]
+        att, cov, air = (sum(r[k] or 0 for r in cg) for k in ("attempts", "airYardsAttemptsAvailable", "totalAirYards"))
+        es_att = sum(g["att"] for g in first)
+        diff = (att - es_att) / es_att if es_att else 1.0
+        coverage = cov / att if att else 0.0
+        if abs(diff) > 0.02:
+            notices.append(f"Passing depth: {q['name']} ({q['season']}) is not shown: CollegeFootballData counts {att} attempts in his first {len(first)} games, the report {es_att} ({100 * diff:+.1f}%, limit 2%)."); continue
+        if coverage < 0.90:
+            notices.append(f"Passing depth: {q['name']} ({q['season']}) is not shown: only {100 * coverage:.1f}% of his attempts in his first {len(first)} games have charted air yards (the section needs 90%)."); continue
+        b = {k: {f: sum(r["buckets"][k][f] for r in cg) for f in ("att", "cmp", "yds", "yds_missing")} for k, _ in DEPTH_BUCKETS}
+        tot = sum(v["att"] for v in b.values())
+        check(tot > 0, f"{tag}: no bucketed attempts")
+        check(tot <= cov, f"{tag}: more bucketed attempts ({tot}) than charted attempts ({cov})")
+        buckets = [{"key": k, "label": lab, "att": b[k]["att"], "share": 100 * b[k]["att"] / tot if tot else None,
+                    "pct": 100 * b[k]["cmp"] / b[k]["att"] if b[k]["att"] else None,
+                    "ypa": b[k]["yds"] / b[k]["att"] if b[k]["att"] and not b[k]["yds_missing"] else None} for k, lab in DEPTH_BUCKETS]
+        check(abs(sum(x["share"] for x in buckets) - 100) < 1e-6, f"{tag}: bucket shares do not sum to 100%")
+        adot = air / cov if cov else None
+        check(adot is not None, f"{tag}: no charted attempts")
+        c_air = c_cov = 0; pts = []
+        for nn, r, g in rows:
+            if r: c_air += r["totalAirYards"] or 0; c_cov += r["airYardsAttemptsAvailable"]
+            pts.append({"x": nn, "y": c_air / c_cov if c_cov else None, "opp": g["opp"], "pg": (r["totalAirYards"] or 0) / r["airYardsAttemptsAvailable"] if r and r["airYardsAttemptsAvailable"] else None})
+        check(abs(pts[-1]["y"] - adot) < 1e-9, f"{tag}: final cumulative aDOT {pts[-1]['y']} != headline {adot}")
+        out.append({"key": q["key"], "games": len(first), "att": att, "charted": cov, "coverage": 100 * coverage, "espn_att": es_att, "diff_pct": 100 * diff,
+                    "adot": adot, "buckets": buckets, "eligible": tot, "points": pts,
+                    "spikes": sum(r.get("spikes", 0) for r in cg), "throwaways": sum(r.get("throwaways", 0) for r in cg),
+                    "missing_games": [f"{g['date']} {g['opp']}" for _, r, g in rows if not r]})
+    if not out: return {"status": "none", "notices": notices}
+    ctx, c = None, d.get("context")
+    if c:
+        cur = next((x for x in out if x["key"] == qbs[0]["key"]), None)
+        pid = (d["qbs"].get(qbs[0]["key"]) or {}).get("player_id")
+        vals = sorted(c["adots"].values(), reverse=True)
+        mine = c["adots"].get(pid) if pid else None
+        ctx = {"season": c["season"], "through": c["through"], "median": c["median_adot"], "qualified": c["qualified"], "rule": c["rule"],
+               "rank": (1 + sum(1 for v in vals if v > mine)) if mine is not None and cur else None, "cur_adot_season": mine}
+    return {"status": "ok", "n": n, "qbs": out, "context": ctx, "notices": notices, "buckets": [{"key": k, "label": lab} for k, lab in DEPTH_BUCKETS],
+            "fresh": fresh, "source_url": "https://collegefootballdata.com/"}

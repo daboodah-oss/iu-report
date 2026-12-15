@@ -317,7 +317,7 @@ details.logd .tscroll{padding:0 14px 14px}
   </header>
 
   <nav class="jump" aria-label="Sections">
-    <a href="#h2h">Head to head</a><a href="#pace">Season pace</a><a href="#compare">Compare</a><a href="#games">Game logs</a><a href="#national">National</a><a href="#field">Heisman field</a><a href="#odds">Odds</a><a href="#method">Method</a>
+    <a href="#h2h">Head to head</a><a href="#pace">Season pace</a><a href="#compare">Compare</a><a href="#depth" id="jump-depth" hidden>Passing depth</a><a href="#games">Game logs</a><a href="#national">National</a><a href="#field">Heisman field</a><a href="#odds">Odds</a><a href="#method">Method</a>
   </nav>
 
   <section id="h2h">
@@ -350,6 +350,19 @@ details.logd .tscroll{padding:0 14px 14px}
     </div>
     <div class="panel"><div class="legend" id="cmp-legend"></div>
       <div class="chart" id="cmp-chart"></div><p class="caption" id="cmp-cap"></p></div>
+  </section>
+
+  <section id="depth" hidden>
+    <div class="sec-head">
+      <div><div class="eyebrow">Air yards, same number of games</div><h2>Passing depth</h2>
+      <p class="lede" id="depth-lede"></p>
+      <p class="fresh" data-fresh="depth"></p></div>
+    </div>
+    <div class="panel tscroll"><table class="cmp" id="depth-table"></table></div>
+    <p class="caption" id="depth-note"></p>
+    <div class="panel tscroll" style="margin-top:12px"><table class="cmp" id="depth-buckets"></table></div>
+    <div class="panel" style="margin-top:12px"><div class="legend" id="depth-legend"></div>
+      <div class="chart" id="depth-chart"></div><p class="caption" id="depth-cap"></p></div>
   </section>
 
   <section id="games">
@@ -758,6 +771,48 @@ seg($("#cmp-mode"), [["cum","Running total"],["pg","Per game"]], cmpMode, k=>{cm
 seg($("#cmp-seg"), Object.entries(CMP).map(([k,v])=>[k,v.t]), cmpKey, k=>{cmpKey=k; nrRefresh("qb", k); drawCompare();});
 nrWire("qb", () => cmpKey, () => drawCompare());
 
+/* ---------- passing depth (CollegeFootballData air yards) ---------- */
+const DP = M.depth || {status: "none"}, dpOff = new Set();
+const DPQ = DP.status === "ok" ? DP.qbs.map(d => ({d, q: ALL.find(q => q.key === d.key)})).filter(x => x.q) : [];
+const DEPTH_NOTES = DPQ.length ? [
+  `Passing depth comes from CollegeFootballData's passing data, through each quarterback's first ${N} games in the report's own game order (postseason games count, as in the rest of the report).`,
+  "Average depth of target (aDOT) = total air yards on attempts with charted air yards ÷ attempts with charted air yards, summed over the games shown, so the equal-games cutoff holds.",
+  "Depth buckets use the attempts CollegeFootballData marks eligible for location analysis (no spikes, intentional grounding or unparsed plays; throwaways stay in) that have charted air yards: behind the line of scrimmage, meaning air yards below 0; 0–9; 10–19; and 20 or more.  Shares, completion % and yards per attempt in each bucket use those attempts as the denominator.",
+  "Air yards are parsed from play-by-play text, so not every attempt has them.  A quarterback appears only if at least 90% of his attempts in those games are charted, and only if CollegeFootballData's attempt count agrees with the report's ESPN game logs within 2%."
+] : [];
+if (DPQ.length) {
+  $("#depth").hidden = false; $("#jump-depth").hidden = false;
+  const c = DP.context, B = DP.buckets;
+  $("#depth-lede").innerHTML = `How far downfield each quarterback throws, through ${N} games (the same games as the rest of this tab).  Average depth of target (aDOT) is the average air yards per charted throw.`
+    + (c ? `  FBS median aDOT in ${c.season}: <b>${fmt(c.median,1)}</b> across ${c.qualified} qualified passers${c.rank ? `; ${esc(CUR.short)}'s full-season ${fmt(c.cur_adot_season,1)} is the ${ord(c.rank)} deepest` : ""} (CollegeFootballData, through ${dateFmtY(c.through)}).` : "");
+  const who = q => `<td class="who">${un(q.slot, "", `${esc(q.short)} <span class="yr">${q.season}</span>`)}</td>`;
+  $("#depth-table").innerHTML = `<tr><th>Through ${N} games</th><th>aDOT</th><th>Charted</th>${B.map(b=>`<th title="Share of attempts, air yards ${esc(b.label)}">${esc(b.label)}</th>`).join("")}</tr>`
+    + DPQ.map(({d, q}) => `<tr>${who(q)}<td class="v num" style="color:${qvar(q)}"><span>${fmt(d.adot,1)}</span></td><td class="num">${fmt(d.coverage,1)}%</td>${d.buckets.map(b=>`<td class="num">${fmt(b.share,1)}%</td>`).join("")}</tr>`).join("");
+  $("#depth-note").textContent = `Bucket columns are the share of each quarterback's location-eligible attempts with charted air yards (${DPQ.map(({d,q})=>`${q.short} ${fmt(d.eligible)}`).join(", ")}).  Charted = attempts with air yards ÷ all attempts in those games.`;
+  $("#depth-buckets").innerHTML = `<tr><th rowspan="2">Air yards</th>${DPQ.map(({q})=>`<th colspan="2" style="color:${qvar(q)};text-align:center">${esc(q.short)} ${q.season}</th>`).join("")}</tr><tr>${DPQ.map(()=>`<th>Comp %</th><th>YPA</th>`).join("")}</tr>`
+    + B.map((b, i) => `<tr><td class="who">${esc(b.label)}</td>${DPQ.map(({d}) => { const x = d.buckets[i]; return `<td class="num">${x.pct==null?"–":fmt(x.pct,1)+"%"}</td><td class="num">${x.ypa==null?"–":fmt(x.ypa,1)}</td>`; }).join("")}</tr>`).join("");
+  $("#depth-legend").innerHTML = `<details class="cat" open><summary>IU players<span class="chev">▾</span></summary><div class="pills">${
+    DPQ.map(({q}) => `<button type="button" class="pc" data-dp="${esc(q.key)}" aria-pressed="true"><span class="pu" style="border-bottom-color:${qvar(q)}">${esc(q.name)} ${q.season}</span></button>`).join("")}</div></details>`;
+  $("#depth-legend").addEventListener("click", e => {
+    const b = e.target.closest(".pc[data-dp]"); if (!b) return;
+    const on = b.getAttribute("aria-pressed")==="true"; b.setAttribute("aria-pressed", String(!on));
+    on ? dpOff.add(b.dataset.dp) : dpOff.delete(b.dataset.dp); drawDepth();
+  });
+}
+function drawDepth(){
+  if (!DPQ.length) return;
+  const S = DPQ.filter(({q}) => !dpOff.has(q.key));
+  if (!S.length) { $("#depth-chart").innerHTML = `<p class="caption" style="padding:20px 4px">All players are toggled off — turn one back on above to see the chart.</p>`; $("#depth-cap").textContent = ""; return; }
+  const all = S.flatMap(({d}) => d.points.map(p => p.y)).filter(v => v != null);
+  const lo = Math.max(0, Math.floor(Math.min(...all)) - 1), hi = Math.ceil(Math.max(...all)) + 1;
+  lineChart($("#depth-chart"), {aria: `Cumulative average depth of target by game, ${S.map(({q})=>qlab(q)).join(" versus ")}`,
+    xMax: Math.max(2, ...S.map(({d}) => d.points.length)), yMin: lo, yMax: hi, padR: 44,
+    fmtY: v => fmt(v, 0), fmtTip: p => fmt(p.y, 1) + (p.opp ? ` <span class="small">${esc(p.opp)}${p.pg!=null ? ` · that game ${fmt(p.pg,1)}` : ""}</span>` : ""),
+    series: S.map(({d, q}) => ({name: qlab(q), color: qcol(q), width: q===CUR?3.5:2, z: q===CUR?2:1, points: d.points,
+      endLabel: fmt(d.points[d.points.length-1].y, 1), labelColor: qcol(q)}))});
+  $("#depth-cap").textContent = `Cumulative aDOT after each game (air yards ÷ charted attempts, running).  Game ${N}: ` + S.map(({d, q}) => `${q.short} ${fmt(d.adot, 1)}`).join(", ") + ".";
+}
+
 
 /* ---------- game logs ---------- */
 function logTable(q){
@@ -880,10 +935,12 @@ seg($("#fd-seg"), Object.entries(FD).map(([k,v])=>[k,v.t]), fdKey, k=>{fdKey=k; 
     "Passer rating uses the NCAA formula (8.4 × yards + 330 × TD + 100 × completions − 200 × INT) ÷ attempts, on totals, never an average of game ratings.",
     "National ranks use competition ranking, so tied players share a rank and the next rank is skipped.",
     "Heisman odds are as reported by each outlet on the date shown, not live lines.",
+    ...DEPTH_NOTES,
     ...M.caveats
   ];
   $("#notes").innerHTML = notes.map(n=>`<li>${esc(n)}</li>`).join("");
-  $("#sources").innerHTML = M.sources.map(s=>`<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("");
+  $("#sources").innerHTML = M.sources.map(s=>`<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join("")
+    + (DPQ.length ? `<li><a href="${DP.source_url}" target="_blank" rel="noopener">CollegeFootballData: passing data (air yards), ${CUR.season} and earlier seasons</a></li>` : "");
   $("#foot-l").textContent = `Updated ${asof.toLocaleString("en-US",{...TZ,dateStyle:"medium",timeStyle:"short"})} ET · Through game ${N}`;
 }
 
@@ -1098,7 +1155,7 @@ document.querySelector(".tabs").addEventListener("keydown", e => {
   const i = (TABS.indexOf(curTab) + (e.key==="ArrowRight"?1:TABS.length-1)) % TABS.length; showTab(TABS[i], true); $(`.tabs [data-tab="${TABS[i]}"]`).focus(); });
 addEventListener("hashchange", () => { const k = tabOf(location.hash.slice(1)); if (k!==curTab) showTab(k); });
 
-function drawAll(){ if (curTab==="qb") { drawCompare(); drawSparks(); drawField(); } else if (curTab==="team") drawTeam(); else { drawSkill(curTab); drawSkillSparks(curTab); } }
+function drawAll(){ if (curTab==="qb") { drawCompare(); drawDepth(); drawSparks(); drawField(); } else if (curTab==="team") drawTeam(); else { drawSkill(curTab); drawSkillSparks(curTab); } }
 showTab(location.hash.slice(1));
 let rt; addEventListener("resize", ()=>{ clearTimeout(rt); rt = setTimeout(drawAll, 120); });
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => { drawAll(); try { if(!localStorage.getItem("qb-theme")) paintThemeBtn(); }catch(e){} });

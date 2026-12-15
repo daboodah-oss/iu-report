@@ -117,8 +117,11 @@ def qb_season(C, q, stored):
     season = q["season"]
     if stored and season < C.SEASON and stored.get("games") and stored.get("player_id"):
         return stored, "stored (completed season, not refetched)"
-    rows = [r for r in cfbd(C, "/passing/players/season", year=season, team=TEAM, seasonType="both") if norm(r["player"]) == norm(q["name"])]
-    if len(rows) != 1: raise Mismatch(f"{len(rows)} CFBD passers named {q['name']} on {TEAM} {season}; need exactly one")
+    allrows = cfbd(C, "/passing/players/season", year=season, team=TEAM, seasonType="both")
+    rows = [r for r in allrows if norm(r["player"]) == norm(q["name"])]
+    if len(rows) != 1:
+        seen = ", ".join(f"{r['player']} ({r['attempts']} att)" for r in allrows) or "none"
+        raise Mismatch(f"{len(rows)} CFBD passers named {q['name']} on {TEAM} {season}; need exactly one (CFBD lists: {seen})")
     pid, srow = str(rows[0]["playerId"]), rows[0]
     dates = game_dates(C, season)
     games = []
