@@ -17,6 +17,7 @@ Sources
   Heisman QB field ..... ESPN athlete gamelog JSON (+ ESPN search for new names)
   RB / WR / Team tabs .. collect_tabs.py (ESPN box scores and AP poll, cfbstats cross-checks and boards)
   national reference ... collect_natref.py (cfbstats national boards + each listed player's linked game log)
+  passing depth ........ collect_depth.py (CollegeFootballData passing API; needs the CFBD_API_KEY secret)
 """
 import datetime as dt, io, json, os, re, sys, traceback
 from zoneinfo import ZoneInfo
@@ -472,6 +473,8 @@ def main():
     collect_tabs.run(sys.modules[__name__], U)
     import collect_natref  # National Top 3 and Individual player lines on the QB, RB and WR compare charts
     collect_natref.run(sys.modules[__name__], U)
+    import collect_depth  # Passing depth (CFBD air yards) for the QB tab's comparison quarterbacks
+    collect_depth.run(sys.modules[__name__], U)
     log("FAILED sections: " + (", ".join(FAILED) if FAILED else "none"))
     open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "last_run.json"), "w").write(
         json.dumps({"at": dt.datetime.now(ET).isoformat(timespec="minutes"), "failed": FAILED, "log": LOG}, indent=1))
