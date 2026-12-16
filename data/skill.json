@@ -147,7 +147,7 @@
      "td": 5,
      "cfb_id": "1179517"
     },
-    "cfbstats_through": "2026-12-12",
+    "cfbstats_through": "2026-12-15",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
     "chosen": "named in roster.json",
     "check_diff": []
@@ -278,7 +278,7 @@
      "td": 7,
      "cfb_id": "50216801"
     },
-    "cfbstats_through": "2026-12-12",
+    "cfbstats_through": "2026-12-15",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/rushing/index.html",
     "chosen": "named in roster.json",
     "check_diff": []
@@ -948,7 +948,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-14T09:11+00:00",
+  "retrieved_at": "2026-12-16T22:23+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 RB by rushing yards (cfbstats.com)."
  },
  "wr": {
@@ -1099,7 +1099,7 @@
      "td": 14,
      "cfb_id": "50304327"
     },
-    "cfbstats_through": "2026-12-12",
+    "cfbstats_through": "2026-12-15",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
     "chosen": "named in roster.json",
     "check_diff": []
@@ -1250,7 +1250,7 @@
      "td": 10,
      "cfb_id": "50312177"
     },
-    "cfbstats_through": "2026-12-12",
+    "cfbstats_through": "2026-12-15",
     "cfbstats_url": "https://cfbstats.com/2026/team/306/receiving/index.html",
     "chosen": "named in roster.json",
     "check_diff": []
@@ -1903,7 +1903,7 @@
     "check_diff": []
    }
   ],
-  "retrieved_at": "2026-12-14T09:11+00:00",
+  "retrieved_at": "2026-12-16T22:23+00:00",
   "rule": "Current season: players named in roster.json. Earlier seasons: Indiana's top 2 WR/TE by receiving yards (cfbstats.com)."
  }
 }

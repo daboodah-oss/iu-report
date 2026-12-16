@@ -4412,8 +4412,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     }
    }
@@ -4646,8 +4646,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
    }
@@ -4863,8 +4863,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
    }
@@ -5097,8 +5097,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5331,8 +5331,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5565,8 +5565,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-14T09:11+00:00",
-     "check": "cfbstats season totals matched through 2026-12-12",
+     "retrieved_at": "2026-12-16T22:23+00:00",
+     "check": "cfbstats season totals matched through 2026-12-15",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
    }
@@ -5626,6 +5626,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-14T09:11+00:00"
+  "retrieved_at": "2026-12-16T22:23+00:00"
  }
 }

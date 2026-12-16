@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-12",
+   "data_through": "2026-12-15",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -24,24 +24,24 @@
       },
       {
        "rank": 3,
+       "name": "Jahiem White",
+       "team": "North Texas",
+       "g": 14,
+       "value": 1605.0
+      },
+      {
+       "rank": 4,
        "name": "Dylan Riley",
        "team": "Boise St",
        "g": 13,
        "value": 1511.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "Nate Sheppard",
        "team": "Duke",
        "g": 12,
        "value": 1508.0
-      },
-      {
-       "rank": 5,
-       "name": "Messiah Burch",
-       "team": "Buffalo",
-       "g": 13,
-       "value": 1460.0
       }
      ],
      "players": {
@@ -95,6 +95,13 @@
        "name": "Aiden Flora",
        "team": "Iowa State",
        "g": 12,
+       "value": 17.0
+      },
+      {
+       "rank": 5,
+       "name": "Jahiem White",
+       "team": "North Texas",
+       "g": 14,
        "value": 17.0
       },
       {
@@ -235,7 +242,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-14T09:11+00:00"
+   "retrieved_at": "2026-12-16T22:23+00:00"
   },
   "rank_history": [
    {
@@ -407,12 +414,29 @@
       "ypg": 29
      }
     }
+   },
+   {
+    "through": "2026-12-15",
+    "ranks": {
+     "Lee Beebe Jr.": {
+      "yds": 27,
+      "td": null,
+      "ypc": null,
+      "ypg": 35
+     },
+     "Turbo Richard": {
+      "yds": 41,
+      "td": 91,
+      "ypc": 30,
+      "ypg": 29
+     }
+    }
    }
   ]
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-12",
+   "data_through": "2026-12-15",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -565,7 +589,7 @@
        "g": 13
       },
       "Nick Marsh": {
-       "rank": 10,
+       "rank": 12,
        "value": 10.0,
        "g": 13
       }
@@ -684,7 +708,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-14T09:11+00:00"
+   "retrieved_at": "2026-12-16T22:23+00:00"
   },
   "rank_history": [
    {
@@ -872,6 +896,25 @@
       "rec": null,
       "yds": 46,
       "td": 10,
+      "ypr": 28,
+      "ypg": 59
+     }
+    }
+   },
+   {
+    "through": "2026-12-15",
+    "ranks": {
+     "Charlie Becker": {
+      "rec": 34,
+      "yds": 5,
+      "td": 4,
+      "ypr": 11,
+      "ypg": 7
+     },
+     "Nick Marsh": {
+      "rec": null,
+      "yds": 46,
+      "td": 12,
       "ypr": 28,
       "ypg": 59
      }
