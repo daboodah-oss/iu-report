@@ -28,7 +28,7 @@ A comparison QB whose game log is not stored yet is backfilled once, automatical
 
 ## Passing depth (QB tab): CollegeFootballData
 
-Between Compare and Game logs, through the same N games as the rest of the QB tab: each comparison QB's average depth of target (aDOT), his share of attempts behind the line, 0–9, 10–19 and 20+ air yards, completion % and yards per attempt in each of those buckets, and a cumulative aDOT chart.  A context line gives the FBS median aDOT for the current season and the current QB's full-season rank among qualified FBS passers (at least 15 attempts per team game and at least 90% of attempts charted).
+Between Compare and Game logs, through the same N games as the rest of the QB tab: each comparison QB's average depth of target (aDOT), his share of attempts behind the line, 0–9, 10–19 and 20+ air yards, completion % and yards per attempt in each of those buckets, and a cumulative aDOT chart.  A context line gives the FBS median aDOT for the current season and the current QB's full-season rank among qualified FBS passers (at least 15 attempts per team game).
 
 - **Source:** CollegeFootballData's passing API (`/passing/players/season`, `/passing/players/games`, `/passing/plays`, `/games` for game dates), free tier, read by `collect_depth.py` with the `CFBD_API_KEY` Actions secret (see Secrets).  Stored in `data/depth.json` through `update.py depth`.
 - **Definitions:** aDOT = total air yards on attempts with charted air yards ÷ those attempts, summed over the games shown (CFBD's per-game rows, so the equal-games cutoff holds).  The buckets use the attempts CFBD marks `locationAnalysisEligible` (no spikes, intentional grounding or unparsed plays; throwaways stay in) that have charted air yards.
