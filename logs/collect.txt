@@ -1,37 +1,38 @@
-[schedule] 2026: 14 games, 13 played
+[schedule] 2026: 14 games, 14 played
 [schedule] ESPN finals seen: 1, latest 2026-12-18 L 21-31
-[schedule] 2026-12-18 BYU: final from ESPN (L 21-31)
-quick check: new final 2026-12-18 BYU L 21-31
 [games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)
-ADDED Hoover game 13: BYU L 21-31
-[games] added Hoover 2026-12-18 BYU L 21-31
 UPDATED next game: None
-UPDATED national through 2026-12-16 {'yds': 58, 'td': 13, 'pct': 77, 'rating': 5, 'ypa': 6}
+UPDATED national through 2026-12-18 {'yds': 41, 'td': 9, 'pct': 74, 'rating': 6, 'ypa': 6}
 [heisman] BetMGM list: 4 players, 4 priced
 SKIPPED: snapshot exists for BetMGM 2026-12-10
 UPDATED cohort: Jeremiah Smith, Devon Dampier, Gio Lopez, Darian Mensah
 UPDATED opponent pass-D ranks
 STORED AP Top 25 2026-12-06 1 Georgia, 2 Utah, 3 Notre Dame, 4 Wake Forest, 5 Texas
 STORED team Indiana 2026: 14 games
-[team] Indiana 2026: 14 games; not cross-checked yet: cfbstats has 13 games through 2026-12-16, ESPN 14
+[team] Indiana 2026: 14 games; matches cfbstats through 2026-12-18
 STORED team Georgia 2026: 13 games
-[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-16
+[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-18
 STORED team Utah 2026: 13 games
-[team] Utah 2026: 13 games; matches cfbstats through 2026-12-16
+[team] Utah 2026: 13 games; matches cfbstats through 2026-12-18
 STORED team Notre Dame 2026: 12 games
-[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-16
+[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-18
 STORED team Wake Forest 2026: 13 games
-[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-16
+[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-18
 STORED team Texas 2026: 13 games
-[team] Texas 2026: 13 games; matches cfbstats through 2026-12-16
+[team] Texas 2026: 13 games; matches cfbstats through 2026-12-18
 STORED rb: Lee Beebe Jr. 2026 (14 g), Turbo Richard 2026 (12 g), Roman Hemby 2025 (16 g), Kaelon Black 2025 (16 g), Justice Ellison 2024 (13 g), Ty Son Lawton 2024 (13 g)
 STORED wr: Charlie Becker 2026 (14 g), Nick Marsh 2026 (14 g), Omar Cooper Jr. 2025 (16 g), Elijah Sarratt 2025 (14 g), Elijah Sarratt 2024 (13 g), Omar Cooper Jr. 2024 (13 g)
-STORED rb national boards through 2026-12-16
-STORED wr national boards through 2026-12-16
-[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)
-STORED natref qb: 43 players through 2026-12-16
-[natref] rb: 45 players stored (0 game logs fetched, 45 unchanged)
-STORED natref rb: 45 players through 2026-12-16
-[natref] wr: 53 players stored (1 game logs fetched, 52 unchanged)
-STORED natref wr: 53 players through 2026-12-16
+STORED rb national boards through 2026-12-18
+STORED wr national boards through 2026-12-18
+[natref] qb: 43 players stored (3 game logs fetched, 40 unchanged)
+STORED natref qb: 43 players through 2026-12-18
+[natref] rb: 44 players stored (2 game logs fetched, 42 unchanged)
+STORED natref rb: 44 players through 2026-12-18
+[natref] wr: 54 players stored (1 game logs fetched, 53 unchanged)
+STORED natref wr: 54 players through 2026-12-18
+[depth] Hoover 2026: CFBD Josh Hoover (4685401); plays fetched; first 13 games: air-yards coverage 274/278 = 98.6% (clears the 90% gate); attempts CFBD 278 vs ESPN 278 (+0.00%)
+[depth] Mendoza 2025: CFBD Fernando Mendoza (4837248); stored (completed season, not refetched); first 13 games: air-yards coverage 135/317 = 42.6% (below the 90% gate); attempts CFBD 317 vs ESPN 316 (+0.32%)
+[depth] Rourke 2024: DROPPED: CollegeFootballData lists no Indiana passers for 2024 (0 FBS passers in all that season)
+[depth] CFBD full-season aDOT, Indiana 2026: Grant Wilson 13.4, Josh Hoover 11.6, Tyler Cherry 10.7, team 11.9
+STORED depth: hoover 2026 (13 g), mendoza 2025 (16 g); dropped 1
 FAILED sections: none

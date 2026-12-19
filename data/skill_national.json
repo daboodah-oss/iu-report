@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-16",
+   "data_through": "2026-12-18",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -46,14 +46,14 @@
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 27,
-       "value": 1012.0,
-       "g": 13
+       "rank": 19,
+       "value": 1093.0,
+       "g": 14
       },
       "Turbo Richard": {
-       "rank": 41,
-       "value": 877.0,
-       "g": 11
+       "rank": 38,
+       "value": 894.0,
+       "g": 12
       }
      }
     },
@@ -130,7 +130,7 @@
       "Turbo Richard": {
        "rank": 91,
        "value": 7.0,
-       "g": 11
+       "g": 12
       }
      }
     },
@@ -157,8 +157,8 @@
        "rank": 3,
        "name": "Cole Tabb",
        "team": "Cincinnati",
-       "g": 12,
-       "value": 8.22
+       "g": 13,
+       "value": 8.11
       },
       {
        "rank": 4,
@@ -177,9 +177,9 @@
      ],
      "players": {
       "Turbo Richard": {
-       "rank": 30,
-       "value": 6.36,
-       "g": 11
+       "rank": 31,
+       "value": 6.3,
+       "g": 12
       }
      }
     },
@@ -226,14 +226,14 @@
      ],
      "players": {
       "Lee Beebe Jr.": {
-       "rank": 35,
-       "value": 77.85,
-       "g": 13
+       "rank": 32,
+       "value": 78.07,
+       "g": 14
       },
       "Turbo Richard": {
-       "rank": 29,
-       "value": 79.73,
-       "g": 11
+       "rank": 46,
+       "value": 74.5,
+       "g": 12
       }
      }
     }
@@ -242,7 +242,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-19T04:44+00:00"
+   "retrieved_at": "2026-12-19T15:22+00:00"
   },
   "rank_history": [
    {
@@ -416,19 +416,19 @@
     }
    },
    {
-    "through": "2026-12-16",
+    "through": "2026-12-18",
     "ranks": {
      "Lee Beebe Jr.": {
-      "yds": 27,
+      "yds": 19,
       "td": null,
       "ypc": null,
-      "ypg": 35
+      "ypg": 32
      },
      "Turbo Richard": {
-      "yds": 41,
+      "yds": 38,
       "td": 91,
-      "ypc": 30,
-      "ypg": 29
+      "ypc": 31,
+      "ypg": 46
      }
     }
    }
@@ -436,7 +436,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-16",
+   "data_through": "2026-12-18",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -481,9 +481,14 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 35,
-       "value": 67.0,
-       "g": 13
+       "rank": 26,
+       "value": 73.0,
+       "g": 14
+      },
+      "Nick Marsh": {
+       "rank": 100,
+       "value": 50.0,
+       "g": 14
       }
      }
     },
@@ -508,36 +513,36 @@
       },
       {
        "rank": 3,
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 14,
+       "value": 1409.0
+      },
+      {
+       "rank": 4,
        "name": "Carlos Hernandez",
        "team": "Wake Forest",
        "g": 13,
        "value": 1347.0
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "Reed Harris",
        "team": "Arizona State",
        "g": 12,
        "value": 1332.0
-      },
-      {
-       "rank": 5,
-       "name": "Charlie Becker",
-       "team": "Indiana",
-       "g": 13,
-       "value": 1293.0
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 5,
-       "value": 1293.0,
-       "g": 13
+       "rank": 3,
+       "value": 1409.0,
+       "g": 14
       },
       "Nick Marsh": {
        "rank": 46,
-       "value": 858.0,
-       "g": 13
+       "value": 861.0,
+       "g": 14
       }
      }
     },
@@ -562,20 +567,20 @@
       },
       {
        "rank": 3,
+       "name": "Charlie Becker",
+       "team": "Indiana",
+       "g": 14,
+       "value": 15.0
+      },
+      {
+       "rank": 3,
        "name": "Easton Messer",
        "team": "FAU",
        "g": 12,
        "value": 15.0
       },
       {
-       "rank": 4,
-       "name": "Charlie Becker",
-       "team": "Indiana",
-       "g": 13,
-       "value": 14.0
-      },
-      {
-       "rank": 4,
+       "rank": 5,
        "name": "Collin Dixon",
        "team": "Illinois",
        "g": 12,
@@ -584,14 +589,14 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 4,
-       "value": 14.0,
-       "g": 13
+       "rank": 3,
+       "value": 15.0,
+       "g": 14
       },
       "Nick Marsh": {
        "rank": 12,
        "value": 10.0,
-       "g": 13
+       "g": 14
       }
      }
     },
@@ -616,36 +621,36 @@
       },
       {
        "rank": 3,
+       "name": "Shamar Porter",
+       "team": "UConn",
+       "g": 13,
+       "value": 21.77
+      },
+      {
+       "rank": 4,
        "name": "Jack Foley",
        "team": "Wake Forest",
        "g": 13,
        "value": 21.2
       },
       {
-       "rank": 4,
+       "rank": 5,
        "name": "DJ Epps",
        "team": "WVU",
        "g": 12,
        "value": 20.69
-      },
-      {
-       "rank": 5,
-       "name": "Deondre Johnson",
-       "team": "J'ville St",
-       "g": 13,
-       "value": 20.11
       }
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 12,
+       "rank": 13,
        "value": 19.3,
-       "g": 13
+       "g": 14
       },
       "Nick Marsh": {
-       "rank": 28,
-       "value": 17.51,
-       "g": 13
+       "rank": 31,
+       "value": 17.22,
+       "g": 14
       }
      }
     },
@@ -693,13 +698,13 @@
      "players": {
       "Charlie Becker": {
        "rank": 7,
-       "value": 99.5,
-       "g": 13
+       "value": 100.6,
+       "g": 14
       },
       "Nick Marsh": {
-       "rank": 59,
-       "value": 66.0,
-       "g": 13
+       "rank": 73,
+       "value": 61.5,
+       "g": 14
       }
      }
     }
@@ -708,7 +713,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-19T04:44+00:00"
+   "retrieved_at": "2026-12-19T15:22+00:00"
   },
   "rank_history": [
    {
@@ -902,21 +907,21 @@
     }
    },
    {
-    "through": "2026-12-16",
+    "through": "2026-12-18",
     "ranks": {
      "Charlie Becker": {
-      "rec": 35,
-      "yds": 5,
-      "td": 4,
-      "ypr": 12,
+      "rec": 26,
+      "yds": 3,
+      "td": 3,
+      "ypr": 13,
       "ypg": 7
      },
      "Nick Marsh": {
-      "rec": null,
+      "rec": 100,
       "yds": 46,
       "td": 12,
-      "ypr": 28,
-      "ypg": 59
+      "ypr": 31,
+      "ypg": 73
      }
     }
    }

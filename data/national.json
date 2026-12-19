@@ -3,10 +3,21 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-16",
+  "data_through": "2026-12-18",
   "boards": {
    "yds": {
     "rows": [
+     {
+      "name": "Caden Veltkamp",
+      "team": "FAU",
+      "g": 13,
+      "cmp": 350,
+      "att": 503,
+      "yds": 4013,
+      "td": 35,
+      "int": 8,
+      "src_rating": 156.38
+     },
      {
       "name": "Darian Mensah",
       "team": "Miami",
@@ -28,17 +39,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 12,
-      "cmp": 326,
-      "att": 467,
-      "yds": 3725,
-      "td": 34,
-      "int": 7,
-      "src_rating": 157.84
      },
      {
       "name": "Noah Fifita",
@@ -63,7 +63,7 @@
       "src_rating": 162.32
      }
     ],
-    "hoover_rank": 58,
+    "hoover_rank": 41,
     "label": "Passing yards",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort08.html"
    },
@@ -81,6 +81,17 @@
       "src_rating": 180.35
      },
      {
+      "name": "Caden Veltkamp",
+      "team": "FAU",
+      "g": 13,
+      "cmp": 350,
+      "att": 503,
+      "yds": 4013,
+      "td": 35,
+      "int": 8,
+      "src_rating": 156.38
+     },
+     {
       "name": "Drew Mestemaker",
       "team": "Oklahoma State",
       "g": 12,
@@ -90,17 +101,6 @@
       "td": 34,
       "int": 11,
       "src_rating": 162.29
-     },
-     {
-      "name": "Caden Veltkamp",
-      "team": "FAU",
-      "g": 12,
-      "cmp": 326,
-      "att": 467,
-      "yds": 3725,
-      "td": 34,
-      "int": 7,
-      "src_rating": 157.84
      },
      {
       "name": "Devon Dampier",
@@ -125,7 +125,7 @@
       "src_rating": 170.71
      }
     ],
-    "hoover_rank": 13,
+    "hoover_rank": 9,
     "label": "Passing TD",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort10.html"
    },
@@ -187,7 +187,7 @@
       "src_rating": 151.57
      }
     ],
-    "hoover_rank": 77,
+    "hoover_rank": 74,
     "label": "Completion %",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort03.html",
     "qualified": true
@@ -239,18 +239,18 @@
       "src_rating": 173.38
      },
      {
-      "name": "Josh Hoover",
-      "team": "Indiana",
+      "name": "Marcus Stokes",
+      "team": "Memphis",
       "g": 12,
-      "cmp": 156,
-      "att": 254,
-      "yds": 2380,
-      "td": 25,
-      "int": 2,
-      "src_rating": 171.04
+      "cmp": 225,
+      "att": 342,
+      "yds": 3307,
+      "td": 30,
+      "int": 9,
+      "src_rating": 170.71
      }
     ],
-    "hoover_rank": 5,
+    "hoover_rank": 6,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -322,15 +322,15 @@
   "hoover_row": {
    "name": "Josh Hoover",
    "team": "Indiana",
-   "g": 12,
-   "cmp": 156,
-   "att": 254,
-   "yds": 2380,
-   "td": 25,
-   "int": 2,
-   "src_rating": 171.04
+   "g": 13,
+   "cmp": 172,
+   "att": 278,
+   "yds": 2604,
+   "td": 27,
+   "int": 4,
+   "src_rating": 169.72
   },
-  "retrieved_at": "2026-12-19T04:44+00:00"
+  "retrieved_at": "2026-12-19T15:22+00:00"
  },
  "rank_history": [
   {
@@ -474,13 +474,13 @@
    }
   },
   {
-   "through": "2026-12-16",
-   "games": 12,
+   "through": "2026-12-18",
+   "games": 13,
    "ranks": {
-    "yds": 58,
-    "td": 13,
-    "pct": 77,
-    "rating": 5,
+    "yds": 41,
+    "td": 9,
+    "pct": 74,
+    "rating": 6,
     "ypa": 6
    }
   }
