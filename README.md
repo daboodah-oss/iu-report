@@ -2,7 +2,7 @@
 
 Indiana's current season against the earlier Cignetti-era seasons, lined up by game number (Game 1 vs Game 1, and so on), on four tabs.  The site title is `site_title` in `roster.json` ("Hoosiers {season}"), so it becomes "Hoosiers 2027" on its own when the 2027 QB is added.
 
-- **QB:** the current starter against every earlier Cignetti-era starter (Hoover 2026 vs Mendoza 2025 and Rourke 2024), plus national leaderboards, the Heisman field, and BetMGM Heisman odds.
+- **QB:** the current starter against every earlier Cignetti-era starter (Hoover 2026 vs Mendoza 2025 and Rourke 2024), plus passing depth (air yards), national leaderboards, the Heisman field, and BetMGM Heisman odds.
 - **RB:** the current season's named running backs (Beebe and Richard in 2026) against each earlier season's top 2 RBs by rushing yards.  Rushing yards, rushing TD, yards per carry, yards per game, plus national top-5 boards with both current backs' ranks.
 - **WR:** the current season's named receivers (Becker and Marsh in 2026) against each earlier season's top 2 WR/TE by receiving yards.  Receptions, receiving yards, receiving TD, yards per catch, yards per game, plus national top-5 boards.
 - **Team:** Indiana's current season against its earlier Cignetti-era seasons and the current AP Top 5 (the poll's week and release date are shown).  Record, points scored and allowed, total, rushing and passing yards, turnover margin, third-down %.
@@ -25,6 +25,17 @@ To start a new season (for example 2027):
 3. Optional: record the new QB's preseason Heisman line in `data/heisman.json` as `<key>_opening` (a hand-recorded odds snapshot, the one allowed hand edit).
 
 A comparison QB whose game log is not stored yet is backfilled once, automatically, by the `backfill` step in `collect.py`: it reads ESPN's athlete game log for that season, checks every row against the NCAA passer-rating formula, joins it to that season's cfbstats schedule (ESPN's schedule fills any game cfbstats lacks), and stores it only if the season reconciles to `final_totals`.  It also stores that season's final opponent pass-defense ranks.  Until then the page shows the other QBs plus a Data note.  Chart colors: crimson for the current QB, then blue, amber, teal and purple for earlier starters, newest first.
+
+## Passing depth (QB tab): CollegeFootballData
+
+Between Compare and Game logs, through the same N games as the rest of the QB tab: each comparison QB's average depth of target (aDOT), his share of attempts behind the line, 0–9, 10–19 and 20+ air yards, completion % and yards per attempt in each of those buckets, and a cumulative aDOT chart.  A context line gives the FBS median aDOT for the current season and the current QB's full-season rank among qualified FBS passers (at least 15 attempts per team game and at least 90% of attempts charted).
+
+- **Source:** CollegeFootballData's passing API (`/passing/players/season`, `/passing/players/games`, `/passing/plays`, `/games` for game dates), free tier, read by `collect_depth.py` with the `CFBD_API_KEY` Actions secret (see Secrets).  Stored in `data/depth.json` through `update.py depth`.
+- **Definitions:** aDOT = total air yards on attempts with charted air yards ÷ those attempts, summed over the games shown (CFBD's per-game rows, so the equal-games cutoff holds).  The buckets use the attempts CFBD marks `locationAnalysisEligible` (no spikes, intentional grounding or unparsed plays; throwaways stay in) that have charted air yards.
+- **Which games count:** the QB's first N games in `data/games.json`, matched to CFBD games by date (CFBD's `/games` gives each game's date).  Postseason games count, as everywhere else in the report (CFBD is read with `seasonType=both`).
+- **Identity and reconciliation (match or drop):** each QB is found by name + team + season; anything but exactly one match drops that QB season.  His per-attempt rows must agree with his per-game rows game by game (attempts, attempts with air yards, total air yards), and CFBD's attempts over his first N games must agree with the report's ESPN attempts within 2%.  Measured 2026-12-15: Hoover 2026 matches exactly, every game (254 vs 254).  Mendoza 2025's first 12 games are 294 vs 293 (+0.34%), from three single-attempt differences in opposite directions (+1 Old Dominion, −1 Iowa, +1 Penn State); CFBD flags one spike and no throwaways in those games, so the cause is play-by-play attribution, not a counting rule for spikes or throwaways.
+- **Coverage gate:** air yards are parsed from play text, so coverage is partial.  A QB season shows only if at least 90% of his attempts in those games have charted air yards; otherwise he is left out of this section (the rest of his tab is untouched) and a data note gives the measured figure.  Measured 2026-12-15: Hoover 2026 99.6% (253 of 254), Mendoza 2025 38.1% (112 of 294, omitted), Rourke 2024 not available (CollegeFootballData's passing endpoints return no 2024 rows for any FBS passer, so he is omitted).  If no QB clears the gate, the section is not shown.  Nothing is estimated or filled in.
+- **Refresh:** the current QB's per-game rows are read on every full refresh; his plays are refetched only when that per-game line changes.  A completed season, once stored, is not refetched.  A CFBD outage or a refused key fails only the `depth` section: the section keeps its last stored data, the failure is named in `data/last_run.json`, and the run is marked failed like any other section failure.
 
 ## RB, WR and Team tabs: roster.json "tabs"
 
@@ -52,11 +63,12 @@ No AI or paid service is involved in the weekly run.
 
 ## Secrets
 
-No secret is stored in this repository, in GitHub Actions secrets, or in any file on disk.
+No secret is stored in this repository or in any file on disk.  One secret is stored in GitHub Actions secrets: `CFBD_API_KEY` (row below).
 
 | Credential | Where it lives | What it accesses | Scope | Owner | Expires | Renewal reminder | What breaks if it lapses |
 |---|---|---|---|---|---|---|---|
 | Fine-grained personal access token used for manual `git push` (and on-demand workflow runs from `tools/run_workflow.ps1`; `tools/gh_status.py` uses it only for a higher API rate limit) | Windows Credential Manager on Jeff's PC (entry `git:https://github.com`), stored by Git Credential Manager on first push.  Master copy in LastPass ("GitHub Token - iu-qb-report") | `daboodah-oss/iu-report` only: Contents read/write, Actions read/write, Workflows read/write, Pages read/write, Metadata read | Single-repo fine-grained PAT; no Administration, no other repositories, no account settings | Jeff Bandera (GitHub account `daboodah-oss`) | Created 2026-09-26; expires 2027-01-04 | 2026-12-21 (14 days before expiry) | Code pushes from Jeff's PC (including changes Claude prepares as patch files) and on-demand workflow dispatches from the PC.  The scheduled Actions runs are unaffected: they use GitHub's temporary per-run `GITHUB_TOKEN` (`contents: write`, this repository only), which expires when each run ends |
+| CollegeFootballData API key (`CFBD_API_KEY`), sent as a Bearer token by `collect_depth.py` | GitHub Actions repository secret `CFBD_API_KEY` on daboodah-oss/iu-report, passed only to the "Collect new data" step of `update.yml` as an environment variable; never written to a file or a log.  Master-copy vault entry: not recorded here yet | CollegeFootballData API (read-only football data), free tier | Read-only data API; no write access to anything | Jeff Bandera (CollegeFootballData account) | No expiry known; revoke or rotate at collegefootballdata.com | None set (no expiry known) | The Passing depth section stops refreshing: the `depth` section fails, the run is marked failed, and the page keeps the last stored passing-depth data |
 
 **Machine-bound step: code pushes and on-demand runs.**
 - Machine: Jeff's Windows PC (`jeff-cppc-2022`), git working copy at `C:\Users\jeffb\github\iu-qb-report` (outside OneDrive; the OneDrive project folder is not a repository).

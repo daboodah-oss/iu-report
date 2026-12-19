@@ -457,6 +457,12 @@ def main():
         roster = json.load(open(os.path.join(a.root, "roster.json")))
         model["tabs"] = build_tabs.build(a.root, roster, model["cur"]["season"], check, a.as_of)
         model["natref"] = build_tabs.natref(a.root, check, model["cur"]["season"])
+        _fr = json.load(open(os.path.join(a.root, "data", "freshness.json"))) if os.path.exists(os.path.join(a.root, "data", "freshness.json")) else {}
+        model["depth"] = build_tabs.depth(a.root, check, json.load(open(os.path.join(a.root, "data", "games.json"))), [model["cur"]] + model["prev"], model["N"],
+                                          {"what": "CollegeFootballData passing data", "checked": _fr.get("depth")})
+        model["notices"].extend(model["depth"].pop("notices"))
+        if model["depth"]["status"] == "ok" and model["depth"]["fresh"]["checked"]:
+            model["fresh"]["depth"] = dict(model["depth"]["fresh"], what=f"CollegeFootballData passing data through {model['depth']['context']['through'] if model['depth'].get('context') else 'the latest game'}")
         for k in ("rb", "wr", "team"):
             t = model["tabs"][k]
             if t["status"] != "ok": model["notices"].append(t["message"])

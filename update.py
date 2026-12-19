@@ -18,6 +18,7 @@ and merges it into data/*.json. Run `python3 update.py status` first on every ru
   skill         {tab, players}   store RB or WR player game logs (must match cfbstats season rows)
   skill-national {tab, boards}   replace RB or WR national boards; upsert weekly rank history
   natref        {tab, players}   replace one tab's national reference players (game logs must match leaderboard lines)
+  depth         {qbs, dropped}   replace the passing-depth (CFBD air yards) rows for the comparison QBs
 
 The quarterbacks come from roster.json: the newest season is the current QB,
 earlier seasons are comparison QBs. National/odds fields named hoover_* in
@@ -403,11 +404,49 @@ def natref(x):
     save("national_logs.json", d); print(f"STORED natref {tab}: {len(players)} players through {x['data_through']}")
 
 
+DEPTH_GAME = ["gameId", "attempts", "completions", "airYardsAttemptsAvailable", "locationEligibleAttempts", "eligible", "eligible_no_air"]
+
+
+def depth(x):
+    """Replace the passing-depth rows: {season, n, qbs: {key: {player_id, games}}, dropped, context}.
+    Every per-game row must be internally consistent and each QB must still reconcile to the report's attempts."""
+    if not isinstance(x.get("season"), int) or not isinstance(x.get("n"), int) or x["n"] < 1: die("depth: season and n required")
+    qbs = x.get("qbs") or die("depth: no QB season verified")
+    for key, q in qbs.items():
+        tag = f"depth {key} {q.get('season')}"
+        if not q.get("player_id"): die(f"{tag}: player_id required")
+        gs = q.get("games") or die(f"{tag}: no games")
+        dates = [g["date"] for g in gs]
+        if dates != sorted(dates) or len(set(dates)) != len(dates): die(f"{tag}: games out of order or duplicated")
+        for g in gs:
+            t = f"{tag} {g.get('date')}"
+            datetime.date.fromisoformat(g["date"])
+            for k in DEPTH_GAME:
+                if not isinstance(g.get(k), int) or g[k] < 0: die(f"{t}: '{k}' must be a non-negative integer")
+            if not isinstance(g.get("totalAirYards") or 0, int): die(f"{t}: totalAirYards must be an integer")
+            if g["completions"] > g["attempts"] or g["airYardsAttemptsAvailable"] > g["attempts"]: die(f"{t}: completions or charted attempts exceed attempts")
+            b = g.get("buckets") or die(f"{t}: buckets required")
+            if set(b) != {"behind", "short", "mid", "deep"}: die(f"{t}: buckets must be behind, short, mid, deep")
+            for k, v in b.items():
+                if not all(isinstance(v.get(f), int) and v[f] >= 0 for f in ("att", "cmp", "yds_missing")) or not isinstance(v.get("yds"), int): die(f"{t} {k}: bad bucket")
+                if v["cmp"] > v["att"] or v["yds_missing"] > v["cmp"]: die(f"{t} {k}: completions exceed attempts")
+            if sum(v["att"] for v in b.values()) + g["eligible_no_air"] != g["eligible"]: die(f"{t}: bucket attempts plus uncharted eligible attempts != eligible attempts")
+            if sum(v["att"] for v in b.values()) > g["airYardsAttemptsAvailable"]: die(f"{t}: more bucketed attempts than charted attempts")
+        r = q.get("reconcile") or die(f"{tag}: reconcile required")
+        if abs(r["diff_pct"]) > 2: die(f"{tag}: CFBD attempts {r['cfbd_att']} vs ESPN {r['espn_att']} ({r['diff_pct']}%) outside 2%")
+    for e in x.get("dropped", []):
+        if not e.get("key") or not e.get("reason"): die("depth: each dropped entry needs key and reason")
+    c = x.get("context")
+    if c and (not isinstance(c.get("qualified"), int) or not isinstance(c.get("median_adot"), (int, float))): die("depth: bad context")
+    save("depth.json", dict(x, retrieved_at=now_iso()))
+    print(f"STORED depth: " + ", ".join(f"{k} {q['season']} ({len(q['games'])} g)" for k, q in qbs.items()) + (f"; dropped {len(x.get('dropped', []))}" if x.get("dropped") else ""))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     fn = {"status": None, "qb-game": qb_game, "hoover-game": qb_game, "backfill": backfill, "national": national, "heisman": heisman,
           "cohort": cohort, "opp-d": opp_d, "next-game": next_game,
-          "team-season": team_season, "ap-poll": ap_poll, "skill": skill, "skill-national": skill_national, "natref": natref}.get(cmd)
+          "team-season": team_season, "ap-poll": ap_poll, "skill": skill, "skill-national": skill_national, "natref": natref, "depth": depth}.get(cmd)
     if cmd == "status": status()
     elif fn: fn(arg())
     else: print(__doc__); sys.exit(1)
