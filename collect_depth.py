@@ -147,7 +147,8 @@ def qb_season(C, q, stored):
 
 def context(C, season):
     """FBS median aDOT and ranks for the current season: passers with at least 15 attempts per team game (the NCAA
-    passing minimum) whose air-yard coverage clears the same 90% gate."""
+    passing minimum).  Attempts-only qualification (Jeff's ruling, 2026-12-19): no charting-coverage requirement;
+    a passer still needs at least one charted attempt to have an aDOT at all."""
     gp = {}
     for g in cfbd(C, "/games", year=season, seasonType="both"):
         if not g.get("completed"): continue
@@ -156,12 +157,12 @@ def context(C, season):
     rows = []
     for r in cfbd(C, "/passing/players/season", year=season, seasonType="both"):
         tg = gp.get(r["team"], 0)
-        if not tg or r["attempts"] < 15 * tg or not r["attempts"] or r["airYardsAttemptsAvailable"] / r["attempts"] < GATE or not r["airYardsAttemptsAvailable"]: continue
+        if not tg or r["attempts"] < 15 * tg or not r["attempts"] or not r["airYardsAttemptsAvailable"]: continue
         rows.append({"player": r["player"], "playerId": str(r["playerId"]), "team": r["team"], "adot": r["totalAirYards"] / r["airYardsAttemptsAvailable"]})
     if len(rows) < 20: raise Mismatch(f"only {len(rows)} qualified FBS passers")
     rows.sort(key=lambda r: -r["adot"])
     return {"season": season, "through": through, "qualified": len(rows), "median_adot": statistics.median(r["adot"] for r in rows),
-            "rule": "FBS passers with at least 15 attempts per team game and at least 90% of attempts charted with air yards",
+            "rule": "FBS passers with at least 15 attempts per team game",
             "adots": {r["playerId"]: r["adot"] for r in rows}}
 
 
