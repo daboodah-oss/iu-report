@@ -56,6 +56,12 @@ No AI or paid service is involved in the scheduled run. Keep it that way.
 8. The output check in `build_report.py` rejects `TODO`, `lorem`,
    `PLACEHOLDER`, and anything looking like a credential. Don't add those.
 
+9. **Execute the page before calling it done.** After any template or build
+   change, run `node tools/render_check.js` against the built page (or the
+   live URL) and report its summary line.  A page that has not been executed
+   is not verified: byte comparison alone once shipped a blank page for
+   ~2.5 days (a const helper used before its definition).
+
 ## File map
 
 - `roster.json` — Cignetti-era starters, one per season; drives every name on the page
