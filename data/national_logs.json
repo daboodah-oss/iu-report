@@ -1,7 +1,7 @@
 {
  "qb": {
   "season": 2026,
-  "data_through": "2026-12-15",
+  "data_through": "2026-12-16",
   "positions": [
    "QB"
   ],
@@ -6877,11 +6877,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-17T01:38+00:00"
+  "retrieved_at": "2026-12-19T04:44+00:00"
  },
  "rb": {
   "season": 2026,
-  "data_through": "2026-12-15",
+  "data_through": "2026-12-16",
   "positions": [
    "RB"
   ],
@@ -12499,11 +12499,11 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-17T01:38+00:00"
+  "retrieved_at": "2026-12-19T04:44+00:00"
  },
  "wr": {
   "season": 2026,
-  "data_through": "2026-12-15",
+  "data_through": "2026-12-16",
   "positions": [
    "WR",
    "TE"
@@ -12612,12 +12612,12 @@
      "315-2001086",
      "355-1176676",
      "404-1240752",
+     "646-2000620",
      "670-50312043",
      "545-2000121",
      "519-50282940",
      "624-1240520",
      "458-1247252",
-     "646-2000620",
      "9-1174424",
      "768-1202419",
      "430-50304374",
@@ -17668,6 +17668,137 @@
      }
     ]
    },
+   "646-2000620": {
+    "name": "Anthony Eager",
+    "team": "USA",
+    "pos": "WR",
+    "line": {
+     "g": 13,
+     "rec": 40,
+     "yds": 786,
+     "td": 9
+    },
+    "url": "https://cfbstats.com/2026/player/646/2000620/receiving/gamelog.html",
+    "games": [
+     {
+      "date": "2026-09-05",
+      "opp": "Southeastern Louisiana",
+      "site": "H",
+      "result": "W 39-14",
+      "rec": 0,
+      "yds": 0,
+      "td": 0
+     },
+     {
+      "date": "2026-09-12",
+      "opp": "Tulane",
+      "site": "A",
+      "result": "L 24-28",
+      "rec": 2,
+      "yds": 64,
+      "td": 1
+     },
+     {
+      "date": "2026-09-19",
+      "opp": "Ohio",
+      "site": "H",
+      "result": "W 41-36",
+      "rec": 1,
+      "yds": 6,
+      "td": 0
+     },
+     {
+      "date": "2026-09-26",
+      "opp": "Kentucky",
+      "site": "A",
+      "result": "L 21-45",
+      "rec": 4,
+      "yds": 67,
+      "td": 1
+     },
+     {
+      "date": "2026-10-03",
+      "opp": "Louisiana-Monroe",
+      "site": "H",
+      "result": "W 52-35",
+      "rec": 4,
+      "yds": 168,
+      "td": 2
+     },
+     {
+      "date": "2026-10-08",
+      "opp": "Arkansas State",
+      "site": "A",
+      "result": "W 56-49",
+      "rec": 0,
+      "yds": 0,
+      "td": 0
+     },
+     {
+      "date": "2026-10-20",
+      "opp": "Marshall",
+      "site": "A",
+      "result": "L 13-20",
+      "rec": 2,
+      "yds": 43,
+      "td": 0
+     },
+     {
+      "date": "2026-10-31",
+      "opp": "Louisiana Tech",
+      "site": "H",
+      "result": "L 20-35",
+      "rec": 7,
+      "yds": 102,
+      "td": 2
+     },
+     {
+      "date": "2026-11-07",
+      "opp": "Louisiana",
+      "site": "A",
+      "result": "L 26-28",
+      "rec": 3,
+      "yds": 38,
+      "td": 0
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "Troy",
+      "site": "H",
+      "result": "W 27-14",
+      "rec": 0,
+      "yds": 0,
+      "td": 0
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "Southern Miss",
+      "site": "A",
+      "result": "W 40-35",
+      "rec": 8,
+      "yds": 102,
+      "td": 2
+     },
+     {
+      "date": "2026-11-27",
+      "opp": "Appalachian State",
+      "site": "H",
+      "result": "W 20-13",
+      "rec": 4,
+      "yds": 72,
+      "td": 0
+     },
+     {
+      "date": "2026-12-16",
+      "opp": "Fresno State",
+      "site": "N",
+      "result": "L 7-38",
+      "rec": 5,
+      "yds": 124,
+      "td": 1
+     }
+    ]
+   },
    "670-50312043": {
     "name": "Zechariah Sample",
     "team": "Texas St",
@@ -18257,128 +18388,6 @@
       "rec": 8,
       "yds": 199,
       "td": 2
-     }
-    ]
-   },
-   "646-2000620": {
-    "name": "Anthony Eager",
-    "team": "USA",
-    "pos": "WR",
-    "line": {
-     "g": 12,
-     "rec": 35,
-     "yds": 662,
-     "td": 8
-    },
-    "url": "https://cfbstats.com/2026/player/646/2000620/receiving/gamelog.html",
-    "games": [
-     {
-      "date": "2026-09-05",
-      "opp": "Southeastern Louisiana",
-      "site": "H",
-      "result": "W 39-14",
-      "rec": 0,
-      "yds": 0,
-      "td": 0
-     },
-     {
-      "date": "2026-09-12",
-      "opp": "Tulane",
-      "site": "A",
-      "result": "L 24-28",
-      "rec": 2,
-      "yds": 64,
-      "td": 1
-     },
-     {
-      "date": "2026-09-19",
-      "opp": "Ohio",
-      "site": "H",
-      "result": "W 41-36",
-      "rec": 1,
-      "yds": 6,
-      "td": 0
-     },
-     {
-      "date": "2026-09-26",
-      "opp": "Kentucky",
-      "site": "A",
-      "result": "L 21-45",
-      "rec": 4,
-      "yds": 67,
-      "td": 1
-     },
-     {
-      "date": "2026-10-03",
-      "opp": "Louisiana-Monroe",
-      "site": "H",
-      "result": "W 52-35",
-      "rec": 4,
-      "yds": 168,
-      "td": 2
-     },
-     {
-      "date": "2026-10-08",
-      "opp": "Arkansas State",
-      "site": "A",
-      "result": "W 56-49",
-      "rec": 0,
-      "yds": 0,
-      "td": 0
-     },
-     {
-      "date": "2026-10-20",
-      "opp": "Marshall",
-      "site": "A",
-      "result": "L 13-20",
-      "rec": 2,
-      "yds": 43,
-      "td": 0
-     },
-     {
-      "date": "2026-10-31",
-      "opp": "Louisiana Tech",
-      "site": "H",
-      "result": "L 20-35",
-      "rec": 7,
-      "yds": 102,
-      "td": 2
-     },
-     {
-      "date": "2026-11-07",
-      "opp": "Louisiana",
-      "site": "A",
-      "result": "L 26-28",
-      "rec": 3,
-      "yds": 38,
-      "td": 0
-     },
-     {
-      "date": "2026-11-14",
-      "opp": "Troy",
-      "site": "H",
-      "result": "W 27-14",
-      "rec": 0,
-      "yds": 0,
-      "td": 0
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "Southern Miss",
-      "site": "A",
-      "result": "W 40-35",
-      "rec": 8,
-      "yds": 102,
-      "td": 2
-     },
-     {
-      "date": "2026-11-27",
-      "opp": "Appalachian State",
-      "site": "H",
-      "result": "W 20-13",
-      "rec": 4,
-      "yds": 72,
-      "td": 0
      }
     ]
    },
@@ -19071,6 +19080,6 @@
    }
   },
   "dropped": [],
-  "retrieved_at": "2026-12-17T01:38+00:00"
+  "retrieved_at": "2026-12-19T04:45+00:00"
  }
 }

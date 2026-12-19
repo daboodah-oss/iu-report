@@ -1,7 +1,7 @@
 {
  "rb": {
   "latest": {
-   "data_through": "2026-12-15",
+   "data_through": "2026-12-16",
    "boards": {
     "yds": {
      "label": "Rushing yards",
@@ -242,7 +242,7 @@
     "Lee Beebe Jr.",
     "Turbo Richard"
    ],
-   "retrieved_at": "2026-12-17T01:38+00:00"
+   "retrieved_at": "2026-12-19T04:44+00:00"
   },
   "rank_history": [
    {
@@ -416,7 +416,7 @@
     }
    },
    {
-    "through": "2026-12-15",
+    "through": "2026-12-16",
     "ranks": {
      "Lee Beebe Jr.": {
       "yds": 27,
@@ -436,7 +436,7 @@
  },
  "wr": {
   "latest": {
-   "data_through": "2026-12-15",
+   "data_through": "2026-12-16",
    "boards": {
     "rec": {
      "label": "Receptions",
@@ -481,7 +481,7 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 34,
+       "rank": 35,
        "value": 67.0,
        "g": 13
       }
@@ -638,7 +638,7 @@
      ],
      "players": {
       "Charlie Becker": {
-       "rank": 11,
+       "rank": 12,
        "value": 19.3,
        "g": 13
       },
@@ -708,7 +708,7 @@
     "Charlie Becker",
     "Nick Marsh"
    ],
-   "retrieved_at": "2026-12-17T01:38+00:00"
+   "retrieved_at": "2026-12-19T04:44+00:00"
   },
   "rank_history": [
    {
@@ -902,13 +902,13 @@
     }
    },
    {
-    "through": "2026-12-15",
+    "through": "2026-12-16",
     "ranks": {
      "Charlie Becker": {
-      "rec": 34,
+      "rec": 35,
       "yds": 5,
       "td": 4,
-      "ypr": 11,
+      "ypr": 12,
       "ypg": 7
      },
      "Nick Marsh": {

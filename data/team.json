@@ -4409,12 +4409,110 @@
          "td": 0
         }
        ]
+      },
+      {
+       "event": "401874295",
+       "date": "2026-12-18",
+       "opp": "BYU",
+       "opp_id": "252",
+       "site": "A",
+       "pf": 21,
+       "pa": 31,
+       "result": "L 21-31",
+       "total_yds": 353,
+       "rush_yds": 129,
+       "pass_yds": 224,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 6,
+       "third_att": 12,
+       "rush": [
+        {
+         "id": "5091725",
+         "name": "Lee Beebe Jr.",
+         "n": 17,
+         "yds": 81,
+         "td": 1
+        },
+        {
+         "id": "5142140",
+         "name": "Khobie Martin",
+         "n": 9,
+         "yds": 41,
+         "td": 0
+        },
+        {
+         "id": "5146724",
+         "name": "Turbo Richard",
+         "n": 4,
+         "yds": 17,
+         "td": 0
+        },
+        {
+         "id": "4685401",
+         "name": "Josh Hoover",
+         "n": 1,
+         "yds": -10,
+         "td": 0
+        }
+       ],
+       "rec": [
+        {
+         "id": "5146735",
+         "name": "Charlie Becker",
+         "n": 6,
+         "yds": 116,
+         "td": 1
+        },
+        {
+         "id": "4685464",
+         "name": "Tyler Morris",
+         "n": 3,
+         "yds": 68,
+         "td": 1
+        },
+        {
+         "id": "5142604",
+         "name": "Brock Schott",
+         "n": 2,
+         "yds": 15,
+         "td": 0
+        },
+        {
+         "id": "4685516",
+         "name": "Shazz Preston",
+         "n": 1,
+         "yds": 12,
+         "td": 0
+        },
+        {
+         "id": "5276970",
+         "name": "Trevor Gibbs",
+         "n": 2,
+         "yds": 8,
+         "td": 0
+        },
+        {
+         "id": "5079600",
+         "name": "Nick Marsh",
+         "n": 1,
+         "yds": 3,
+         "td": 0
+        },
+        {
+         "id": "5091725",
+         "name": "Lee Beebe Jr.",
+         "n": 1,
+         "yds": 2,
+         "td": 0
+        }
+       ]
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
-     "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "not cross-checked yet: cfbstats has 13 games through 2026-12-16, ESPN 14",
+     "cfbstats_url": null
     }
    }
   },
@@ -4646,8 +4744,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
    }
@@ -4863,8 +4961,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
    }
@@ -5097,8 +5195,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5331,8 +5429,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5565,8 +5663,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-17T01:38+00:00",
-     "check": "cfbstats season totals matched through 2026-12-15",
+     "retrieved_at": "2026-12-19T04:44+00:00",
+     "check": "cfbstats season totals matched through 2026-12-16",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
    }
@@ -5626,6 +5724,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-17T01:38+00:00"
+  "retrieved_at": "2026-12-19T04:44+00:00"
  }
 }

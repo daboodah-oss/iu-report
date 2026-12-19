@@ -1,21 +1,23 @@
 {
- "at": "2026-12-16T20:38-05:00",
+ "at": "2026-12-18T23:45-05:00",
  "failed": [],
  "log": [
   "[schedule] 2026: 14 games, 13 played",
-  "[schedule] ESPN finals seen: 0",
+  "[schedule] ESPN finals seen: 1, latest 2026-12-18 L 21-31",
+  "[schedule] 2026-12-18 BYU: final from ESPN (L 21-31)",
+  "quick check: new final 2026-12-18 BYU L 21-31",
   "[games] 2026-11-14 USC: no Hoover ESPN line yet (did not play, or not posted)",
-  "[games] next game kickoff: {'kickoff': '2026-12-18T20:00-05:00', 'tv': 'ESPN'}",
+  "[games] added Hoover 2026-12-18 BYU L 21-31",
   "[heisman] BetMGM list: 4 players, 4 priced",
-  "[team] Indiana 2026: 13 games; matches cfbstats through 2026-12-15",
-  "[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-15",
-  "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-15",
-  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-15",
-  "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-15",
-  "[team] Texas 2026: 13 games; matches cfbstats through 2026-12-15",
+  "[team] Indiana 2026: 14 games; not cross-checked yet: cfbstats has 13 games through 2026-12-16, ESPN 14",
+  "[team] Georgia 2026: 13 games; matches cfbstats through 2026-12-16",
+  "[team] Utah 2026: 13 games; matches cfbstats through 2026-12-16",
+  "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-16",
+  "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-16",
+  "[team] Texas 2026: 13 games; matches cfbstats through 2026-12-16",
   "[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)",
   "[natref] rb: 45 players stored (0 game logs fetched, 45 unchanged)",
-  "[natref] wr: 53 players stored (0 game logs fetched, 53 unchanged)",
+  "[natref] wr: 53 players stored (1 game logs fetched, 52 unchanged)",
   "FAILED sections: none"
  ]
 }
