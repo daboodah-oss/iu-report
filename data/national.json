@@ -3,10 +3,21 @@
  "source": "cfbstats.com national player leaders, passing, all games (FBS)",
  "qualifier_note": "Completion %, passer rating and yards per attempt require 15 pass attempts per game played and 75% of team games (cfbstats/NCAA rule). Yards and TD have no qualifier.",
  "latest": {
-  "data_through": "2026-12-18",
+  "data_through": "2026-12-19",
   "boards": {
    "yds": {
     "rows": [
+     {
+      "name": "Darian Mensah",
+      "team": "Miami",
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
+      "int": 4,
+      "src_rating": 177.03
+     },
      {
       "name": "Caden Veltkamp",
       "team": "FAU",
@@ -17,17 +28,6 @@
       "td": 35,
       "int": 8,
       "src_rating": 156.38
-     },
-     {
-      "name": "Darian Mensah",
-      "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
-      "int": 4,
-      "src_rating": 180.35
      },
      {
       "name": "Drew Mestemaker",
@@ -72,13 +72,13 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
      },
      {
       "name": "Caden Veltkamp",
@@ -134,13 +134,13 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
      },
      {
       "name": "Gunner Stockton",
@@ -208,13 +208,13 @@
      {
       "name": "Darian Mensah",
       "team": "Miami",
-      "g": 13,
-      "cmp": 324,
-      "att": 426,
-      "yds": 3970,
-      "td": 36,
+      "g": 14,
+      "cmp": 365,
+      "att": 478,
+      "yds": 4330,
+      "td": 38,
       "int": 4,
-      "src_rating": 180.35
+      "src_rating": 177.03
      },
      {
       "name": "Gio Lopez",
@@ -239,18 +239,18 @@
       "src_rating": 173.38
      },
      {
-      "name": "Marcus Stokes",
-      "team": "Memphis",
+      "name": "Thomas Castellanos",
+      "team": "Texas Tech",
       "g": 12,
-      "cmp": 225,
-      "att": 342,
-      "yds": 3307,
-      "td": 30,
-      "int": 9,
-      "src_rating": 170.71
+      "cmp": 109,
+      "att": 189,
+      "yds": 1805,
+      "td": 23,
+      "int": 5,
+      "src_rating": 172.76
      }
     ],
-    "hoover_rank": 6,
+    "hoover_rank": 7,
     "label": "Passer rating",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort02.html",
     "qualified": true
@@ -313,7 +313,7 @@
       "src_rating": 155.73
      }
     ],
-    "hoover_rank": 6,
+    "hoover_rank": 7,
     "label": "Yards per attempt",
     "source_url": "https://cfbstats.com/2026/leader/national/player/split01/category02/sort04.html",
     "qualified": true
@@ -330,7 +330,7 @@
    "int": 4,
    "src_rating": 169.72
   },
-  "retrieved_at": "2026-12-19T15:42+00:00"
+  "retrieved_at": "2026-12-20T18:53+00:00"
  },
  "rank_history": [
   {
@@ -474,14 +474,14 @@
    }
   },
   {
-   "through": "2026-12-18",
+   "through": "2026-12-19",
    "games": 13,
    "ranks": {
     "yds": 41,
     "td": 9,
     "pct": 74,
-    "rating": 6,
-    "ypa": 6
+    "rating": 7,
+    "ypa": 7
    }
   }
  ]

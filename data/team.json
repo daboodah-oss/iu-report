@@ -4510,8 +4510,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:53+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/306/index.html"
     }
    }
@@ -4744,8 +4744,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:53+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/257/index.html"
     }
    }
@@ -4961,8 +4961,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:54+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/513/index.html"
     }
    }
@@ -5195,8 +5195,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:54+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/732/index.html"
     }
    }
@@ -5426,11 +5426,28 @@
        "to_gained": 1,
        "third_conv": 5,
        "third_att": 14
+      },
+      {
+       "event": "401874297",
+       "date": "2026-12-19",
+       "opp": "Boise State",
+       "opp_id": "68",
+       "site": "H",
+       "pf": 44,
+       "pa": 18,
+       "result": "W 44-18",
+       "total_yds": 455,
+       "rush_yds": 205,
+       "pass_yds": 250,
+       "to_lost": 2,
+       "to_gained": 1,
+       "third_conv": 4,
+       "third_att": 12
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:54+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/703/index.html"
     }
    }
@@ -5663,8 +5680,8 @@
       }
      ],
      "complete": false,
-     "retrieved_at": "2026-12-19T15:42+00:00",
-     "check": "cfbstats season totals matched through 2026-12-18",
+     "retrieved_at": "2026-12-20T18:54+00:00",
+     "check": "cfbstats season totals matched through 2026-12-19",
      "cfbstats_url": "https://cfbstats.com/2026/team/749/index.html"
     }
    }
@@ -5724,6 +5741,6 @@
    }
   ],
   "source_url": "https://www.espn.com/college-football/rankings",
-  "retrieved_at": "2026-12-19T15:42+00:00"
+  "retrieved_at": "2026-12-20T18:53+00:00"
  }
 }
