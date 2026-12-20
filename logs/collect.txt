@@ -24,13 +24,13 @@ STORED rb: Lee Beebe Jr. 2026 (14 g), Turbo Richard 2026 (12 g), Roman Hemby 202
 STORED wr: Charlie Becker 2026 (14 g), Nick Marsh 2026 (14 g), Omar Cooper Jr. 2025 (16 g), Elijah Sarratt 2025 (14 g), Elijah Sarratt 2024 (13 g), Omar Cooper Jr. 2024 (13 g)
 STORED rb national boards through 2026-12-19
 STORED wr national boards through 2026-12-19
-[natref] qb: 43 players stored (3 game logs fetched, 40 unchanged)
+[natref] qb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref qb: 43 players through 2026-12-19
-[natref] rb: 43 players stored (4 game logs fetched, 39 unchanged)
+[natref] rb: 43 players stored (0 game logs fetched, 43 unchanged)
 STORED natref rb: 43 players through 2026-12-19
-[natref] wr: 53 players stored (2 game logs fetched, 51 unchanged)
+[natref] wr: 53 players stored (0 game logs fetched, 53 unchanged)
 STORED natref wr: 53 players through 2026-12-19
-[depth] Hoover 2026: CFBD Josh Hoover (4685401); plays fetched; first 13 games: air-yards coverage 274/277 = 98.9% (clears the 90% gate); attempts CFBD 277 vs ESPN 278 (-0.36%)
+[depth] Hoover 2026: CFBD Josh Hoover (4685401); plays reused (per-game line unchanged); first 13 games: air-yards coverage 274/277 = 98.9% (clears the 90% gate); attempts CFBD 277 vs ESPN 278 (-0.36%)
 [depth] Mendoza 2025: CFBD Fernando Mendoza (4837248); stored (completed season, not refetched); first 13 games: air-yards coverage 135/317 = 42.6% (below the 90% gate); attempts CFBD 317 vs ESPN 316 (+0.32%)
 [depth] Rourke 2024: DROPPED: CollegeFootballData lists no Indiana passers for 2024 (0 FBS passers in all that season)
 [depth] CFBD full-season aDOT, Indiana 2026: Grant Wilson 13.4, Josh Hoover 11.6, Tyler Cherry 10.7, team 11.9
