@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:15-05:00",
+ "at": "2026-12-23T16:39-05:00",
  "failed": [],
  "log": [
   "[schedule] 2026: 14 games, 14 played",
@@ -12,9 +12,9 @@
   "[team] Notre Dame 2026: 12 games; matches cfbstats through 2026-12-22",
   "[team] Wake Forest 2026: 13 games; matches cfbstats through 2026-12-22",
   "[team] Texas 2026: 14 games; matches cfbstats through 2026-12-22",
-  "[natref] qb: 42 players stored (3 game logs fetched, 39 unchanged)",
-  "[natref] rb: 44 players stored (5 game logs fetched, 39 unchanged)",
-  "[natref] wr: 55 players stored (5 game logs fetched, 50 unchanged)",
+  "[natref] qb: 42 players stored (0 game logs fetched, 42 unchanged)",
+  "[natref] rb: 44 players stored (0 game logs fetched, 44 unchanged)",
+  "[natref] wr: 55 players stored (0 game logs fetched, 55 unchanged)",
   "[depth] Hoover 2026: CFBD Josh Hoover (4685401); plays reused (per-game line unchanged); first 13 games: air-yards coverage 274/277 = 98.9% (clears the 90% gate); attempts CFBD 277 vs ESPN 278 (-0.36%)",
   "[depth] Mendoza 2025: CFBD Fernando Mendoza (4837248); stored (completed season, not refetched); first 13 games: air-yards coverage 135/317 = 42.6% (below the 90% gate); attempts CFBD 317 vs ESPN 316 (+0.32%)",
   "[depth] Rourke 2024: DROPPED: CollegeFootballData lists no Indiana passers for 2024 (0 FBS passers in all that season)",
